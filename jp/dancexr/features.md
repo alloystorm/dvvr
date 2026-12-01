@@ -21,6 +21,18 @@ feature_sections:
         video: "https://www.youtube.com/watch?v=59hT3g8t1Jg"
         badge: "2026.10 | Native Path Tracing & Raster Rendering"
         badge_type: new
+      - title: ウォーキング
+        link: /jp/dancexr/features/walking
+        badge: "2026.12"
+        badge_type: new
+      - title: 家具とアフォーダンス
+        link: /jp/dancexr/features/affordances
+        badge: "2026.12"
+        badge_type: new
+      - title: インタラクション
+        link: /jp/dancexr/features/interactions
+        badge: "2026.12 | Pro"
+        badge_type: new
       - title: ポーズツール
         link: /jp/dancexr/features/pose_tool
         badge: "2026.11"
