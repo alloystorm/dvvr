@@ -412,15 +412,15 @@ PC 版每月 1 日在 Patreon 搶先發布，15 日左右進入 Steam 測試版�
 
 </div>
 <div class="release-card">
-  <p class="release-version">最新 — 2026.11</p>
-  <p class="release-headline">2026年11月</p>
+  <p class="release-version">最新 — 2026.12</p>
+  <p class="release-headline">2026年12月</p>
   <div class="release-items">
-    <div class="release-item">任意角色、任意動作都能擺姿</div>
-    <div class="release-item">身體彩繪、噴灑與玩家化身</div>
-    <div class="release-item">支援 FBX、VRM 與絲襪</div>
-    <div class="release-item">Creator 影片錄製</div>
+    <div class="release-item">角色以各自步態行走與漫步</div>
+    <div class="release-item">在家具上坐下、倚靠與躺下</div>
+    <div class="release-item">雙人互動與可行走的玩家化身</div>
+    <div class="release-item">Glass Loft 房間、內建角色與 Windows 10</div>
   </div>
-  <a href="releases/2026.11" class="btn-ghost">完整版本說明</a>
+  <a href="releases/2026.12" class="btn-ghost">完整版本說明</a>
 </div>
 </div>
 </section>

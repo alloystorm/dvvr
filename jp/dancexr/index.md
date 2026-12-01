@@ -412,15 +412,15 @@ PC版は毎月1日にPatreonで先行公開され、15日頃にSteamベータと
 
 </div>
 <div class="release-card">
-  <p class="release-version">最新 — 2026.11</p>
-  <p class="release-headline">2026年11月</p>
+  <p class="release-version">最新 — 2026.12</p>
+  <p class="release-headline">2026年12月</p>
   <div class="release-items">
-    <div class="release-item">どのアクターもポーズ編集</div>
-    <div class="release-item">ボディペイント、スプレー、アバター</div>
-    <div class="release-item">FBX と VRM、ストッキング対応</div>
-    <div class="release-item">Creator の動画収録</div>
+    <div class="release-item">個性ある歩き方での歩行と散策</div>
+    <div class="release-item">家具に座る、もたれる、横になる</div>
+    <div class="release-item">2人でのインタラクションと歩行アバター</div>
+    <div class="release-item">Glass Loft、内蔵キャラ、Windows 10対応</div>
   </div>
-  <a href="releases/2026.11" class="btn-ghost">完全なリリースノート</a>
+  <a href="releases/2026.12" class="btn-ghost">完全なリリースノート</a>
 </div>
 </div>
 </section>

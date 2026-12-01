@@ -412,15 +412,15 @@ PC releases start on Patreon on the 1st, reach Steam beta and Itch.io around the
 
 </div>
 <div class="release-card">
-  <p class="release-version">Latest — 2026.11</p>
-  <p class="release-headline">November 2026</p>
+  <p class="release-version">Latest — 2026.12</p>
+  <p class="release-headline">December 2026</p>
   <div class="release-items">
-    <div class="release-item">Pose any actor over any motion</div>
-    <div class="release-item">Body paint, spray, and player avatar</div>
-    <div class="release-item">FBX and VRM models, plus stockings</div>
-    <div class="release-item">Creator video recording</div>
+    <div class="release-item">Actors walk and wander with personality</div>
+    <div class="release-item">Sit, lean, and lie on furniture</div>
+    <div class="release-item">Two-person interactions and walking avatar</div>
+    <div class="release-item">Glass Loft room, bundled characters, Windows 10</div>
   </div>
-  <a href="releases/2026.11" class="btn-ghost">Full release notes</a>
+  <a href="releases/2026.12" class="btn-ghost">Full release notes</a>
 </div>
 </div>
 </section>
