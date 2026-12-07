@@ -415,10 +415,10 @@ PC releases start on Patreon on the 1st, reach Steam beta and Itch.io around the
   <p class="release-version">Latest — 2026.12</p>
   <p class="release-headline">December 2026</p>
   <div class="release-items">
-    <div class="release-item">Actors walk and wander with personality</div>
+    <div class="release-item">Actors walk to a destination and wander when idle</div>
     <div class="release-item">Sit, lean, and lie on furniture</div>
-    <div class="release-item">Two-person interactions and walking avatar</div>
-    <div class="release-item">Glass Loft room, bundled characters, Windows 10</div>
+    <div class="release-item">Two-person interactions and a walking player avatar</div>
+    <div class="release-item">Glass Loft room, bundled characters, and Windows 10 support</div>
   </div>
   <a href="releases/2026.12" class="btn-ghost">Full release notes</a>
 </div>

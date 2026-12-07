@@ -6,7 +6,7 @@ toc: false
 permalink: /dancexr/releases/
 hero_compact: true
 hero_title: Latest Release - 2026.12
-hero_sub: Native characters walk, wander, use furniture, and interact, with a Glass Loft room, two bundled characters, and Windows 10 support
+hero_sub: DanceXR Native adds walking, wandering, furniture poses, character interactions, and Windows 10 support.
 hero_image: /images/hero.png
 hero_ctas:
   - label: Full Release Notes

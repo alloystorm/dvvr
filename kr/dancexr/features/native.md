@@ -13,6 +13,8 @@ toc: true
 
 **[2026.11](../releases/2026.11)**에서는 포즈 도구, 바디 페인트와 스프레이, 플레이어 아바타, 스타킹, FBX 및 VRM 모델, 우클릭 퀵 메뉴, 그리고 Creator 에디션의 오프라인 영상 녹화가 추가되었습니다.
 
+**[2026.12](../releases/2026.12)**에서 [걷기](walking), [가구 사용](affordances), [상호작용](interactions)이 추가됐으며 Windows 10을 지원합니다.
+
 다운로드: [stormlab.itch.io/dancexr-native](https://stormlab.itch.io/dancexr-native) — Native는 Itch.io에서 무료로 다운로드할 수 있으며, DanceXR Launcher로도 설치하고 업데이트할 수 있습니다.
 
 {% include native-windows10-notice.html %}
@@ -68,7 +70,7 @@ DanceXR의 PC RT 빌드는 기존 렌더러 위에 레이 트레이싱 효과를
 
 | | |
 |---|---|
-| 운영체제 | Windows (현재 빌드는 Windows 10에서 시작할 수 없음) |
+| 운영체제 | Windows (Native 2026.12부터 Windows 10 지원) |
 | GPU(래스터) | DirectX 12 지원(내장 그래픽 포함) |
 | GPU(패스 트레이싱) | 레이 트레이싱을 지원하는 외장 GPU(NVIDIA RTX 권장) |
 | VR | OpenXR 호환 헤드셋 및 런타임 |
@@ -83,14 +85,14 @@ GPU가 패스 트레이서를 실행할 수 없는 경우, Native는 실행을 �
 
 - **모델: PMX, XPS / XNALara, FBX, VRM**(`.pmx`, `.xps`, `.mesh`, `.ascii`, `.fbx`, `.vrm`), 낱개 파일 또는 ZIP. 여러 PMX 모델이 들어 있는 ZIP에서는 불러올 모델을 선택할 수 있습니다.
 - **FBX와 VRM** 캐릭터는 본 자동 매핑, 머리카락과 의상 부품 물리, 내보내기 도구의 경로가 잘못되어도 텍스처를 찾는 기능을 사용할 수 있습니다. VRM 모델의 라이선스 조건은 액터 메뉴에 표시됩니다.
-- **모션: VMD**(MikuMikuDance), 카메라 모션 포함.
+- **모션: VMD 및 BVH**. VMD 카메라 모션도 지원합니다.
 - **비디오**: 콘텐츠 라이브러리의 `videos` 폴더에 있는 비디오. 방의 비디오 월에 사용됩니다.
 
 PMX 지원에는 부여 및 상속 본 변형, IK, 버텍스/본/머티리얼/그룹 모프, 리지드바디 물리가 포함됩니다. 표정 모프는 VMD 모션으로 구동하거나 Actors 메뉴에서 조정할 수 있습니다.
 
 XPS 모델은 PMX 모델과 같은 방식으로 모션에 맞춰지므로 발이 단단히 고정됩니다. XPS **드레싱 그룹**으로 의상의 선택적 파츠를 켜고 끌 수 있고, **본 매핑** 편집기로 본이 자동 인식되지 않는 모델을 고칠 수 있습니다.
 
-아직 자신의 모델이 없다면 **Actors > Load**에서 내장 **Dummy**를 불러와 모션을 시험해 볼 수 있습니다.
+**Actors > Load Actor > Built-In**에서 **Mio** 또는 **Leo**를 불러와 모션을 시험할 수 있습니다.
 
 ### 에디션과 캐릭터 수 제한
 

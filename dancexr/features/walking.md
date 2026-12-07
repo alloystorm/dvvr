@@ -7,7 +7,7 @@ toc: true
 
 # Walking
 
-In DanceXR Native, characters **walk** to wherever you send them, on motion generated live by NVIDIA MotionBricks. Each walk is planned step by step in the character's own walk, routes around furniture, other actors, and walls, and ends facing the way you chose. Left idle, actors **wander** the room by themselves.
+In DanceXR Native, select a destination and the actor walks there using motion generated in real time by NVIDIA MotionBricks. Each actor has a distinct gait, avoids furniture, other actors, and walls, and arrives facing the direction you chose. Idle actors can also wander the room on their own.
 
 Walking and wandering are free in every edition.
 
@@ -26,6 +26,7 @@ An actor walks when its motion is **[Idle]**. An actor playing a dance stays whe
 A blue marker stays at the destination while the actor walks there. Send it somewhere else at any time and it changes course from where it is.
 
 **Gamepad:** aim with the camera, rotate the marker with the D-pad, and press **A** to go.
+
 **VR:** point with the controller and press **A**. Hold **A** and sweep your wrist to set the facing before you let go.
 
 Left-dragging a selected actor still moves it directly, without walking. To clear the selection, press **Backspace** (or **B**), or click the **×** on its badge.
@@ -87,7 +88,7 @@ Walking is switched on with **Motion > Walk to Targets** (on by default). Its se
 | **Sit from the Walk** | An actor sent to a seat sits down straight out of the walk instead of stopping first. |
 | **Route Around Obstacles** | Walks go around props and other actors instead of through them. |
 | **Avoid Scene Walls** | The loaded stage's walls and furniture are obstacles too. |
-| **Use Scene Furniture** | Chairs, sofas, and tables found in the loaded stage can be sat on and used. See [Furniture and Affordances](affordances). |
+| **Use Scene Furniture** | Chairs, sofas, and tables found in the loaded stage can be sat on and used. See [Using Furniture](affordances). |
 | **Wander When Idle** | Idle actors stroll around by themselves. |
 | **Walk Keys Follow Camera** | For the player avatar: W walks away from the camera and A to its left. |
 
@@ -99,7 +100,7 @@ Set **Camera > Player Avatar > Posture** to **Walking** to steer the avatar from
 
 ## Related pages
 
-- [Furniture and Affordances](affordances)
+- [Using Furniture](affordances)
 - [Interactions](interactions)
 - [Player Avatar](player_avatar)
 - [Formation](formation)

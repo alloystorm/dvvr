@@ -25,6 +25,15 @@
     ],
     "image": "https://i.ytimg.com/vi/59hT3g8t1Jg/sddefault.jpg"
   },
+  "features/walking": {
+    "videos": []
+  },
+  "features/affordances": {
+    "videos": []
+  },
+  "features/interactions": {
+    "videos": []
+  },
   "features/pose_tool": {
     "videos": []
   },

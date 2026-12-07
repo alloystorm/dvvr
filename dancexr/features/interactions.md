@@ -7,7 +7,7 @@ toc: true
 
 # Interactions
 
-In DanceXR Native, two characters can **interact**: shake hands, and more. One turns to face the other or stands up, the other walks over, and both move into the pose together. They hold it, move together, and step out of it smoothly when it ends. An interaction can be between two actors, or between an actor and your [player avatar](player_avatar), and one of them can stay on furniture while the other comes to it.
+In DanceXR Native, two actors can interact, for example by shaking hands. One actor turns or stands up while the other walks over. Both enter the pose together and step out of it smoothly when the interaction ends. An actor can also interact with your [player avatar](player_avatar), and some interactions let one character stay on a piece of furniture.
 
 Interactions are a **Pro** feature.
 
@@ -22,7 +22,9 @@ Both characters must be on **[Idle]**, or on furniture.
 3. Turn the **mouse wheel** to choose, and right-click to start.
 
 **Keyboard:** **I** / **K** choose and **Enter** starts.
+
 **Gamepad:** D-pad up/down chooses and **A** starts.
+
 **VR:** point with the controller, push the stick up or down to choose, and press **A**.
 
 With no actor selected, an actor you point at is offered to the **player avatar** instead. In the avatar's **Walking** posture, the actor you face within a few meters is offered beside the seats.
@@ -70,7 +72,7 @@ An interaction that needs equipment is offered only when the two actors have it.
 ## Related pages
 
 - [Walking](walking)
-- [Furniture and Affordances](affordances)
+- [Using Furniture](affordances)
 - [Player Avatar](player_avatar)
 - [Eye Contact](eyecontact)
 - [DanceXR Native](native)

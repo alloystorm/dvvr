@@ -13,6 +13,8 @@ Native 於 2026.8 進入公開預覽，並在支援 PMX 模型、多角色場景
 
 **[2026.11](../releases/2026.11)** 新增了擺姿工具、身體彩繪與噴灑、玩家化身、絲襪、FBX 與 VRM 模型、右鍵快捷選單，以及 Creator 版本的離線影片錄製。
 
+**[2026.12](../releases/2026.12)** 新增[行走](walking)、[使用家具](affordances)和[互動](interactions)，並支援 Windows 10。
+
 下載：[stormlab.itch.io/dancexr-native](https://stormlab.itch.io/dancexr-native) — Native 可在 Itch.io 免費下載，DanceXR Launcher 也可安裝及更新。
 
 {% include native-windows10-notice.html %}
@@ -68,7 +70,7 @@ DanceXR 的 PC RT 版本是在傳統算繪器之上疊加光線追蹤效果（�
 
 | | |
 |---|---|
-| 作業系統 | Windows（目前組建無法在 Windows 10 上啟動） |
+| 作業系統 | Windows（Native 2026.12 起支援 Windows 10） |
 | 顯示卡（光柵） | 支援 DirectX 12，包括內建顯示卡 |
 | 顯示卡（路徑追蹤） | 支援光線追蹤的獨立顯示卡（建議 NVIDIA RTX） |
 | VR | 相容 OpenXR 的頭戴裝置與執行環境 |
@@ -83,14 +85,14 @@ DanceXR 的 PC RT 版本是在傳統算繪器之上疊加光線追蹤效果（�
 
 - **模型：PMX、XPS / XNALara、FBX 與 VRM**（`.pmx`、`.xps`、`.mesh`、`.ascii`、`.fbx`、`.vrm`），可以是單獨檔案或 ZIP 壓縮檔。包含多個 PMX 模型的 ZIP 可讓你選擇要載入的模型。
 - **FBX 和 VRM** 角色支援骨骼自動對應、頭髮和服裝部件物理，即使匯出器的路徑有誤也能找到貼圖。VRM 模型的授權條款會顯示在角色選單中。
-- **動作：VMD**（MikuMikuDance），包含鏡頭動作。
+- **動作：VMD 和 BVH**，也支援 VMD 攝影機動作。
 - **影片**：內容庫 `videos` 資料夾中的影片，用於房間的影片牆。
 
 PMX 支援包括附加與繼承骨骼變形、IK、頂點／骨骼／材質／群組變形以及剛體物理。表情變形可以由 VMD 動作驅動，也可在 Actors 選單中調整。
 
 XPS 模型與 PMX 模型以相同的方式適配動作，因此雙腳會穩穩踩在地面。XPS **換裝群組**可開關可選的服裝部件，**骨骼對應**編輯器可修復骨骼未被自動識別的模型。
 
-還沒有自己的模型？可從 **Actors > Load** 載入內建的 **Dummy** 來試用動作。
+可從 **Actors > Load Actor > Built-In** 載入 **Mio** 或 **Leo** 來試播動作。
 
 ### 版本與角色數量限制
 

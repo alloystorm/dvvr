@@ -27,6 +27,21 @@
           }
         },
         {
+          "path": "features/walking",
+          "badge": "2026.12",
+          "badge_type": "new"
+        },
+        {
+          "path": "features/affordances",
+          "badge": "2026.12",
+          "badge_type": "new"
+        },
+        {
+          "path": "features/interactions",
+          "badge": "2026.12 · PRO",
+          "badge_type": "pro"
+        },
+        {
           "path": "features/pose_tool",
           "badge": "2026.11",
           "badge_type": "new"

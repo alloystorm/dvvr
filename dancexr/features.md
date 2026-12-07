@@ -23,16 +23,16 @@ feature_sections:
         badge_type: new
       - title: Walking
         link: /dancexr/features/walking
-        badge: "2026.12"
+        badge: 2026.12
         badge_type: new
-      - title: Furniture and Affordances
+      - title: Using Furniture
         link: /dancexr/features/affordances
-        badge: "2026.12"
+        badge: 2026.12
         badge_type: new
       - title: Interactions
         link: /dancexr/features/interactions
-        badge: "2026.12 | Pro"
-        badge_type: new
+        badge: 2026.12 · PRO
+        badge_type: pro
       - title: Pose Tool
         link: /dancexr/features/pose_tool
         badge: 2026.11

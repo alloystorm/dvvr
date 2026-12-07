@@ -1,15 +1,15 @@
 ---
 layout: feature
-title: Furniture and Affordances
+title: Using Furniture
 locale: en-US
 toc: true
 ---
 
-# Furniture and Affordances
+# Using Furniture
 
-In DanceXR Native, furniture is something characters can use. Each piece offers **affordances**, the things a body can do with it: sit on a chair, lean on a table, lie on a bed, lean against a wall. Send an actor to one and it walks up, turns, and takes the pose. While it is there it stays alive, shifting its weight, breathing, looking around, and changing position now and then.
+Actors in DanceXR Native can sit on chairs, lean on tables or walls, and lie on beds. Each piece of furniture supports a set of poses called **affordances**. Choose a pose and the actor walks over, turns, and takes it. While in the pose, the actor can shift its weight, breathe, look around, and change position.
 
-Affordances are free in every edition, with more poses in Pro (see [Poses](#poses)).
+Furniture is available in every edition. Pro adds more [poses](#poses).
 
 ---
 
@@ -25,7 +25,9 @@ The actor must be on **[Idle]**.
 The actor walks to the furniture, turns, and takes the pose. To get it up, send it somewhere else: it stands up and walks straight on. **Stop / Leave** in the actor's quick menu (right-click the actor) gets it up where it is.
 
 **Keyboard:** **I** / **K** choose the pose, **J** / **L** the spot, and **Enter** goes.
+
 **Gamepad:** D-pad up/down for the pose, left/right for the spot, **A** to go.
+
 **VR:** point with the controller, push the stick up or down to choose, and press **A**.
 
 With no actor selected, the same commands go to the [player avatar](player_avatar), if it is on.

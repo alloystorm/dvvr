@@ -13,6 +13,8 @@ After entering public preview in 2026.8, Native became release ready in [2026.9]
 
 **[2026.11](../releases/2026.11)** added the Pose tool, body paint and spray, a player avatar, stockings, FBX and VRM models, a right-click quick menu, and, in the Creator edition, offline video recording.
 
+**[2026.12](../releases/2026.12)** added [walking](walking), [furniture poses](affordances), [interactions](interactions), and Windows 10 support.
+
 Download: [stormlab.itch.io/dancexr-native](https://stormlab.itch.io/dancexr-native) — Native is free to download from Itch.io, and the DanceXR Launcher can also install and update it.
 
 {% include native-windows10-notice.html %}
@@ -68,7 +70,7 @@ If a tier asks for something your GPU cannot do, Native falls back and tells you
 
 | | |
 |---|---|
-| OS | Windows (current build cannot start on Windows 10) |
+| OS | Windows (Windows 10 support starts with Native 2026.12) |
 | GPU (raster) | DirectX 12 capable, including integrated graphics |
 | GPU (path tracing) | Ray-tracing capable discrete GPU (NVIDIA RTX recommended) |
 | VR | OpenXR-compatible headset and runtime |
@@ -83,14 +85,14 @@ This is the most important thing to know before you download.
 
 - **Models: PMX, XPS / XNALara, FBX, and VRM** (`.pmx`, `.xps`, `.mesh`, `.ascii`, `.fbx`, `.vrm`), loose or in a ZIP. A ZIP that holds several PMX models lets you choose which one to load.
 - **FBX and VRM** characters get automatic bone mapping, physics for hair and outfit parts, and texture lookup that copes with bad exporter paths. A VRM model's license terms show in the actor menu.
-- **Motions: VMD** (MikuMikuDance), including camera motion.
+- **Motions: VMD and BVH**. VMD camera motions are also supported.
 - **Videos** in your content library's `videos` folder, for the room's video wall.
 
 PMX support includes append and inherited bone deformation, IK, vertex/bone/material/group morphs, and rigid-body physics. Facial morphs can be driven by VMD motion or adjusted from the Actors menu.
 
 XPS models are fitted to motions the same way PMX models are, so feet stay planted. XPS **dressing groups** switch optional outfit parts on and off, and a **bone mapping** editor fixes models whose bones are not recognized automatically.
 
-No model of your own yet? Load the built-in **Dummy** from **Actors > Load** to try a motion.
+Try a motion with **Mio** or **Leo** under **Actors > Load Actor > Built-In**.
 
 ### Editions and character limits
 

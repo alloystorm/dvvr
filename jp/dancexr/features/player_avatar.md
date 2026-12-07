@@ -17,7 +17,7 @@ toc: true
 
 **Body** で、着る体を選びます。
 
-- **Dummy (male, upper body)**（既定）。
+- Native 2026.12 の既定は **Leo** です。Native 2026.11 の既定は **Dummy (male, upper body)** でした。
 - **Actor model**：好きなモデル。選択中のアクター、内蔵の Dummy、ライブラリのモデル（zip パック内のものも含む）から選べます。最近使ったモデルとお気に入りはピッカーに残ります。
 
 **Avatar Scale** と **Fit to My Height** で、体をあなたに合わせます。
@@ -30,6 +30,8 @@ toc: true
 - 座り姿：**Legs**（脚の組み方。脚や足首を組むときは **Right Leg on Top**）、**Arms**、座る **Chair**。Chair は、あなたに合わせて回り、離れると転がってついてくるスイベルチェアです。座面が床に対して高すぎる場合、脚は宙に浮きます。
 
 ## オーバーザショルダー（デスクトップ）
+
+Native 2026.12 では、**Camera > Player Avatar > Posture** を **Walking** に設定すると、デスクトップで WASD を使って歩けます。詳しくは[歩行](walking)をご覧ください。
 
 デスクトップの視点は、アバターの肩の後ろ上方にあるブームに乗ります。**Over the Shoulder** では次を調整します。
 

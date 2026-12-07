@@ -4100,8 +4100,8 @@
               "category": "help",
               "type": "known-issue",
               "status": "published",
-              "question": "Why does the current DanceXR Native build crash on startup on Windows 10?",
-              "answer": "The current DanceXR Native build cannot start on Windows 10: it requires a newer DirectX 12 Agility SDK version that is not available on Windows 10. There is no user-side workaround. We will try to address this in the next release; a fix is not yet available.\n\nThis is a build compatibility issue, so changing graphics settings, drivers or resetting the app is not a workaround. This notice concerns the Native app; it does not establish the same issue in the Unity HD, LW or RT builds. See the [Native guide](features/native) for current requirements.",
+              "question": "How do I fix the DanceXR Native 2026.11 startup issue on Windows 10?",
+              "answer": "DanceXR Native 2026.11 could fail to start on Windows 10 because it required a newer DirectX 12 Agility SDK. Native 2026.12 adds Windows 10 support.\n\nIf you are using 2026.11 on Windows 10, update DanceXR Native through the launcher or use the latest standalone download. [2026.12 release notes](releases/2026.12)",
               "keywords": [
                 "Native",
                 "Windows 10",
@@ -4124,20 +4124,26 @@
               "related": [
                 {
                   "href": "features/native",
-                  "label": "DanceXR Native"
+                  "label": "DanceXR Native",
+                  "label_locales": {
+                    "jp": "DanceXR Native ガイド",
+                    "kr": "DanceXR Native 가이드",
+                    "tw": "DanceXR Native 指南",
+                    "zh": "DanceXR Native 指南"
+                  }
                 }
               ],
               "question_locales": {
-                "zh": "为什么当前的 DanceXR Native 构建在 Windows 10 上启动时崩溃？",
-                "tw": "為什麼目前的 DanceXR Native 組建在 Windows 10 上啟動時當機？",
-                "jp": "現在のDanceXR NativeがWindows 10で起動時にクラッシュするのはなぜですか？",
-                "kr": "현재 DanceXR Native 빌드가 Windows 10에서 시작 시 충돌하는 이유는 무엇인가요?"
+                "zh": "DanceXR Native 2026.11 在 Windows 10 上无法启动时怎么办？",
+                "tw": "DanceXR Native 2026.11 在 Windows 10 上無法啟動時該怎麼辦？",
+                "jp": "Windows 10 で DanceXR Native 2026.11 が起動しないときはどうすればよいですか？",
+                "kr": "Windows 10에서 DanceXR Native 2026.11이 실행되지 않으면 어떻게 하나요?"
               },
               "answer_locales": {
-                "zh": "当前的 DanceXR Native 构建无法在 Windows 10 上启动：它依赖较新版本的 DirectX 12 Agility SDK，而该版本在 Windows 10 上不可用。用户无法通过自行设置或操作绕过此问题。我们将尝试在下一个版本中解决，目前尚未提供修复。\n\n这是构建兼容性问题，修改图形设置、驱动程序或重置应用无法绕过。本提示针对 Native 应用，不代表 Unity HD、LW 或 RT 构建存在相同问题。当前要求请参阅 [Native 指南](features/native)。",
-                "tw": "目前的 DanceXR Native 組建無法在 Windows 10 上啟動：它依賴較新版本的 DirectX 12 Agility SDK，而該版本在 Windows 10 上無法使用。使用者無法透過自行設定或操作繞過此問題。我們將嘗試在下一個版本中解決，目前尚未提供修正。\n\n這是組建相容性問題，修改圖形設定、驅動程式或重設應用程式無法繞過。本提示針對 Native 應用程式，不代表 Unity HD、LW 或 RT 組建存在相同問題。目前的需求請參閱 [Native 指南](features/native)。",
-                "jp": "現在のDanceXR NativeビルドはWindows 10では起動できません。Windows 10では利用できない新しいバージョンのDirectX 12 Agility SDKを必要とするためです。ユーザー側で行える回避策はありません。次のリリースでの対応を試みますが、現時点では修正版は提供されていません。\n\nビルドの互換性の問題であり、グラフィック設定やドライバーの変更、アプリのリセットでは回避できません。この注意はNativeアプリに関するもので、UnityのHD、LW、RTビルドで同じ問題が発生することを示すものではありません。現在の要件は[Nativeガイド](features/native)をご覧ください。",
-                "kr": "현재 DanceXR Native 빌드는 Windows 10에서 시작할 수 없습니다. Windows 10에서 사용할 수 없는 더 높은 버전의 DirectX 12 Agility SDK가 필요하기 때문입니다. 사용자가 직접 적용할 수 있는 우회 방법은 없습니다. 다음 릴리스에서 해결을 시도할 예정이며, 현재 수정 버전은 제공되지 않았습니다.\n\n빌드 호환성 문제이므로 그래픽 설정이나 드라이버를 변경하거나 앱을 초기화해도 해결되지 않습니다. 이 안내는 Native 앱에 관한 것으로, Unity HD, LW, RT 빌드에도 같은 문제가 있다는 뜻은 아닙니다. 현재 요구 사항은 [Native 가이드](features/native)를 확인하세요."
+                "zh": "DanceXR Native 2026.11 需要较新版的 DirectX 12 Agility SDK，因此在 Windows 10 上可能无法启动。Native 2026.12 支持 Windows 10。\n\n如果你在 Windows 10 上使用 2026.11，请通过启动器更新 DanceXR Native，或直接下载最新版。 [2026.12 版本说明](releases/2026.12)",
+                "tw": "DanceXR Native 2026.11 需要較新版的 DirectX 12 Agility SDK，因此在 Windows 10 上可能無法啟動。Native 2026.12 支援 Windows 10。\n\n如果你在 Windows 10 上使用 2026.11，請透過啟動器更新 DanceXR Native，或直接下載最新版。 [2026.12 版本說明](releases/2026.12)",
+                "jp": "DanceXR Native 2026.11 は、新しい DirectX 12 Agility SDK を必要とするため、Windows 10 で起動できない場合がありました。Native 2026.12 は Windows 10 に対応しています。\n\nWindows 10 で 2026.11 をお使いの場合は、ランチャーで DanceXR Native を更新するか、最新版を個別にダウンロードしてください。 [2026.12 のリリースノート](releases/2026.12)",
+                "kr": "DanceXR Native 2026.11은 더 최신 DirectX 12 Agility SDK가 필요해 Windows 10에서 실행되지 않을 수 있었습니다. Native 2026.12는 Windows 10을 지원합니다.\n\nWindows 10에서 2026.11을 사용 중이라면 런처로 DanceXR Native를 업데이트하거나 최신 설치 파일을 내려받으세요. [2026.12 릴리스 노트](releases/2026.12)"
               }
             }
           ]

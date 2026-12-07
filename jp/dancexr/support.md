@@ -477,13 +477,13 @@ support_sections:
           - id: "native-windows10-startup"
             category: "help"
             type: "known-issue"
-            question: "現在のDanceXR NativeがWindows 10で起動時にクラッシュするのはなぜですか？"
+            question: "Windows 10 で DanceXR Native 2026.11 が起動しないときはどうすればよいですか？"
             keywords: ["Native", "Windows 10", "startup", "crash", "launch", "DirectX 12", "Agility SDK", "compatibility"]
             platforms: ["Windows 10"]
             builds: ["Native"]
             versions: ["2026.11"]
-            related: [{"href": "features/native", "label": "DanceXR Native"}]
-            answer: "現在のDanceXR NativeビルドはWindows 10では起動できません。Windows 10では利用できない新しいバージョンのDirectX 12 Agility SDKを必要とするためです。ユーザー側で行える回避策はありません。次のリリースでの対応を試みますが、現時点では修正版は提供されていません。\n\nビルドの互換性の問題であり、グラフィック設定やドライバーの変更、アプリのリセットでは回避できません。この注意はNativeアプリに関するもので、UnityのHD、LW、RTビルドで同じ問題が発生することを示すものではありません。現在の要件は[Nativeガイド](features/native)をご覧ください。"
+            related: [{"href": "features/native", "label": "DanceXR Native ガイド"}]
+            answer: "DanceXR Native 2026.11 は、新しい DirectX 12 Agility SDK を必要とするため、Windows 10 で起動できない場合がありました。Native 2026.12 は Windows 10 に対応しています。\n\nWindows 10 で 2026.11 をお使いの場合は、ランチャーで DanceXR Native を更新するか、最新版を個別にダウンロードしてください。 [2026.12 のリリースノート](releases/2026.12)"
       - title: "📌 バージョン2026.9～2026.10（Unity版）"
         items:
           - id: "xps-physics-sticking-2026-9-10"

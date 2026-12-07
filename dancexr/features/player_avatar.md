@@ -17,7 +17,7 @@ Switch it on with **Camera > Player Avatar**.
 
 **Body** picks what you wear:
 
-- **Dummy (male, upper body)**, the default.
+- **Leo** is the default in Native 2026.12. In Native 2026.11 the default was **Dummy (male, upper body)**.
 - **Actor model**: any model you pick. Choose the selected actor, the built-in Dummy, or a model from your library, including one inside a zip pack. Recent and favorite models are kept in the picker.
 
 **Avatar Scale** and **Fit to My Height** match the body to you.
@@ -30,6 +30,8 @@ Switch it on with **Camera > Player Avatar**.
 - Seated: **Legs** (how they sit, with **Right Leg on Top** for crossed legs and ankles), **Arms**, and a **Chair** to sit on: a swivel chair that turns with you and rolls along when you move away. If the seat is too high for the floor, the legs hang.
 
 ## Over the shoulder (desktop)
+
+In Native 2026.12, set **Camera > Player Avatar > Posture** to **Walking** to walk using WASD on desktop. See [Walking as the player avatar](walking#walking-as-the-player-avatar-pro).
 
 The desktop view rides a boom behind and above the avatar's shoulder. In **Over the Shoulder**:
 

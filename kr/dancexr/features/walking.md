@@ -7,7 +7,7 @@ toc: true
 
 # 걷기
 
-DanceXR Native에서 캐릭터는 NVIDIA MotionBricks가 실시간으로 생성하는 모션을 사용해 원하는 곳으로 **걸어갑니다**. 각 걸음은 캐릭터 고유의 걸음걸이로 한 발씩 계획되며, 가구와 다른 액터, 벽을 피해 이동하고 마지막에는 지정한 방향을 바라보며 멈춥니다. 대기 상태로 두면 액터가 스스로 방 안을 **거닙니다**.
+DanceXR Native에서 목적지를 지정하면 액터가 NVIDIA MotionBricks에서 실시간으로 생성한 모션으로 걸어갑니다. 액터마다 걸음걸이가 다르며, 가구와 다른 액터, 벽을 피해 지정한 방향을 바라보며 멈춥니다. 대기 중인 액터는 방 안을 스스로 거닐 수도 있습니다.
 
 걷기와 거닐기는 모든 에디션에서 무료입니다.
 
@@ -26,6 +26,7 @@ DanceXR Native에서 캐릭터는 NVIDIA MotionBricks가 실시간으로 생성�
 액터가 걸어가는 동안 목적지에 파란색 마커가 남아 있습니다. 언제든 다른 곳을 지정하면 현재 위치에서 바로 경로를 바꿉니다.
 
 **게임패드**: 카메라로 조준하고 십자 패드로 마커를 돌린 뒤 **A**를 눌러 이동합니다.
+
 **VR**: 컨트롤러로 가리키고 **A**를 누릅니다. **A**를 누른 채 손목을 돌려 바라볼 방향을 정한 뒤 놓으세요.
 
 선택한 액터를 좌클릭으로 드래그하면 이전처럼 걷지 않고 직접 이동합니다. 선택을 해제하려면 **Backspace**(또는 **B**)를 누르거나 배지의 **×**를 클릭합니다.
@@ -86,8 +87,8 @@ Wander When Idle 행을 열면 **Pace**(Calm, Normal, Lively), **Area Radius**, 
 | **Max Speed** | 걸을 수 있는 최고 속도. 각 이동은 거리에 맞춰 이 한도 내에서 속도를 정합니다. |
 | **Sit from the Walk** | 좌석으로 보낸 액터가 멈추지 않고 걸어온 흐름 그대로 앉습니다. |
 | **Route Around Obstacles** | 소품과 다른 액터를 통과하지 않고 피해 걸어갑니다. |
-| **Avoid Scene Walls** | 불러온 스테이지의 벽과 가구도 장애물로 인식해 피합니다. |
-| **Use Scene Furniture** | 불러온 스테이지에서 감지된 의자, 소파, 테이블에 앉거나 사용할 수 있게 합니다. [가구와 어포던스](affordances)를 참고하세요. |
+| **Avoid Scene Walls** | 불러온 무대의 벽과 가구도 장애물로 인식해 피합니다. |
+| **Use Scene Furniture** | 불러온 무대에서 감지된 의자, 소파, 테이블에 앉거나 사용할 수 있게 합니다. [가구 사용](affordances)를 참고하세요. |
 | **Wander When Idle** | 대기 중인 액터가 스스로 거닙니다. |
 | **Walk Keys Follow Camera** | 플레이어 아바타용: W는 카메라에서 멀어지는 방향, A는 카메라 왼쪽으로 걷습니다. |
 
@@ -99,7 +100,7 @@ Wander When Idle 행을 열면 **Pace**(Calm, Normal, Lively), **Area Radius**, 
 
 ## 관련 페이지
 
-- [가구와 어포던스](affordances)
+- [가구 사용](affordances)
 - [상호작용](interactions)
 - [플레이어 아바타](player_avatar)
 - [포메이션](formation)

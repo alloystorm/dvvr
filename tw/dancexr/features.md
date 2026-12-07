@@ -23,16 +23,16 @@ feature_sections:
         badge_type: new
       - title: 行走
         link: /tw/dancexr/features/walking
-        badge: "2026.12"
+        badge: 2026.12
         badge_type: new
-      - title: 家具與可供性
+      - title: 使用家具
         link: /tw/dancexr/features/affordances
-        badge: "2026.12"
+        badge: 2026.12
         badge_type: new
       - title: 互動
         link: /tw/dancexr/features/interactions
-        badge: "2026.12 | Pro"
-        badge_type: new
+        badge: 2026.12 · PRO
+        badge_type: pro
       - title: 擺姿工具
         link: /tw/dancexr/features/pose_tool
         badge: 2026.11

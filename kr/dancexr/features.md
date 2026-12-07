@@ -23,16 +23,16 @@ feature_sections:
         badge_type: new
       - title: 걷기
         link: /kr/dancexr/features/walking
-        badge: "2026.12"
+        badge: 2026.12
         badge_type: new
-      - title: 가구와 어포던스
+      - title: 가구 사용
         link: /kr/dancexr/features/affordances
-        badge: "2026.12"
+        badge: 2026.12
         badge_type: new
       - title: 상호작용
         link: /kr/dancexr/features/interactions
-        badge: "2026.12 | Pro"
-        badge_type: new
+        badge: 2026.12 · PRO
+        badge_type: pro
       - title: 포즈 도구
         link: /kr/dancexr/features/pose_tool
         badge: 2026.11

@@ -17,7 +17,7 @@ toc: true
 
 **Body**가 입을 몸을 고릅니다.
 
-- **Dummy (male, upper body)**, 기본값.
+- Native 2026.12의 기본 모델은 **Leo**입니다. Native 2026.11의 기본 모델은 **Dummy (male, upper body)**였습니다.
 - **Actor model**: 원하는 모델. 선택한 액터, 내장 Dummy, 라이브러리의 모델(zip 팩 안의 모델 포함) 중에서 고를 수 있습니다. 최근 사용한 모델과 즐겨찾기는 선택기에 남습니다.
 
 **Avatar Scale**과 **Fit to My Height**로 몸을 나에게 맞춥니다.
@@ -30,6 +30,8 @@ toc: true
 - 앉기: **Legs**(다리를 앉는 방식. 다리나 발목을 꼬면 **Right Leg on Top**), **Arms**, 앉을 **Chair**. Chair는 당신과 함께 돌고 멀어지면 굴러서 따라오는 회전의자입니다. 좌석이 바닥에 비해 너무 높으면 다리가 허공에 매달립니다.
 
 ## 오버 더 숄더(데스크톱)
+
+Native 2026.12에서는 **Camera > Player Avatar > Posture**를 **Walking**으로 설정하면 데스크톱에서 WASD로 걸을 수 있습니다. [걷기](walking)를 참고하세요.
 
 데스크톱 시점은 아바타의 어깨 뒤쪽 위에 있는 붐 위에 놓입니다. **Over the Shoulder**에서:
 

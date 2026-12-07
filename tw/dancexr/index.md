@@ -415,10 +415,10 @@ PC 版每月 1 日在 Patreon 搶先發布，15 日左右進入 Steam 測試版�
   <p class="release-version">最新 — 2026.12</p>
   <p class="release-headline">2026年12月</p>
   <div class="release-items">
-    <div class="release-item">角色以各自步態行走與漫步</div>
-    <div class="release-item">在家具上坐下、倚靠與躺下</div>
+    <div class="release-item">走到指定位置，也能在待機時自動漫步</div>
+    <div class="release-item">在家具上坐下、倚靠或躺下</div>
     <div class="release-item">雙人互動與可行走的玩家化身</div>
-    <div class="release-item">Glass Loft 房間、內建角色與 Windows 10</div>
+    <div class="release-item">Glass Loft 房間、內建角色與 Windows 10 支援</div>
   </div>
   <a href="releases/2026.12" class="btn-ghost">完整版本說明</a>
 </div>

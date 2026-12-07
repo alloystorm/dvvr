@@ -17,7 +17,7 @@ toc: true
 
 **Body** 選擇你所穿戴的身體：
 
-- **Dummy (male, upper body)**，預設選項。
+- Native 2026.12 預設使用 **Leo**。Native 2026.11 的預設模型是 **Dummy (male, upper body)**。
 - **Actor model**：任意你選擇的模型。可選所選角色、內建 Dummy，或資料庫中的模型（包括 zip 包內的模型）。選擇器會保留最近使用和收藏的模型。
 
 **Avatar Scale** 和 **Fit to My Height** 讓身體與你相符。
@@ -30,6 +30,8 @@ toc: true
 - 坐姿：**Legs**（腿的坐法，交叉腿或腳踝時可用 **Right Leg on Top**）、**Arms**，以及可坐的 **Chair**：一張會隨你轉動、並在你走開時滾動跟隨的旋轉椅。如果座位相對地面太高，雙腿就會懸空。
 
 ## 過肩視角（桌面端）
+
+在 Native 2026.12 的桌面模式中，將 **Camera > Player Avatar > Posture** 設為 **Walking**，即可使用 WASD 行走。請參閱[行走](walking)。
 
 桌面端視角掛在化身肩後上方的懸臂上。在 **Over the Shoulder** 中：
 
