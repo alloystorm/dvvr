@@ -23,55 +23,55 @@ feature_sections:
         badge_type: new
       - title: Pose Tool
         link: /dancexr/features/pose_tool
-        badge: "2026.11"
+        badge: 2026.11
         badge_type: new
       - title: Body Paint and Spray
         link: /dancexr/features/paint_and_spray
-        badge: "2026.11"
+        badge: 2026.11
         badge_type: new
       - title: Player Avatar
         link: /dancexr/features/player_avatar
-        badge: "2026.11"
+        badge: 2026.11
         badge_type: new
       - title: Stockings
         link: /dancexr/features/stockings
-        badge: "2026.11"
+        badge: 2026.11
         badge_type: new
       - title: Record Scene
         link: /dancexr/features/record_scene
-        badge: "2026.11"
+        badge: 2026.11
         badge_type: new
-      - title: Discovery App
+      - title: DanceXR Discovery
         link: /dancexr/features/discovery
         image: /images/slideshows/tools/Introducing%20DanceXR%20Discovery%20%5BbMtgN0cNJm8%5D.webp
         video: "https://www.youtube.com/watch?v=bMtgN0cNJm8"
-        badge: "2025.6 | Asset Acquisition Made Effortless"
+        badge: "2025.6 | Asset search"
         badge_type: new
       - title: DanceXR Operator
         link: /dancexr/features/operator
         image: /images/slideshows/dancexr/logo-black.jpg
         badge: "2026.5 | Dedicated AI Backend"
         badge_type: new
-      - title: AI Powered Voice Chat
+      - title: AI Voice Chat
         link: /dancexr/features/ai_chat
         image: /images/slideshows/load_play/e2f4a1b6f2ab26b476aba086260cdf3dd89fcc59.jpg
         badge: PRO
         badge_type: pro
-      - title: "Offline Render & Recording"
+      - title: "Offline Rendering & Recording"
         link: /dancexr/creator
         image: /images/features/youtube/B2a_BGe7r1U.jpg
         video: "https://www.youtube.com/watch?v=B2a_BGe7r1U"
         badge: PC · CREATOR
   - title: AI Features
     hub_url: /dancexr/ai
-    hub_summary: DanceXR Operator runs a local AI backend on your hardware, powering voice chat, conversational roleplay, and asset discovery — no cloud required.
+    hub_summary: Run DanceXR Operator locally to power voice chat, roleplay, and asset discovery.
     tiles:
       - title: DanceXR Operator
         link: /dancexr/features/operator
         image: /images/slideshows/dancexr/logo-black.jpg
         badge: 2026.5
         badge_type: new
-      - title: AI Powered Voice Chat
+      - title: AI Voice Chat
         link: /dancexr/features/ai_chat
         image: /images/slideshows/load_play/e2f4a1b6f2ab26b476aba086260cdf3dd89fcc59.jpg
         badge: PRO
@@ -79,7 +79,7 @@ feature_sections:
   - title: Model Support
     light: true
     hub_url: /dancexr/actors
-    hub_summary: Load PMX/MMD, XPS, FBX, or VRM character models, position and configure them, and stage multi-actor scenes with formations and playlists.
+    hub_summary: Load PMX (MMD), XPS, FBX, or VRM character models. Position actors, arrange formations, and manage actor playlists.
     subsections:
       - title: "Content & Loading"
         tiles:
@@ -113,7 +113,7 @@ feature_sections:
             link: /dancexr/features/bone_mapper
             image: /images/features/youtube/9YTX9seWLK4.webp
             video: "https://www.youtube.com/watch?v=9YTX9seWLK4"
-          - title: Physics
+          - title: PMX Model Physics
             link: /dancexr/features/pmx_physics
             image: /images/features/youtube/limT_kMRp8s.webp
             video: "https://www.youtube.com/watch?v=limT_kMRp8s"
@@ -160,7 +160,7 @@ feature_sections:
             badge_type: new
   - title: Appearance
     hub_url: /dancexr/appearance
-    hub_summary: "A layered system: dressing toggles, swappable textures, per-slot materials (skin, hair, eyes, lips, opaque, transparent), and overlay effects."
+    hub_summary: Change outfits and textures, adjust materials by slot, and apply overlays such as body paint.
     subsections:
       - title: Dressing
         tiles:
@@ -232,7 +232,7 @@ feature_sections:
   - title: Physics
     light: true
     hub_url: /dancexr/physics
-    hub_summary: Per-body-part rigs for hair, skirt, breast, dangling, cloth, soft body, and ragdoll. PMX models bring built-in physics; XPS models are configured from scratch.
+    hub_summary: Use the physics built into PMX models or configure physics for XPS models. Simulate hair, clothing, soft bodies, and ragdolls.
     subsections:
       - title: Simulation
         tiles:
@@ -240,7 +240,7 @@ feature_sections:
             link: /dancexr/features/simulation
             image: /images/features/youtube/8wOB11Afz7k.webp
             video: "https://www.youtube.com/watch?v=8wOB11Afz7k"
-          - title: Simulation
+          - title: Cloth Simulation
             link: /dancexr/features/cloth_simulation
             image: /images/features/youtube/Lz9UC59LLXo.webp
             video: "https://www.youtube.com/watch?v=Lz9UC59LLXo"
@@ -280,13 +280,13 @@ feature_sections:
             link: /dancexr/features/skirt_physics
             image: /images/features/youtube/a6aEDeWmsIM.webp
             video: "https://www.youtube.com/watch?v=a6aEDeWmsIM"
-          - title: Boobs Physics
+          - title: Breast Physics
             link: /dancexr/features/boobs_physics
             image: /images/features/youtube/JtOmvEBmQFQ.webp
             video: "https://www.youtube.com/watch?v=JtOmvEBmQFQ"
             badge: PRO
             badge_type: pro
-          - title: Softbody Physics
+          - title: Soft Body Physics
             link: /dancexr/features/softbody_physics
             image: /images/features/youtube/JtOmvEBmQFQ.webp
             video: "https://www.youtube.com/watch?v=JtOmvEBmQFQ"
@@ -297,7 +297,7 @@ feature_sections:
             image: /images/slideshows/character/XPS%20model%20physics%20setup%20examples%20%5B2VOh5Mt_Jm0%5D.webp
   - title: "Motion & Media"
     hub_url: /dancexr/motion
-    hub_summary: Motion sources (VMD/BVH files, dance sets, procedural, keyframe, remix), settings hierarchy, layering vs override, and music-synced playback.
+    hub_summary: Play VMD and BVH motions, use dance sets or generate procedural motions, then layer motions and sync playback to music.
     subsections:
       - title: Procedural Motion
         tiles:
@@ -347,7 +347,7 @@ feature_sections:
           - title: Spatial Audio
             link: /dancexr/features/spatial_audio
             badge: 2024.9
-          - title: LipSync
+          - title: Lip Sync
             link: /dancexr/features/lipsync
             image: /images/slideshows/tools/Auto%20LipSync%20Demo%20-%20DanceXR%202024.9%20%5BEIEAJ45WphQ%5D.webp
             video: "https://www.youtube.com/watch?v=EIEAJ45WphQ"
@@ -381,7 +381,7 @@ feature_sections:
             link: /dancexr/features/playback_options
             image: /images/slideshows/motion/DanceXR%201.4.6%20Motion%20Loop%20Control%20%5BnyeiDoQbYaE%5D.webp
             video: "https://www.youtube.com/watch?v=nyeiDoQbYaE"
-          - title: Assigning Motion
+          - title: Assign Motion
             link: /dancexr/features/assign_motion
             image: /images/slideshows/motion/DanceXR%201.4.6%20Motion%20Loop%20Control%20%5BnyeiDoQbYaE%5D.webp
           - title: Secondary Motion
@@ -502,23 +502,23 @@ feature_sections:
             image: /images/slideshows/environment/Leifang%20-%20As%20You%20Like%20It%20-%20Group%20Dance%20%5BZgmCbzNs7EU%5D.webp
             badge: 2024.1 · PRO
             badge_type: pro
-          - title: Raytracing Effects
+          - title: Ray Tracing Effects
             link: /dancexr/features/raytracing
             image: /images/features/youtube/q1hFsp8GiHQ.webp
             video: "https://www.youtube.com/watch?v=q1hFsp8GiHQ"
             badge: PC
-  - title: Cinematic Camera
+  - title: Cinematic Cameras
     hub_url: /dancexr/cameras
-    hub_summary: Six camera modes — Freefly, Auto, Orbit, One-shot, Concert, First Person — each tuned for a different shot style, plus shared parameters and recording considerations.
+    hub_summary: Choose from six camera modes and adjust shared settings for framing and recording.
     tiles:
       - title: Camera Settings
         link: /dancexr/features/camera_settings
         image: /images/slideshows/camera/Controlling%20actor%20motion%20with%20VR%20head%20%26%20hand%20input%20%5BKkGzY28Oj7k%5D.webp
-      - title: "[Freefly Cam]"
+      - title: Freefly Camera
         link: /dancexr/features/freefly_cam
         image: /images/features/youtube/N8azStv5j6s.webp
         video: "https://www.youtube.com/watch?v=N8azStv5j6s"
-      - title: "[Auto Cam]"
+      - title: Auto Camera
         link: /dancexr/features/auto_cam
         image: /images/features/youtube/csv6_H5_Q7k.webp
         video: "https://www.youtube.com/watch?v=csv6_H5_Q7k"
@@ -543,7 +543,7 @@ feature_sections:
             link: /dancexr/controls
             image: /images/features/youtube/5qJ7SwcoZak.webp
             video: "https://www.youtube.com/watch?v=5qJ7SwcoZak"
-          - title: VR Operations
+          - title: VR Controls
             link: /dancexr/vr_operations
             image: /images/slideshows/camera/Controlling%20actor%20motion%20with%20VR%20head%20%26%20hand%20input%20%5BKkGzY28Oj7k%5D.webp
             video: "https://www.youtube.com/watch?v=KkGzY28Oj7k"
@@ -640,7 +640,7 @@ feature_sections:
         link: /dancexr/features/sfb_motion
         badge: NSFW
         badge_type: nsfw
-      - title: "[Sex Motion 3]"
+      - title: Sex Motion 3
         link: /dancexr/features/sex_motion_3
         badge: NSFW
         badge_type: nsfw

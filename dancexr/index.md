@@ -6,8 +6,8 @@ locale: en-US
 lang_path: /dancexr/index
 hero_compact: true
 hero_title: Bring your MMD characters to life on desktop and in VR
-hero_sub: Load PMX or XPS characters, add a VMD dance, and enjoy responsive hair, clothing and camera controls.
-description: Load PMX or XPS characters, add a VMD dance, and enjoy responsive hair, clothing and camera controls.
+hero_sub: Load a PMX or XPS character, play a VMD dance, and see hair and clothing respond to motion. Frame the scene with cinematic cameras.
+description: Load a PMX or XPS character, play a VMD dance, and see hair and clothing respond to motion. Frame the scene with cinematic cameras.
 hero_image: /images/hero.png
 hero_ctas:
   - label: DOWNLOAD NOW
@@ -133,13 +133,13 @@ slideshows:
 {:.section-label}
 Model Support
 
-## Just Load and Play
+## Load a model and play a motion
 
-Most tools require you to manually fix bones, adjust poses, and tweak settings for every model-motion combination. DanceXR handles it automatically.
+DanceXR adapts motions to different models and corrects common bone issues during playback.
 
-- **Universal motion compatibility** — VMD and BVH motions play correctly on any model, whether built for T-pose or A-pose
-- **On-the-fly bone fixes** — common bone structure issues are corrected automatically
-- **PMX and XPS both fully supported** — physics, materials, and pose support for both formats
+- Play VMD and BVH motions made for T-pose or A-pose models.
+- Use the bone mapper to set up XPS models for motion playback.
+- PMX and XPS models support physics, materials, and posing.
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.load_play %}</div>
@@ -154,14 +154,14 @@ Most tools require you to manually fix bones, adjust poses, and tweak settings f
 {:.section-label}
 Life-like Characters
 
-## Alive by Default
+## Characters that react to you
 
-Characters in DanceXR don't just stand still. Without any setup, they breathe, blink, and make eye contact. Load a model and it already feels present.
+Characters breathe, blink, and make eye contact as soon as you load them.
 
-- Actors look at you when you enter their line of sight, and at each other when multiple characters share the stage
-- Procedural breathing layered on top of any motion — always active, regardless of what they're doing
-- **Auto Dance** — generates choreography in real time from music beats and volume
-- Catwalk, idle motions, and motion sequences keep scenes dynamic without manual setup
+- Actors look toward you when you enter their field of view. They also look at each other when they share a stage.
+- Procedural breathing continues while other motions play.
+- **Auto Dance** generates choreography in real time from the beat and volume of the music.
+- Runway walks, idle motions, and motion sequences keep the scene moving without manual setup.
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.alive %}</div>
@@ -173,15 +173,15 @@ Characters in DanceXR don't just stand still. Without any setup, they breathe, b
 <div class="section-inner">
 <div class="section-copy" markdown="1">
 
-## Physics That Move
+## Real-time physics
 
-DanceXR includes a full simulation stack running in real time — hair, cloth, soft body, and skirts all respond to motion.
+Hair, cloth, skirts, and soft bodies respond to motion in real time.
 
 {:.section-label}
 Physics
 
-- **Fully Support PMX Model Physics** — Physics componenets from PMX models are automatically applied, and can be customized per-model with a powerful physics editor
-- **Hair, skirt, and boobs physics** — Easy configuration for XPS models to achieve natural physics simulation in a few clicks
+- **PMX model physics** uses the model’s built-in physics settings. You can adjust them in the physics editor.
+- **Hair, skirt, and breast physics** can be configured for XPS models.
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.physics %}</div>
@@ -195,9 +195,9 @@ Physics
 {:.section-label}
 Simulation
 
-- **Cloth simulation** — real-time parallel-threaded cloth with tearing, dragging, and mesh-to-cloth conversion
-- **XPBD particle dynamics** — Custom built advanced particle based simulation that runs parallel to achieve best efficiency.
-- **Soft body simulation** — Further enhancing XPS physics tools with XPBD
+- **Cloth simulation** supports real-time tearing, dragging, and mesh-to-cloth conversion.
+- **XPBD particle dynamics** uses parallel processing to simulate particles efficiently.
+- **Soft body simulation** uses XPBD to simulate deformable parts of XPS models.
 </div>
 <div>{% include slideshow.html slides=page.slideshows.simulation %}</div>
 </div>
@@ -213,9 +213,9 @@ Appearance
 
 ## Dress Your Characters
 
-Control every aspect of character appearance — from outfit changes to fully custom outfits.
+Customize your characters’ appearance with outfits and accessories.
 
-Switch outfits, toggle accessories, and animate clothing transitions synchronized to music.
+Switch outfits, show or hide accessories, and sync outfit changes to music.
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.dressing %}</div>
@@ -246,7 +246,7 @@ Atmosphere
 Environment
 - **HDR Environment Map** — Use high dynamic range spherical environment maps for realistic lighting and background
 - **Real-time water system** — reflections, refractions, ripples, and underwater physics
-- **Stage models, props, mirrors, lasers, and a full water system**
+- Add stage models, props, mirrors, and lasers to the scene.
 </div>
 <div>{% include slideshow.html slides=page.slideshows.environment %}</div>
 </div>
@@ -260,13 +260,13 @@ Environment
 {:.section-label}
 Cinematography
 
-## Cinematic Camera Tools
+## Cinematic cameras
 
-Multiple camera modes to capture exactly the shot you want.
+Choose a camera mode for the shot you want.
 
-- **Auto Camera** — smart view framing that keeps all actors in frame automatically
-- **Freefly, Orbit, First Person, Fixed (Concert Mode), One-shot**
-- Camera motions from VMD files with full interpolation curve support
+- **Auto Camera** keeps all actors in frame.
+- **Freefly, Orbit, First Person, Fixed (Concert Mode), and One-shot** offer different ways to frame the scene.
+- Play camera motions from VMD files with their interpolation curves.
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.camera %}</div>
@@ -281,9 +281,9 @@ Multiple camera modes to capture exactly the shot you want.
 {:.section-label}
 Graphics
 
-## Stunning Visuals on Every Platform
+## Graphics builds
 
-Choose the build that fits your hardware:
+Choose a build that suits your hardware.
 
 | Build | Focus |
 |-------|-------|
@@ -306,28 +306,28 @@ AI Features
 
 ## Talk to Your Characters
 
-With AI-powered voice chat, your characters respond to you in real time.
+AI voice chat lets characters respond in real time.
 
 - Connect to **OpenAI**, a local LLM (LM Studio, Ollama, Ooba), or a remote GPU service
 - **Built-in TTS** with 900+ voices — each character can have their own
-- **Automatic lipsync** — faces animate as they speak
-- **Voice recognition** — talk to them, not just type
+- **Automatic lip sync** matches mouth movements to speech.
+- **Speech recognition** lets you talk to characters through your microphone.
 
 </div>
 <div class="section-copy" markdown="1">
 
 {:.section-label}
-Creator Edition
+Creator edition
 
-## Record at Any Resolution
+## Record at your chosen resolution
 
-The **Creator Edition** decouples recording from your screen and frame rate.
+The **Creator** edition renders video independently of your display resolution and live frame rate.
 
-- Render 4K video at 60 fps — even on a 1080p monitor that can't sustain that rate live
-- Output **2D, stereoscopic 3D SBS, VR 180, and VR 360** video
-- Offline frame-by-frame rendering — every frame is perfect
+- Render 4K video at 60 fps even if your display is 1080p or your PC can’t sustain 60 fps in real time.
+- Export video in **2D, side-by-side (SBS) stereoscopic 3D, VR 180, or VR 360**.
+- Offline rendering processes each frame individually.
 
-[Available on Patreon →](download){: .btn-ghost}
+[See Creator download options →](download){: .btn-ghost}
 
 </div>
 </div>
@@ -392,7 +392,7 @@ Pricing
 
 </div>
 <div class="editions-header" markdown="1">
-  DanceXR is also available on Android, iOS and Quest VR — the same core features, optimised for your device. Check out the download page for details.
+  DanceXR is also available on Android, iOS, and Meta Quest. See the [download page](download) for platform details.
 </div>
 </section>
 

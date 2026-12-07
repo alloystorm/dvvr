@@ -1,19 +1,19 @@
 ---
 layout: home
-title: DanceXR — 어떤 모델이든, 어디서나 애니메이션
+title: DanceXR — 캐릭터 모델 뷰어와 모션 플레이어
 toc: false
 locale: ko-KR
 lang_path: /dancexr/index
 hero_compact: true
-hero_title: 데스크톱과 VR에서 MMD 캐릭터에 생동감을
-hero_sub: PMX 또는 XPS 캐릭터와 VMD 댄스를 불러오고, 움직임에 반응하는 머리카락과 의상, 카메라 조작을 즐기세요.
-description: PMX 또는 XPS 캐릭터와 VMD 댄스를 불러오고, 움직임에 반응하는 머리카락과 의상, 카메라 조작을 즐기세요.
+hero_title: 데스크톱과 VR에서 MMD 캐릭터를 움직여 보세요
+hero_sub: PMX 또는 XPS 캐릭터를 불러와 VMD 댄스 모션을 재생해 보세요. 움직임에 따라 머리카락과 의상이 흔들리고, 카메라로 원하는 구도를 잡을 수 있습니다.
+description: PMX 또는 XPS 캐릭터를 불러와 VMD 댄스 모션을 재생해 보세요. 움직임에 따라 머리카락과 의상이 흔들리고, 카메라로 원하는 구도를 잡을 수 있습니다.
 hero_image: /images/hero.png
 hero_ctas:
   - label: 지금 다운로드
     url: /kr/dancexr/download
     style: neon
-  - label: 브라우저로 체험
+  - label: 브라우저에서 체험
     url: /kr/dancexr/play
     style: neon-ghost
 
@@ -133,13 +133,13 @@ slideshows:
 {:.section-label}
 모델 지원
 
-## 그냥 로드하고 재생하세요
+## 모델을 불러와 모션 재생하기
 
-대부분의 도구는 모든 모델-모션 조합에 대해 귀하가 수동으로 뼈대를 수정하고, 포즈를 조정하고, 설정을 미세 조정해야 합니다. DanceXR은 이를 자동으로 처리합니다.
+DanceXR은 모델에 맞게 모션을 조정하고, 재생 중 흔히 발생하는 본 구조 문제를 자동으로 수정합니다.
 
-- **범용 모션 호환성** — VMD 및 BVH 모션은 T-포즈 또는 A-포즈용으로 제작되었든 모든 모델에서 올바르게 재생됩니다.
-- **실시간 뼈대 수정** — 일반적인 뼈대 구조 문제가 자동으로 수정됩니다.
-- **PMX 및 XPS 완벽 지원** — 두 형식 모두 물리, 재질 및 포즈 지원
+- T 포즈 또는 A 포즈를 기준으로 제작한 VMD 및 BVH 모션을 재생할 수 있습니다.
+- XPS 모델에서 모션을 재생하려면 본 매퍼에서 본을 매핑하세요.
+- PMX와 XPS 모델 모두 물리 시뮬레이션, 재질, 포즈를 지원합니다.
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.load_play %}</div>
@@ -154,14 +154,14 @@ slideshows:
 {:.section-label}
 실물 같은 캐릭터
 
-## 기본적으로 살아 움직임
+## 시선과 움직임으로 반응하는 캐릭터
 
-DanceXR의 캐릭터는 그냥 서 있지 않습니다. 아무런 설정 없이 숨을 쉬고, 눈을 깜빡이고, 눈을 맞춥니다. 모델을 로드하면 이미 존재하는 것처럼 느껴집니다.
+캐릭터를 불러오면 별도의 설정 없이 숨을 쉬고, 눈을 깜빡이고, 시선을 맞춥니다.
 
-- 당신이 시야에 들어오면 배우들이 당신을 쳐다보고, 여러 캐릭터가 무대에 있으면 서로를 쳐다봅니다.
-- 모든 모션 위에 겹쳐지는 절차적 호흡 — 뭘 하든 항상 활성화
-- **자동 댄스** — 음악 비트와 볼륨에서 실시간으로 안무 생성
-- 캣워크, 대기 모션 및 모션 시퀀스로 수동 설정 없이 сцен를 역동적으로 유지
+- 액터의 시야에 들어가면 액터가 플레이어를 바라봅니다. 같은 무대에 있는 액터끼리도 시선을 주고받습니다.
+- 다른 모션을 재생하는 동안에도 호흡 동작이 자동으로 이어집니다.
+- **자동 댄스**는 음악의 박자와 음량에 맞춰 실시간으로 안무를 생성합니다.
+- 런웨이 모션, 대기 모션, 모션 시퀀스를 사용하면 별도 설정 없이도 씬에 움직임을 더할 수 있습니다.
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.alive %}</div>
@@ -173,15 +173,15 @@ DanceXR의 캐릭터는 그냥 서 있지 않습니다. 아무런 설정 없이 
 <div class="section-inner">
 <div class="section-copy" markdown="1">
 
-## 움직이는 물리
+## 실시간 물리 시뮬레이션
 
-DanceXR에는 실시간으로 실행되는 전체 시뮬레이션 스택이 포함되어 있어 머리카락, 옷, 부드러운 몸체 및 치마가 모션에 반응합니다.
+머리카락, 천, 치마, 소프트 바디가 모션에 맞춰 실시간으로 움직입니다.
 
 {:.section-label}
 물리
 
-- **PMX 모델 물리 완벽 지원** — PMX 모델의 물리 구성 요소가 자동으로 적용되며, 강력한 물리 편집기를 통해 모델별로 사용자 지정할 수 있습니다.
-- **머리카락, 치마, 가슴 물리** — XPS 모델을 위한 쉬운 구성으로 몇 번의 클릭만으로 자연스러운 물리 시뮬레이션 구현
+- **PMX 모델 물리**에는 모델에 포함된 설정이 적용됩니다. 물리 편집기에서 모델별로 조정할 수 있습니다.
+- XPS 모델에는 **머리카락, 치마, 가슴 물리**를 설정할 수 있습니다.
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.physics %}</div>
@@ -195,9 +195,9 @@ DanceXR에는 실시간으로 실행되는 전체 시뮬레이션 스택이 포�
 {:.section-label}
 시뮬레이션
 
-- **천 시뮬레이션** — 찢기, 드래그 및 메쉬-천 변환이 있는 실시간 병렬 스레드 천 시뮬레이션
-- **XPBD 파티클 다이내믹스** — 최고의 효율성을 달성하기 위해 병렬로 실행되는 맞춤형 고급 파티클 기반 시뮬레이션
-- **소프트 바디 시뮬레이션** — XPBD로 XPS 물리 도구를 더욱 강력하게 향상
+- **천 시뮬레이션**에서는 천을 실시간으로 찢거나 끌 수 있고, 메시를 천으로 변환할 수도 있습니다.
+- **XPBD 파티클 다이내믹스**는 병렬 처리로 파티클을 효율적으로 시뮬레이션합니다.
+- **소프트 바디 시뮬레이션**은 XPBD로 XPS 모델의 변형되는 부위를 구현합니다.
 </div>
 <div>{% include slideshow.html slides=page.slideshows.simulation %}</div>
 </div>
@@ -209,13 +209,13 @@ DanceXR에는 실시간으로 실행되는 전체 시뮬레이션 스택이 포�
 <div class="section-copy" markdown="1">
 
 {:.section-label}
-외형
+외관
 
 ## 캐릭터 옷 입히기
 
-Control every aspect of character appearance — from outfit changes to fully custom outfits.
+의상과 액세서리로 캐릭터의 외관을 꾸밀 수 있습니다.
 
-Switch outfits, toggle accessories, and animate clothing transitions synchronized to music.
+의상을 바꾸거나 액세서리를 표시하고 숨길 수 있으며, 음악에 맞춰 의상을 바꿀 수도 있습니다.
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.dressing %}</div>
@@ -246,7 +246,7 @@ Switch outfits, toggle accessories, and animate clothing transitions synchronize
 환경
 - **HDR 환경 맵** — 사실적인 조명 및 배경을 위해 하이 다이내믹 레인지 구형 환경 맵을 사용하세요
 - **실시간 물 시스템** — 반사, 굴절, 잔물결 및 수중 물리
-- **무대 모델, 소품, 거울, 레이저 및 전체 물 시스템**
+- 씬에 무대 모델, 소품, 거울, 레이저를 추가할 수 있습니다.
 </div>
 <div>{% include slideshow.html slides=page.slideshows.environment %}</div>
 </div>
@@ -260,13 +260,13 @@ Switch outfits, toggle accessories, and animate clothing transitions synchronize
 {:.section-label}
 촬영
 
-## 시네마틱 카메라 도구
+## 시네마틱 카메라
 
-원하는 샷을 정확히 포착하기 위한 다양한 카메라 모드.
+원하는 구도에 맞춰 카메라 모드를 선택하세요.
 
-- **자동 카메라** — 모든 액터를 프레임 안에 자동으로 유지하는 스마트 뷰 프레이밍
-- **프리플라이, 궤도, 1인칭, 고정(콘서트 모드), 원샷**
-- 보간 곡선 지원을 갖춘 VMD 파일의 카메라 모션
+- **자동 카메라**는 모든 액터가 화면 안에 들어오도록 구도를 잡습니다.
+- **프리플라이, 궤도, 1인칭, 고정(콘서트 모드), 원샷**으로 다양한 구도를 연출할 수 있습니다.
+- VMD 파일의 카메라 모션을 보간 곡선과 함께 재생할 수 있습니다.
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.camera %}</div>
@@ -281,15 +281,15 @@ Switch outfits, toggle accessories, and animate clothing transitions synchronize
 {:.section-label}
 그래픽
 
-## 모든 플랫폼에서 놀라운 비주얼
+## 그래픽 빌드
 
-하드웨어에 맞는 빌드를 선택하세요:
+하드웨어에 맞는 빌드를 선택하세요.
 
 | 빌드 | 중점 |
 |-------|-------|
 | **RT** | 레이 트레이싱 — 반사, 글로벌 일루미네이션, 앰비언트 오클루전, 접촉 그림자 |
 | **HD** | 높은 시각적 품질, 균형 잡힌 성능 |
-| **LW** | 최적화된 프레임 속도 — 모바일 및 Quest에 최적 |
+| **LW** | 최적화된 프레임률 — 모바일 및 Quest에 최적 |
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.render %}</div>
@@ -306,28 +306,28 @@ AI 기능
 
 ## 캐릭터와 말하기
 
-AI 기반 음성 채팅을 통해 캐릭터가 실시간으로 응답합니다.
+AI 음성 채팅에서 캐릭터가 실시간으로 응답합니다.
 
 - **OpenAI**, 로컬 LLM(LM Studio, Ollama, Ooba) 또는 원격 GPU 서비스에 연결
 - 900개 이상의 음성이 있는 **내장 TTS** — 각 캐릭터가 자신만의 음성을 가질 수 있습니다.
-- **자동 립싱크** — 말할 때 얼굴이 애니메이션됩니다.
-- **음성 인식** — 타이핑뿐만 아니라 말을 걸 수 있습니다.
+- **자동 립싱크**가 음성에 맞춰 입 모양을 움직입니다.
+- **음성 인식**을 사용해 마이크로 캐릭터와 대화할 수 있습니다.
 
 </div>
 <div class="section-copy" markdown="1">
 
 {:.section-label}
-크리에이터 에디션
+Creator 에디션
 
-## 모든 해상도에서 녹화
+## 원하는 해상도로 녹화
 
-**Creator Edition**은 녹화를 화면이나 프레임 속도에서 분리합니다.
+**Creator** 에디션에서는 화면 해상도와 실시간 프레임률에 관계없이 영상을 렌더링할 수 있습니다.
 
-- 실시간으로 그 속도를 유지할 수 없는 1080p 모니터에서도 60fps로 4K 비디오 렌더링
-- **2D, 입체 3D SBS, VR 180, VR 360** 비디오 출력
-- 오프라인 프레임 단위 렌더링 — 모든 프레임이 완벽합니다
+- 1080p 모니터를 사용하거나 PC가 실시간으로 60 fps를 유지하기 어려운 경우에도 4K 영상을 60 fps로 렌더링할 수 있습니다.
+- **2D, 좌우 분할 방식의 입체 3D(SBS), VR 180, VR 360** 형식으로 영상을 내보낼 수 있습니다.
+- 오프라인 렌더링은 프레임을 하나씩 처리합니다.
 
-[Patreon에서 이용 가능 →](download){: .btn-ghost}
+[Creator 다운로드 옵션 보기 →](download){: .btn-ghost}
 
 </div>
 </div>
@@ -355,7 +355,7 @@ AI 기반 음성 채팅을 통해 캐릭터가 실시간으로 응답합니다.
       <li>모든 VMD / BVH 모션 재생</li>
       <li>전체 환경 시스템</li>
       <li class="locked">무대 위 액터 한 명</li>
-      <li class="locked">고급 기능 잠금</li>
+      <li class="locked">고급 기능은 유료 에디션에서 이용 가능</li>
     </ul>
     <a href="download" class="edition-cta">무료 다운로드</a>
   </div>
@@ -367,7 +367,7 @@ AI 기반 음성 채팅을 통해 캐릭터가 실시간으로 응답합니다.
     <div class="edition-divider"></div>
     <ul class="edition-features">
       <li>Free의 모든 기능 포함</li>
-      <li>다중 액터 장면</li>
+      <li>여러 액터가 함께하는 씬</li>
       <li>XPS 물리 &amp; 절차적 댄스</li>
       <li>모든 고급 기능</li>
       <li>Pro는 성인 콘텐츠 지원</li>
@@ -383,7 +383,7 @@ AI 기반 음성 채팅을 통해 캐릭터가 실시간으로 응답합니다.
     <ul class="edition-features">
       <li>Pro의 모든 기능 포함</li>
       <li>오프라인 프레임 단위 렌더링</li>
-      <li>4K, VR 180 &amp; VR 360 비디오</li>
+      <li>4K, VR 180 &amp; VR 360 영상</li>
       <li>새 기능 한 달 먼저 이용</li>
     </ul>
     <a href="https://www.patreon.com/dvvr" class="edition-cta" onclick="gtag('event', 'store_link_click', { 'event_category': 'engagement', 'event_label': 'Join on Patreon' });">Patreon 가입</a>
@@ -392,7 +392,7 @@ AI 기반 음성 채팅을 통해 캐릭터가 실시간으로 응답합니다.
 
 </div>
 <div class="editions-header" markdown="1">
-  DanceXR은 Android, iOS, Quest VR에서도 이용할 수 있습니다 — 동일한 핵심 기능이 디바이스에 맞게 최적화되어 있습니다. 자세한 내용은 [다운로드 페이지](download)를 확인하세요.
+  Android, iOS, Meta Quest에서도 DanceXR을 이용할 수 있습니다. 플랫폼별 자세한 내용은 [다운로드 페이지](download)를 확인하세요.
 </div>
 </section>
 

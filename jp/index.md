@@ -46,9 +46,9 @@ slideshows:
 
 ## DanceXR
 
-PMX/MMDおよびXNALara/XPSモデル用のキャラクターモデルビューアーおよびモーションプレイヤー。
+PMX（MMD）や XPS（XNALara）のキャラクターモデルを読み込み、VMD や BVH のモーションを再生できます。
 
-PC、Mac、Android、Meta Quest VRで、あらゆるキャラクターをどこでもアニメーション化。手動でのボーン調整なしで、どのモデルでもVMD/BVHモーションを正しく再生します。完全な物理シミュレーション、AI音声チャット、シネマティックカメラ、そしてオフラインVR動画レンダリング用のCreator Editionが含まれています。
+PC、Mac、Android、Meta Quest に対応。リアルタイム物理演算、AI 音声チャット、シネマティックカメラを利用できます。Creator エディションでは、VR 動画もオフラインでレンダリングできます。
 
 [詳細を見る](/jp/dancexr){: .btn .btn-primary} [ダウンロード](/jp/dancexr/download){: .btn .btn-secondary}
 
@@ -67,9 +67,9 @@ PC、Mac、Android、Meta Quest VRで、あらゆるキャラクターをどこ�
 
 ## ComfyStudio
 
-ComfyUIの画像および動画生成用のWebベースのプロジェクトワークスペース。
+ComfyUI で生成する画像や動画を、ブラウザーからプロジェクト単位で管理できます。
 
-実行中のComfyUIインスタンスに接続し、生成作業をプロジェクトに整理します。プロンプトのキューイング、生成の進捗のリアルタイム追跡、モデルのチェックポイントやLoRAテンプレートの管理など、すべてクリーンなブラウザインターフェースから行えます。
+実行中の ComfyUI に接続して、プロンプトをキューに追加し、生成の進捗をリアルタイムで確認できます。モデルのチェックポイントや LoRA テンプレートも管理できます。
 
 [詳細を見る](/comfystudio){: .btn .btn-primary} [GitHub](https://github.com/alloystorm/comfystudio){: .btn .btn-secondary}
 
@@ -90,7 +90,7 @@ ComfyUIの画像および動画生成用のWebベースのプロジェクトワ�
 
 MMDのVMDモーションファイルをPNG画像やNumPy配列に変換するPythonユーティリティ。
 
-モーションデータをポータブルな16ビットPNGやNPYファイルにエンコードし、外部ソフトウェアなしで3Dモーションをプレビューし、アクターとカメラのVMDファイルをマージし、VMDフォーマットに戻すことができます。17MBのVMDファイルは、人間が読める状態を保ちながら約1.2MBのPNGに圧縮されます。
+モーションデータをポータブルな16ビットPNGやNPYファイルにエンコードし、外部ソフトウェアなしで3Dモーションをプレビューし、アクターとカメラのVMDファイルをマージし、VMDフォーマットに戻すことができます。たとえば 17 MB の VMD ファイルを、画像ビューアーで確認できる約 1.2 MB の PNG に変換できます。
 
 [詳細を見る](/vmd2png){: .btn .btn-primary} [GitHub](https://github.com/alloystorm/vmd2png){: .btn .btn-secondary}
 
@@ -111,7 +111,7 @@ MMDのVMDモーションファイルをPNG画像やNumPy配列に変換するPyt
 
 Web、デスクトップ、モバイル向けのクロスプラットフォームのアコースティックピアノアプリ。
 
-高品質なアコースティックグランドピアノのサウンドフォントを備えたプレイアブルなピアノ。最新のブラウザで直接実行でき、インストールは不要です。
+グランドピアノの音色で、ブラウザーからすぐに演奏できます。
 
 [今すぐ試す](https://alloystorm.github.io/shiftpiano/){: .btn .btn-primary} [詳細を見る](/shiftpiano){: .btn .btn-secondary} [GitHub](https://github.com/alloystorm/shiftpiano){: .btn .btn-secondary}
 

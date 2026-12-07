@@ -23,9 +23,9 @@ Character Animation
 
 ## DanceXR
 
-Animate any character, anywhere — on PC, Mac, Android, and Meta Quest VR.
+Animate character models on PC, Mac, Android, and Meta Quest.
 
-Load anime and game character models (PMX / XPS format) and play VMD/BVH motions with no manual bone tweaking. Includes full physics simulation, AI voice chat, cinematic cameras, and a Creator Edition for offline VR video rendering.
+Load PMX or XPS character models and play VMD or BVH motions. DanceXR includes real-time physics, AI voice chat, and cinematic cameras. The Creator edition adds offline video rendering, including VR formats.
 
 [Learn more](/dancexr){: .btn .btn-primary}
 
@@ -51,7 +51,7 @@ Generative AI
 
 ### ComfyStudio
 
-Web-based project workspace for ComfyUI image and video generation. Organizes your work into projects, queues prompts, and tracks generation progress in real time.
+Organize ComfyUI image and video generation into projects, queue prompts, and track progress in real time from your browser.
 
 [Learn more](/comfystudio){: .btn .btn-ghost} [GitHub](https://github.com/alloystorm/comfystudio){: .btn .btn-ghost}
 
@@ -64,7 +64,7 @@ Utilities
 
 ### vmd2png
 
-Python utility for converting MMD VMD motion files to PNG images or NumPy arrays. A 17 MB VMD file compresses to ~1.2 MB PNG while staying human-readable.
+Python utility for converting MMD VMD motion files to PNG images or NumPy arrays. A 17 MB VMD file can become a PNG of about 1.2 MB that you can inspect in an image viewer.
 
 [Learn more](/vmd2png){: .btn .btn-ghost} [GitHub](https://github.com/alloystorm/vmd2png){: .btn .btn-ghost}
 
@@ -77,7 +77,7 @@ Music
 
 ### ShiftPiano
 
-Cross-platform acoustic piano with high-quality soundfonts. Runs directly in any modern browser — no installation required.
+Play an acoustic piano in your browser using high-quality SoundFonts.
 
 [Try it now](https://alloystorm.github.io/shiftpiano/){: .btn .btn-ghost} [GitHub](https://github.com/alloystorm/shiftpiano){: .btn .btn-ghost}
 

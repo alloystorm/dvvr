@@ -5,9 +5,9 @@ toc: false
 locale: zh-CN
 lang_path: /dancexr/index
 hero_compact: true
-hero_title: 让你的 MMD 角色在桌面和 VR 中动起来
-hero_sub: 载入 PMX 或 XPS 角色，添加 VMD 舞蹈，体验随动作响应的头发、衣物与镜头控制。
-description: 载入 PMX 或 XPS 角色，添加 VMD 舞蹈，体验随动作响应的头发、衣物与镜头控制。
+hero_title: 在桌面端和 VR 中让 MMD 角色动起来
+hero_sub: 加载 PMX 或 XPS 角色并播放 VMD 舞蹈动作。头发和服装会随动作摆动，你还可以用电影级摄影机取景。
+description: 加载 PMX 或 XPS 角色并播放 VMD 舞蹈动作。头发和服装会随动作摆动，你还可以用电影级摄影机取景。
 hero_image: /images/hero.png
 hero_ctas:
   - label: 立即下载
@@ -133,13 +133,13 @@ slideshows:
 {:.section-label}
 模型支持
 
-## 一键载入，即刻播放
+## 加载模型并播放动作
 
-大多数工具都需要您手动修复骨骼、调整姿势，并为每个“模型-动作”组合微调设置。DanceXR 会为您自动完成这些操作。
+DanceXR 会根据模型调整动作，并在播放时自动修正常见的骨骼结构问题。
 
-- **通用动作兼容性** — VMD 和 BVH 动作无论是为 T Pose 还是 A Pose 制作，均可在任何模型上正确播放
-- **即时骨骼修复** — 自动修正常见的骨骼结构问题
-- **全面支持 PMX 与 XPS** — 提供两种格式的物理、材质和姿势支持
+- 可播放以 T 姿势或 A 姿势为基准制作的 VMD 和 BVH 动作。
+- 使用骨骼映射工具设置 XPS 模型，即可播放动作。
+- PMX 和 XPS 模型均支持物理模拟、材质和姿势设置。
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.load_play %}</div>
@@ -154,14 +154,14 @@ slideshows:
 {:.section-label}
 逼真的角色
 
-## 默认即是鲜活的
+## 会回应你的角色
 
-DanceXR 中的角色不会只是呆站着。即使没有任何设置，他们也会呼吸、眨眼并与您进行眼神交流。载入模型后，立刻就能感受到他们的存在。
+加载角色后，角色会自动呼吸、眨眼并与你对视。
 
-- 当您进入视线时角色会看向您，当多个角色共用舞台时，他们会互相看着对方
-- 程序化呼吸层叠在任何动作之上 — 无论角色在做什么，总是处于活动状态
-- **自动舞蹈** — 根据音乐节拍和音量实时生成编舞
-- 走秀、待机动作和动作序列让场景保持动态，无需手动设置
+- 进入角色的视野时，角色会看向你。站在同一舞台上的角色也会彼此对视。
+- 播放其他动作时，角色仍会自动保持呼吸动作。
+- **自动舞蹈**会根据音乐的节拍和音量实时生成编舞。
+- 走秀、待机动作和动作序列可直接为场景增添动态效果。
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.alive %}</div>
@@ -173,15 +173,15 @@ DanceXR 中的角色不会只是呆站着。即使没有任何设置，他们也
 <div class="section-inner">
 <div class="section-copy" markdown="1">
 
-## 随之而动的物理系统
+## 实时物理模拟
 
-DanceXR 拥有实时运行的完整物理模拟堆叠 — 头发、布料、软体和裙子都会直接对动作做出反应。
+头发、布料、裙摆和软体会随动作产生实时物理反应。
 
 {:.section-label}
 物理系统
 
-- **完全支持 PMX 模型物理** — 自动应用 PMX 模型的物理组件，并可通过强大的物理编辑器依模型进行自定义
-- **头发、裙子与防重力物理** — XPS 模型的简单设置，只需点击几下即可实现自然的物理模拟
+- **PMX 模型物理**会应用模型自带的物理设置，也可以在物理编辑器中逐一调整。
+- XPS 模型可设置**头发、裙摆和胸部物理模拟**。
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.physics %}</div>
@@ -195,9 +195,9 @@ DanceXR 拥有实时运行的完整物理模拟堆叠 — 头发、布料、软�
 {:.section-label}
 模拟
 
-- **布料模拟** — 具有撕裂、拖拽和网格转布料转换功能的实时并行多线程布料模拟
-- **XPBD 粒子动力学** — 为达到最佳效率而并行运行的定制高级粒子模拟
-- **软体模拟** — 通过 XPBD 进一步增强 XPS 物理工具
+- **布料模拟**支持实时撕裂、拖拽，以及将网格转换为布料。
+- **XPBD 粒子动力学**通过并行处理提高粒子模拟效率。
+- **软体模拟**使用 XPBD 模拟 XPS 模型中可变形的部位。
 </div>
 <div>{% include slideshow.html slides=page.slideshows.simulation %}</div>
 </div>
@@ -213,9 +213,9 @@ DanceXR 拥有实时运行的完整物理模拟堆叠 — 头发、布料、软�
 
 ## 为您的角色装扮
 
-Control every aspect of character appearance — from outfit changes to fully custom outfits.
+使用服装和配饰自定义角色外观。
 
-Switch outfits, toggle accessories, and animate clothing transitions synchronized to music.
+你可以切换服装、显示或隐藏配饰，并随音乐变换造型。
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.dressing %}</div>
@@ -246,7 +246,7 @@ Switch outfits, toggle accessories, and animate clothing transitions synchronize
 环境
 - **HDR 环境贴图** — 使用高动态范围球形环境贴图来获得逼真的光影和背景
 - **实时水体系统** — 反射、折射、涟漪和水下物理
-- **舞台模型、道具、镜子、激光以及完整的水体系统**
+- 可在场景中添加舞台模型、道具、镜子和激光。
 </div>
 <div>{% include slideshow.html slides=page.slideshows.environment %}</div>
 </div>
@@ -260,13 +260,13 @@ Switch outfits, toggle accessories, and animate clothing transitions synchronize
 {:.section-label}
 摄影
 
-## 电影级相机工具
+## 电影级摄影机
 
-多种相机模式可以捕捉到您想要的精确画面。
+根据想要的构图选择摄影机模式。
 
-- **自动相机** — 自动将所有演员保留在画面中的智能视角取景
-- **自由飞行、环绕、第一人称、固定 (演唱会模式)、一镜到底**
-- 支持具有完整插值曲线的 VMD 文件相机动作
+- **自动摄影机**会自动调整取景，让所有角色都留在画面内。
+- 可选择**自由飞行、环绕、第一人称、固定（演唱会模式）或单镜头**等模式。
+- 可播放 VMD 文件中的摄影机动作，并保留插值曲线。
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.camera %}</div>
@@ -281,9 +281,9 @@ Switch outfits, toggle accessories, and animate clothing transitions synchronize
 {:.section-label}
 图形
 
-## 在绝多平台上皆有惊艳的视觉效果
+## 图形构建版本
 
-选择适合您硬件的版本：
+根据设备的硬件选择合适的构建版本。
 
 | 版本 | 专注核心 |
 |-------|-------|
@@ -306,28 +306,28 @@ AI 功能
 
 ## 与您的角色交谈
 
-通过 AI 驱动的语音聊天，您的角色能实时回应您。
+使用 AI 语音聊天时，角色会实时回应。
 
 - 连接到 **OpenAI**、本地 LLM (LM Studio、Ollama、Ooba) 或远程 GPU 服务
 - 内置 **TTS** 提供 900 多种声音 —— 每个角色皆可拥有自己的声音
-- **自动口型同步** — 说话时面部会有动画反应
-- **语音识别** — 直接和他们说话，而不仅仅是打字
+- **自动口型同步**会让角色的嘴部动作配合语音。
+- 使用**语音识别**，就能通过麦克风和角色交谈。
 
 </div>
 <div class="section-copy" markdown="1">
 
 {:.section-label}
-创作者版
+Creator 版
 
-## 任意分辨率录制
+## 以指定分辨率录制
 
-**Creator 版**会将屏幕分辨率与帧率隔离开来进行录制。
+**Creator** 版的视频渲染不受屏幕分辨率或实时帧率限制。
 
-- 以 60 fps 渲染 4K 视频 —— 即使在无法实时维持该帧率的 1080p 显示器上也可以
-- 输出 **2D、立体 3D SBS、VR 180 和 VR 360** 视频
-- 离线逐帧渲染 —— 确保每一帧都完美无瑕
+- 即使屏幕只支持 1080p，或电脑无法实时维持 60 fps，也能以 60 fps 渲染 4K 视频。
+- 可导出 **2D、左右并排（SBS）立体 3D、VR 180 或 VR 360** 视频。
+- 离线渲染会逐帧处理视频。
 
-[可在 Patreon 上获取 →](download){: .btn-ghost}
+[查看 Creator 下载选项 →](download){: .btn-ghost}
 
 </div>
 </div>
@@ -340,7 +340,7 @@ AI 功能
 {:.section-label}
 定价
 
-## 挑选您的版本
+## 选择版本
 
 </div>
 <div class="editions-grid" style="grid-template-columns: repeat(3, 1fr);">
@@ -354,7 +354,7 @@ AI 功能
       <li>加载任意 PMX / XPS 模型</li>
       <li>播放任意 VMD / BVH 动作</li>
       <li>完整环境系统</li>
-      <li class="locked">舞台上只有一名演员</li>
+      <li class="locked">舞台上仅限一名角色</li>
       <li class="locked">高级功能已锁定</li>
     </ul>
     <a href="download" class="edition-cta">免费下载</a>
@@ -367,8 +367,8 @@ AI 功能
     <div class="edition-divider"></div>
     <ul class="edition-features">
       <li>包含 Free 的一切</li>
-      <li>多演员场景</li>
-      <li>XPS 物理 &amp; 程序化编舞</li>
+      <li>可在同一场景加载多名角色</li>
+      <li>XPS 物理 &amp; 程序化舞蹈</li>
       <li>所有高级功能</li>
       <li>Pro 版支持成人内容</li>
     </ul>
@@ -392,7 +392,7 @@ AI 功能
 
 </div>
 <div class="editions-header" markdown="1">
-  DanceXR 同样支持 Android、iOS 和 Quest VR —— 相同的核心功能，针对您的设备进行了优化。详情请查看[下载页面](download)。
+  Android、iOS 和 Meta Quest 也可以使用 DanceXR。各平台的详细信息请见[下载页面](download)。
 </div>
 </section>
 

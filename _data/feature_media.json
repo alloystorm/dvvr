@@ -25,6 +25,21 @@
     ],
     "image": "https://i.ytimg.com/vi/59hT3g8t1Jg/sddefault.jpg"
   },
+  "features/pose_tool": {
+    "videos": []
+  },
+  "features/paint_and_spray": {
+    "videos": []
+  },
+  "features/player_avatar": {
+    "videos": []
+  },
+  "features/stockings": {
+    "videos": []
+  },
+  "features/record_scene": {
+    "videos": []
+  },
   "features/discovery": {
     "videos": [
       {

@@ -7,7 +7,7 @@ hero_compact: true
 hero_eyebrow: 我们创造酷炫的事物
 hero_title: VR Storm Lab
 hero_sub: >
-  为创作者和爱好者提供的动画、音乐和生成式AI工具。
+  为创作者和爱好者提供的动画、音乐和生成式 AI工具。
 hero_ctas:
   - label: DanceXR
     url: /zh/dancexr
@@ -46,9 +46,9 @@ slideshows:
 
 ## DanceXR
 
-PMX/MMD 和 XNALara/XPS 模型的角色模型查看器和动作播放器。
+加载 PMX（MMD）或 XPS（XNALara）角色模型，即可播放 VMD 或 BVH 动作。
 
-随时随地为任何角色制作动画 — 支持 PC、Mac、Android 和 Meta Quest VR。在任何模型上播放 VMD/BVH 动作，无需手动调整骨骼。包含完整的物理模拟、AI 语音聊天、电影级相机，以及用于离线 VR 视频渲染的 Creator Edition。
+支持 PC、Mac、Android 和 Meta Quest，提供实时物理模拟、AI 语音聊天和电影级摄影机。Creator 版还支持离线渲染视频，包括 VR 格式。
 
 [了解更多](/zh/dancexr){: .btn .btn-primary} [下载](/zh/dancexr/download){: .btn .btn-secondary}
 
@@ -63,13 +63,13 @@ PMX/MMD 和 XNALara/XPS 模型的角色模型查看器和动作播放器。
 <div class="section-copy" markdown="1">
 
 {:.section-label}
-生成式AI
+生成式 AI
 
 ## ComfyStudio
 
-用于 ComfyUI 图像和视频生成的基于网页的项目工作区。
+在浏览器中按项目管理 ComfyUI 的图像和视频生成任务。
 
-连接到运行中的 ComfyUI 实例并将您的生成工作组织成项目。将提示加入队列、实时跟踪生成进度，以及管理模型检查点和 LoRA 模板 — 所有这一切都可以通过简洁的浏览器界面完成。
+连接到正在运行的 ComfyUI 后，即可将提示词加入队列、实时查看生成进度，并管理模型检查点和 LoRA 模板。
 
 [了解更多](/comfystudio){: .btn .btn-primary} [GitHub](https://github.com/alloystorm/comfystudio){: .btn .btn-secondary}
 
@@ -90,7 +90,7 @@ PMX/MMD 和 XNALara/XPS 模型的角色模型查看器和动作播放器。
 
 用于将 MMD VMD 动作文件转换为 PNG 图像或 NumPy 数组的 Python 实用程序。
 
-将动作数据编码为便携式的 16 位 PNG 或 NPY 文件，无需外部软件即可预览 3D 动作，合并演员和相机 VMD 文件，以及转换回 VMD 格式。17 MB 的 VMD 文件可压缩至约 1.2 MB PNG，同时保持人类可读性。
+将动作数据编码为便携式的 16 位 PNG 或 NPY 文件，无需外部软件即可预览 3D 动作，合并角色和摄影机的 VMD 文件，以及转换回 VMD 格式。例如，17 MB 的 VMD 文件可转换成约 1.2 MB 的 PNG，转换后可直接用图片查看器打开。
 
 [了解更多](/vmd2png){: .btn .btn-primary} [GitHub](https://github.com/alloystorm/vmd2png){: .btn .btn-secondary}
 
@@ -111,7 +111,7 @@ PMX/MMD 和 XNALara/XPS 模型的角色模型查看器和动作播放器。
 
 适用于网页、桌面和移动设备的跨平台原声钢琴应用程序。
 
-具有高质量原声三角钢琴音色的可演奏钢琴。在任何现代浏览器中直接运行 — 无需安装。
+打开浏览器即可用三角钢琴音色弹奏。
 
 [立即试用](https://alloystorm.github.io/shiftpiano/){: .btn .btn-primary} [了解更多](/shiftpiano){: .btn .btn-secondary} [GitHub](https://github.com/alloystorm/shiftpiano){: .btn .btn-secondary}
 

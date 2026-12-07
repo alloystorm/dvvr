@@ -12,66 +12,66 @@ hero_ctas:
     url: /kr/dancexr/download
     style: neon
 feature_sections:
-  - title: 새로운 기능 및 주목할 점
+  - title: 새로운 기능과 주요 기능
     light: true
     tiles:
       - title: DanceXR Native
         link: /kr/dancexr/features/native
         image: "https://i.ytimg.com/vi/59hT3g8t1Jg/sddefault.jpg"
         video: "https://www.youtube.com/watch?v=59hT3g8t1Jg"
-        badge: "2026.10 | Native Path Tracing & Raster Rendering"
+        badge: "2026.10 | 패스 트레이싱 및 래스터 렌더링"
         badge_type: new
       - title: 포즈 도구
         link: /kr/dancexr/features/pose_tool
-        badge: "2026.11"
+        badge: 2026.11
         badge_type: new
       - title: 바디 페인트와 스프레이
         link: /kr/dancexr/features/paint_and_spray
-        badge: "2026.11"
+        badge: 2026.11
         badge_type: new
       - title: 플레이어 아바타
         link: /kr/dancexr/features/player_avatar
-        badge: "2026.11"
+        badge: 2026.11
         badge_type: new
       - title: 스타킹
         link: /kr/dancexr/features/stockings
-        badge: "2026.11"
+        badge: 2026.11
         badge_type: new
-      - title: Record Scene
+      - title: 씬 녹화
         link: /kr/dancexr/features/record_scene
-        badge: "2026.11"
+        badge: 2026.11
         badge_type: new
-      - title: 디스커버리 앱
+      - title: DanceXR Discovery
         link: /kr/dancexr/features/discovery
         image: /images/slideshows/tools/Introducing%20DanceXR%20Discovery%20%5BbMtgN0cNJm8%5D.webp
         video: "https://www.youtube.com/watch?v=bMtgN0cNJm8"
-        badge: "2025.6 | Asset Acquisition Made Effortless"
+        badge: "2025.6 | 에셋 검색"
         badge_type: new
       - title: DanceXR Operator
         link: /kr/dancexr/features/operator
         image: /images/slideshows/dancexr/logo-black.jpg
-        badge: "2026.5 | Dedicated AI Backend"
+        badge: "2026.5 | 전용 AI 백엔드"
         badge_type: new
-      - title: AI 기반 음성 채팅
+      - title: AI 음성 채팅
         link: /kr/dancexr/features/ai_chat
         image: /images/slideshows/load_play/e2f4a1b6f2ab26b476aba086260cdf3dd89fcc59.jpg
         badge: PRO
         badge_type: pro
-      - title: "오프라인 렌더 & 녹화"
+      - title: 오프라인 렌더링 및 녹화
         link: /kr/dancexr/creator
         image: /images/features/youtube/B2a_BGe7r1U.jpg
         video: "https://www.youtube.com/watch?v=B2a_BGe7r1U"
         badge: PC · CREATOR
   - title: AI 기능
     hub_url: /kr/dancexr/ai
-    hub_summary: DanceXR Operator runs a local AI backend on your hardware, powering voice chat, conversational roleplay, and asset discovery — no cloud required.
+    hub_summary: DanceXR Operator를 로컬에서 실행해 음성 채팅, 역할극, 에셋 검색 기능을 이용할 수 있습니다.
     tiles:
       - title: DanceXR Operator
         link: /kr/dancexr/features/operator
         image: /images/slideshows/dancexr/logo-black.jpg
         badge: 2026.5
         badge_type: new
-      - title: AI 기반 음성 채팅
+      - title: AI 음성 채팅
         link: /kr/dancexr/features/ai_chat
         image: /images/slideshows/load_play/e2f4a1b6f2ab26b476aba086260cdf3dd89fcc59.jpg
         badge: PRO
@@ -79,7 +79,7 @@ feature_sections:
   - title: 모델 지원
     light: true
     hub_url: /kr/dancexr/actors
-    hub_summary: Load PMX/MMD, XPS, FBX, or VRM character models, position and configure them, and stage multi-actor scenes with formations and playlists.
+    hub_summary: PMX(MMD), XPS, FBX, VRM 캐릭터 모델을 불러옵니다. 액터를 배치하고 대형을 구성하거나 액터 재생 목록을 관리할 수 있습니다.
     subsections:
       - title: 콘텐츠 관리
         tiles:
@@ -91,12 +91,12 @@ feature_sections:
             link: /kr/dancexr/features/tagging
             image: /images/features/youtube/TWlidp0Htfk.webp
             video: "https://www.youtube.com/watch?v=TWlidp0Htfk"
-          - title: Actor Options
+          - title: 액터 옵션
             link: /kr/dancexr/features/loader_options
             image: /images/slideshows/load_play/Stellar%20Blade%20Raven%20Sea%20Breeze%20Dance%20%5Bo6mocERvFNk%5D.webp
             badge: 2026.3
             badge_type: new
-          - title: 배우 재생목록
+          - title: 액터 재생 목록
             link: /kr/dancexr/features/actor_playlist
             image: /images/features/youtube/TWlidp0Htfk.webp
             video: "https://www.youtube.com/watch?v=TWlidp0Htfk"
@@ -113,7 +113,7 @@ feature_sections:
             link: /kr/dancexr/features/bone_mapper
             image: /images/features/youtube/9YTX9seWLK4.webp
             video: "https://www.youtube.com/watch?v=9YTX9seWLK4"
-          - title: 물리
+          - title: PMX 모델 물리
             link: /kr/dancexr/features/pmx_physics
             image: /images/features/youtube/limT_kMRp8s.webp
             video: "https://www.youtube.com/watch?v=limT_kMRp8s"
@@ -129,7 +129,7 @@ feature_sections:
             link: /kr/dancexr/features/facial_control
             image: /images/features/youtube/1qxWF6qumoY.webp
             video: "https://www.youtube.com/watch?v=1qxWF6qumoY"
-      - title: 캐릭터 도구
+      - title: 액터 도구
         tiles:
           - title: 액터 메뉴 및 도구
             link: /kr/dancexr/features/actor_tools
@@ -146,21 +146,21 @@ feature_sections:
             link: /kr/dancexr/features/feet_adjustment
             image: /images/features/youtube/xQ59IhWUbVA.webp
             video: "https://www.youtube.com/watch?v=xQ59IhWUbVA"
-          - title: "Scale & Offset"
+          - title: 크기 및 오프셋
             link: /kr/dancexr/features/scale_offset
             image: /images/slideshows/character/Candace%20%26%20Nahida%20from%20Genshin%20Implact%20%5BO6_lwe6TURM%5D.webp
           - title: 문제 해결
             link: /kr/dancexr/features/troubleshooting
             image: /images/slideshows/load_play/2B%20Will%20Make%20Your%20Blood%20Boil%20With%20This%20Song%21%20Weight%20Of%20The%20World%20%28Heavy%20Metal%20Version%29%20%5BRwiLkO4LCkQ%5D.webp
-          - title: Motion Passes
+          - title: 모션 패스
             link: /kr/dancexr/features/motion_passes
-          - title: 배우 프리셋
+          - title: 액터 프리셋
             image: /images/slideshows/character/Nikke%20Anis%20%5BkbWPhFTUucY%5D.webp
             badge: 2024.1
             badge_type: new
   - title: 외관
     hub_url: /kr/dancexr/appearance
-    hub_summary: "A layered system: dressing toggles, swappable textures, per-slot materials (skin, hair, eyes, lips, opaque, transparent), and overlay effects."
+    hub_summary: 의상과 텍스처를 바꾸고, 슬롯별로 재질을 조정하고, 바디페인트 같은 오버레이를 적용할 수 있습니다.
     subsections:
       - title: 의상
         tiles:
@@ -188,9 +188,9 @@ feature_sections:
             video: "https://www.youtube.com/watch?v=0BFrdqO9cuI"
             badge: PRO
             badge_type: pro
-      - title: 재료
+      - title: 재질
         tiles:
-          - title: 글로벌 재질 설정
+          - title: 전역 재질 설정
             link: /kr/dancexr/features/material_global
             image: /images/slideshows/dressing/Translucent%20Material%20With%20Raytraced%20Color%20Shadow%20-%20DanceXR%202025.1%20%5BeBjhymW60Uw%5D.webp
           - title: 툰 쉐이딩
@@ -219,7 +219,7 @@ feature_sections:
             link: /kr/dancexr/features/material_settings
             image: /images/features/youtube/uk7QGK3rOQk.webp
             video: "https://www.youtube.com/watch?v=uk7QGK3rOQk"
-          - title: 투명 재료
+          - title: 투명 재질
             link: /kr/dancexr/features/transparency
             image: /images/features/youtube/eBjhymW60Uw.webp
             video: "https://www.youtube.com/watch?v=eBjhymW60Uw"
@@ -232,7 +232,7 @@ feature_sections:
   - title: 물리 시뮬레이션
     light: true
     hub_url: /kr/dancexr/physics
-    hub_summary: Per-body-part rigs for hair, skirt, breast, dangling, cloth, soft body, and ragdoll. PMX models bring built-in physics; XPS models are configured from scratch.
+    hub_summary: PMX 모델에 내장된 물리 설정을 사용하거나 XPS 모델의 물리를 구성할 수 있습니다. 머리카락, 의상, 소프트 바디, 래그돌을 시뮬레이션할 수 있습니다.
     subsections:
       - title: 시뮬레이션
         tiles:
@@ -240,7 +240,7 @@ feature_sections:
             link: /kr/dancexr/features/simulation
             image: /images/features/youtube/8wOB11Afz7k.webp
             video: "https://www.youtube.com/watch?v=8wOB11Afz7k"
-          - title: 시뮬레이션
+          - title: 천 시뮬레이션
             link: /kr/dancexr/features/cloth_simulation
             image: /images/features/youtube/Lz9UC59LLXo.webp
             video: "https://www.youtube.com/watch?v=Lz9UC59LLXo"
@@ -269,11 +269,11 @@ feature_sections:
           - title: 바디 충돌체
             link: /kr/dancexr/features/body_colliders
             image: /images/slideshows/character/XPS%20model%20physics%20setup%20examples%20%5B2VOh5Mt_Jm0%5D.webp
-          - title: 헤어 물리
+          - title: 머리카락 물리
             link: /kr/dancexr/features/hair_physics
             image: /images/features/youtube/LkVbfxGz4tw.webp
             video: "https://www.youtube.com/watch?v=LkVbfxGz4tw"
-          - title: 매달린 물리 (Dangling Physics)
+          - title: 매달린 부위 물리
             link: /kr/dancexr/features/dangling_physics
             image: /images/slideshows/simulation/Beautiful%20Long%20Sleeves%20%5Bwh785n86VQ8%5D.webp
           - title: 치마 물리
@@ -286,7 +286,7 @@ feature_sections:
             video: "https://www.youtube.com/watch?v=JtOmvEBmQFQ"
             badge: PRO
             badge_type: pro
-          - title: Softbody 물리
+          - title: 소프트 바디 시뮬레이션
             link: /kr/dancexr/features/softbody_physics
             image: /images/features/youtube/JtOmvEBmQFQ.webp
             video: "https://www.youtube.com/watch?v=JtOmvEBmQFQ"
@@ -297,11 +297,11 @@ feature_sections:
             image: /images/slideshows/character/XPS%20model%20physics%20setup%20examples%20%5B2VOh5Mt_Jm0%5D.webp
   - title: "모션 & 미디어"
     hub_url: /kr/dancexr/motion
-    hub_summary: Motion sources (VMD/BVH files, dance sets, procedural, keyframe, remix), settings hierarchy, layering vs override, and music-synced playback.
+    hub_summary: VMD와 BVH 모션을 재생하고, 댄스 세트를 사용하거나 절차적 모션을 생성할 수 있습니다. 모션을 겹치거나 음악에 맞춰 재생할 수도 있습니다.
     subsections:
       - title: 절차적 모션
         tiles:
-          - title: 대기 동작
+          - title: 대기 모션
             link: /kr/dancexr/features/idle_motion
             image: /images/slideshows/alive/Pool%20Dance%20-%20River%20in%20The%20Desert%20-%20Momiji%20%5BAGDoXubearg%5D.webp
           - title: 자유 포즈 모션
@@ -335,7 +335,7 @@ feature_sections:
             link: /kr/dancexr/features/lifelike_motions
             image: /images/features/youtube/zP966sQ6h0g.webp
             video: "https://www.youtube.com/watch?v=zP966sQ6h0g"
-          - title: "## 모션 설정"
+          - title: 모션 설정
             link: /kr/dancexr/features/motion_settings
             image: /images/features/youtube/98xdPeg2ON8.webp
             video: "https://www.youtube.com/watch?v=98xdPeg2ON8"
@@ -352,7 +352,7 @@ feature_sections:
             image: /images/slideshows/tools/Auto%20LipSync%20Demo%20-%20DanceXR%202024.9%20%5BEIEAJ45WphQ%5D.webp
             video: "https://www.youtube.com/watch?v=EIEAJ45WphQ"
             badge: 2024.9
-          - title: 비디오 플레이어
+          - title: 동영상 플레이어
             link: /kr/dancexr/features/video_player
             image: /images/features/youtube/AR_LEym7nvY.webp
             video: "https://www.youtube.com/watch?v=AR_LEym7nvY"
@@ -366,25 +366,25 @@ feature_sections:
             badge_type: new
       - title: 모션
         tiles:
-          - title: 댄스 셋
+          - title: 댄스 세트
             link: /kr/dancexr/features/dance_set
             image: /images/slideshows/motion/2B%20Walk%20Motion%20With%20Outfit%20Transition%20%5BW1dQueEsTMM%5D.webp
             badge: 2026.3
             badge_type: new
-          - title: "## 모션 설정"
+          - title: 모션 설정
             link: /kr/dancexr/features/motion_settings
             image: /images/features/youtube/98xdPeg2ON8.webp
             video: "https://www.youtube.com/watch?v=98xdPeg2ON8"
             badge: 2026.2
             badge_type: new
-          - title: "## 재생 옵션"
+          - title: 재생 옵션
             link: /kr/dancexr/features/playback_options
             image: /images/slideshows/motion/DanceXR%201.4.6%20Motion%20Loop%20Control%20%5BnyeiDoQbYaE%5D.webp
             video: "https://www.youtube.com/watch?v=nyeiDoQbYaE"
-          - title: 동작 할당
+          - title: 모션 할당
             link: /kr/dancexr/features/assign_motion
             image: /images/slideshows/motion/DanceXR%201.4.6%20Motion%20Loop%20Control%20%5BnyeiDoQbYaE%5D.webp
-          - title: 보조 동작
+          - title: 보조 모션
             link: /kr/dancexr/features/secondary_motion
             image: /images/features/youtube/EenDTJkNNQs.webp
             video: "https://www.youtube.com/watch?v=EenDTJkNNQs"
@@ -443,12 +443,12 @@ feature_sections:
             image: /images/features/youtube/SRt1IRoRwNI.webp
             video: "https://www.youtube.com/watch?v=SRt1IRoRwNI"
             badge: PC
-          - title: "## AR 설정"
+          - title: AR 설정
             link: /kr/dancexr/features/ar_mode
             image: /images/slideshows/load_play/2B%20Will%20Make%20Your%20Blood%20Boil%20With%20This%20Song%21%20Weight%20Of%20The%20World%20%28Heavy%20Metal%20Version%29%20%5BRwiLkO4LCkQ%5D.webp
-            badge: "Mobile & Quest · PRO"
+            badge: 모바일 및 Quest · PRO
             badge_type: pro
-          - title: "## 물 상호작용"
+          - title: 물 상호작용
             link: /kr/dancexr/features/water_interaction
             image: /images/slideshows/environment/DanceXR%201.5.1%20Ripple%20Effect%20%26%20Under%20Water%20Physics%20%5BSRt1IRoRwNI%5D.webp
             video: "https://www.youtube.com/watch?v=SRt1IRoRwNI"
@@ -461,7 +461,7 @@ feature_sections:
           - title: 룸 무대
             link: /kr/dancexr/features/room_stage
             image: /images/slideshows/environment/How%20is%20the%20shadow%20on%20the%20wall%20even%20possible%EF%BC%9F%20%5B85lKm5S3Oa8%5D.webp
-          - title: "## 무대"
+          - title: 무대
             link: /kr/dancexr/features/stages
             image: /images/features/youtube/pR_qq99iKxg.webp
             video: "https://www.youtube.com/watch?v=pR_qq99iKxg"
@@ -491,7 +491,7 @@ feature_sections:
             link: /kr/dancexr/features/beats_ring
             image: /images/features/youtube/q1hFsp8GiHQ.webp
             video: "https://www.youtube.com/watch?v=q1hFsp8GiHQ"
-      - title: "장면 & 렌더링"
+      - title: 씬 및 렌더링
         tiles:
           - title: 씬 저장
             link: /kr/dancexr/features/save_scene
@@ -507,18 +507,18 @@ feature_sections:
             image: /images/features/youtube/q1hFsp8GiHQ.webp
             video: "https://www.youtube.com/watch?v=q1hFsp8GiHQ"
             badge: PC
-  - title: 시네마 카메라
+  - title: 시네마틱 카메라
     hub_url: /kr/dancexr/cameras
-    hub_summary: Six camera modes — Freefly, Auto, Orbit, One-shot, Concert, First Person — each tuned for a different shot style, plus shared parameters and recording considerations.
+    hub_summary: 여섯 가지 카메라 모드 중에서 선택하고 구도와 녹화에 적용되는 공통 설정을 조정할 수 있습니다.
     tiles:
       - title: 카메라 설정
         link: /kr/dancexr/features/camera_settings
         image: /images/slideshows/camera/Controlling%20actor%20motion%20with%20VR%20head%20%26%20hand%20input%20%5BKkGzY28Oj7k%5D.webp
-      - title: "[Freefly Cam]"
+      - title: 프리플라이 카메라
         link: /kr/dancexr/features/freefly_cam
         image: /images/features/youtube/N8azStv5j6s.webp
         video: "https://www.youtube.com/watch?v=N8azStv5j6s"
-      - title: "[자동 카메라]"
+      - title: 자동 카메라
         link: /kr/dancexr/features/auto_cam
         image: /images/features/youtube/csv6_H5_Q7k.webp
         video: "https://www.youtube.com/watch?v=csv6_H5_Q7k"
@@ -543,7 +543,7 @@ feature_sections:
             link: /kr/dancexr/controls
             image: /images/features/youtube/5qJ7SwcoZak.webp
             video: "https://www.youtube.com/watch?v=5qJ7SwcoZak"
-          - title: VR 작업 (또는 VR 오퍼레이션)
+          - title: VR 조작
             link: /kr/dancexr/vr_operations
             image: /images/slideshows/camera/Controlling%20actor%20motion%20with%20VR%20head%20%26%20hand%20input%20%5BKkGzY28Oj7k%5D.webp
             video: "https://www.youtube.com/watch?v=KkGzY28Oj7k"
@@ -602,7 +602,7 @@ feature_sections:
             badge_type: pro
       - title: "그래픽 & 디스플레이"
         tiles:
-          - title: "## VR 설정"
+          - title: VR 설정
             link: /kr/dancexr/features/vr_settings
           - title: 디스플레이 설정
             link: /kr/dancexr/features/display_settings
@@ -640,7 +640,7 @@ feature_sections:
         link: /kr/dancexr/features/sfb_motion
         badge: NSFW
         badge_type: nsfw
-      - title: ./motion/proc/sm3
+      - title: 섹스 모션 3
         link: /kr/dancexr/features/sex_motion_3
         badge: NSFW
         badge_type: nsfw

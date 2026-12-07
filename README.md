@@ -8,61 +8,41 @@ sidebar:
 
 ## Introduction
 
-DanceXR is a versatile character model viewer and motion player that supports a range of model and motion formats including PMX (MMD) & XNALara/XPS models, as well as VMD/BVH motion formats. The most significant benefit of using DanceXR is its ability to play almost any motion on any model without requiring manual tweaking or bone adjustments.
+DanceXR is a character model viewer and motion player. Load PMX (MMD) or XPS (XNALara) models and play VMD or BVH motions. DanceXR adapts motions made for T-pose or A-pose models and automatically corrects common bone issues. Use the [bone mapper](/dancexr/features/bone_mapper) to set up XPS models for motion playback.
 
-One of the unique features of DanceXR is the ability to configure models and motions to support different standard poses. Whether the motion was created for T-pose or A-pose models, DanceXR ensures that it can be played perfectly on any model of your choice. It also fixes common bone structure issues on the fly to ensure maximum compatibility.
+You can load stage models and props such as mirrors and primitive shapes. Adjust lighting, weather, and graphics settings to suit your scene and hardware.
 
-In addition to character models and motions, DanceXR also supports loading stage models and props such as mirrors and interactable primitive objects. Users can adjust the environment, including weather effects and lighting configurations, to suit their preferences. Moreover, DanceXR offers sophisticated graphics settings that can be adjusted to optimize performance and visual quality.
-
-DanceXR also offers built-in features that enhance the realism of character models. Models will breathe, blink their eyes, and even make eye contact with you like a real person. Additionally, users can utilize procedural motions and make various adjustments to fine-tune and change the look of their models. With new features added every month, DanceXR offers an exciting and constantly evolving experience.
-
+Characters breathe, blink, and make eye contact as soon as you load them. Use procedural motions to animate actors, real-time physics to simulate hair and clothing, and cinematic cameras to frame the scene.
 
 ## Different editions and variants
 
-DanceXR offers four editions with different features: Free, Pure, Pro, and Creator.
+- **Free** includes motion playback, stage and environment settings, and lifelike motions. You can load one actor at a time.
+- **Pure** adds multi-actor scenes and advanced tools such as XPS physics and procedural dance.
+- **Pro** includes the features in Pure and adds age-restricted features.
+- **Creator** adds offline rendering. For example, you can render a 4K video at 60 fps on a 1080p display, even if your PC cannot maintain that frame rate in real time. Creator also supports VR video output. [Creator edition details](/dancexr/creator)
 
-The Free edition includes all the basic features such as standard pose conversion, stage and environment settings, and lifelike motions. However, it has the limitation of only allowing one actor on the stage at a time.
+The HD, LW, and RT builds have different graphics and performance trade-offs. HD balances visual quality and performance, LW prioritizes frame rate, and RT enables ray tracing. Build availability varies by platform.
 
-The Pure edition offers pro features that are not avaialble in Free version, such as XPS physics and procedural dance motions. 
+[DanceXR Native](/dancexr/features/native) is a separate app with path tracing and raster rendering. The free download on Itch.io can be activated as Pro, RT, or Creator based on your license.
 
-The Pro edition contains everything in Pure, plus age-restricted features.
-
-The [Creator edition](/dancexr/creator) includes offline render capabilities, which allow you to record videos without worrying about your actual frame rate and screen resolution. For example, you can record 4K video smoothly at 60fps even when your monitor is 1080p and your computer is not able to maintain that framerate. It also has the ability to generate VR 180 videos.
-
-For each edition, you can choose between RT, HD, or LW builds. RT enables ray tracing, HD focuses on graphic quality, and LW is optimized for frame rate.
-
-Not all platforms supports all of these variants though. PC has all, while Mac currently only has HD, and Android is LW only.
-
-The Pure and Pro are sold on Steam while Pro is also available on Itch.io and Patreon. Creator edition is offered on Patreon (creator tier) and as a one-time purchase on Itch.io. DanceXR Native is a free download on Itch.io and can be activated as Pro, RT, or Creator based on what you own. 
-
+Pure and Pro are available on Steam. Pro is also available on Itch.io and Patreon. Creator is available through Patreon or as a one-time purchase on Itch.io. [Download and purchase options](/dancexr/download)
 
 ## Release schedule
 
-Our development team follows a monthly release cycle, where we aim to release updates every month. 
-
-These updates are initially made available to our Patreon supporters at the beginning of the month, followed by a release on the Steam beta branch around the 15th. Finally, the updates are rolled out to Steam main branch and the rest of the platforms before the end of the month. The free version will also be published around the same time. 
-
-[Please find the download link and purchase options on this page.](/dancexr/download)
-
+PC updates typically roll out monthly. They appear first on Patreon at the start of the month, then in Steam beta and on Itch.io around the 15th. The public Steam release follows near the end of the month. Android and iOS follow separate schedules. [Release notes](/dancexr/releases)
 
 ## Preparing content
 
-DanceXR does not include pre-loaded models and dance motions. To use the app, the user must create a content library folder and organize various types of resources into separate subfolders for DanceXR to access when needed.
+Bring your own models and dance motions. DanceXR looks for them in your content library, alongside other assets such as audio, stages, and props.
 
-On a PC, DanceXR will attempt to locate content in parent folders upon initial launch. If no content is found, the app will generate a folder with subfolders for different resource types. The user can then open the created folder from the system menu and transfer their content into the appropriate subfolder.
+On Windows, launch DanceXR and open **System > Content Library > Show in Explorer**. Put each asset in the matching subfolder, such as `actors` for character models or `motion` for motions and audio. On Android and Meta Quest, use the `DanceXR` folder in device storage.
 
-However, on Quest and Android devices, the location of the content folder cannot be changed. To add content, Quest users must connect their device to a PC, while Android users are provided with a content manager to perform basic file management tasks within the content folder.
-
-If you require assistance setting up your content folder, a [video tutorial is available here](https://www.youtube.com/watch?v=kjzxGEd8SqM&list=PLiOnKm2t3bhLV3HcABEs0xjqgrYcmDQcr&index=3) and [more information can be found on this page](dancexr/preparecontent).
-
+[Content library setup](dancexr/preparecontent) · [Video tutorial](https://www.youtube.com/watch?v=kjzxGEd8SqM&list=PLiOnKm2t3bhLV3HcABEs0xjqgrYcmDQcr&index=3)
 
 ## Documentation
 
-To learn more about the features and functionalities, select a topic from the "table of contents" on the left or top of this page.
-
+Browse the [feature list](/dancexr/features) or look up a term in the [DanceXR glossary](/dancexr/concepts).
 
 ## Terms & Conditions
-By using this program, the user agrees that they take full responsiblity for the content that they use with the program and that all the content that are used meet all the legal & copyright requirements. The developer of DanceXR does not take any responsibility for the content created or downloaded by the user.  
 
-
-
+By using this program, you agree to take full responsibility for the content you use with it and to ensure that your content meets all legal and copyright requirements. The developer of DanceXR assumes no responsibility for content you create or download.

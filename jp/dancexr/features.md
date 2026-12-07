@@ -12,66 +12,66 @@ hero_ctas:
     url: /jp/dancexr/download
     style: neon
 feature_sections:
-  - title: 新機能と注目ポイント
+  - title: 新機能と注目の機能
     light: true
     tiles:
       - title: DanceXR Native
         link: /jp/dancexr/features/native
         image: "https://i.ytimg.com/vi/59hT3g8t1Jg/sddefault.jpg"
         video: "https://www.youtube.com/watch?v=59hT3g8t1Jg"
-        badge: "2026.10 | Native Path Tracing & Raster Rendering"
+        badge: "2026.10 | パストレーシングとラスターレンダリング"
         badge_type: new
       - title: ポーズツール
         link: /jp/dancexr/features/pose_tool
-        badge: "2026.11"
+        badge: 2026.11
         badge_type: new
       - title: ボディペイントとスプレー
         link: /jp/dancexr/features/paint_and_spray
-        badge: "2026.11"
+        badge: 2026.11
         badge_type: new
       - title: プレイヤーアバター
         link: /jp/dancexr/features/player_avatar
-        badge: "2026.11"
+        badge: 2026.11
         badge_type: new
       - title: ストッキング
         link: /jp/dancexr/features/stockings
-        badge: "2026.11"
+        badge: 2026.11
         badge_type: new
-      - title: Record Scene
+      - title: シーン録画
         link: /jp/dancexr/features/record_scene
-        badge: "2026.11"
+        badge: 2026.11
         badge_type: new
-      - title: ディスカバリーアプリ
+      - title: DanceXR Discovery
         link: /jp/dancexr/features/discovery
         image: /images/slideshows/tools/Introducing%20DanceXR%20Discovery%20%5BbMtgN0cNJm8%5D.webp
         video: "https://www.youtube.com/watch?v=bMtgN0cNJm8"
-        badge: "2025.6 | Asset Acquisition Made Effortless"
+        badge: "2025.6 | 素材を検索"
         badge_type: new
       - title: DanceXR Operator
         link: /jp/dancexr/features/operator
         image: /images/slideshows/dancexr/logo-black.jpg
-        badge: "2026.5 | Dedicated AI Backend"
+        badge: "2026.5 | 専用 AI バックエンド"
         badge_type: new
-      - title: AI駆動音声チャット
+      - title: AI 音声チャット
         link: /jp/dancexr/features/ai_chat
         image: /images/slideshows/load_play/e2f4a1b6f2ab26b476aba086260cdf3dd89fcc59.jpg
         badge: PRO
         badge_type: pro
-      - title: "オフラインレンダー & 録画"
+      - title: オフラインレンダリングと録画
         link: /jp/dancexr/creator
         image: /images/features/youtube/B2a_BGe7r1U.jpg
         video: "https://www.youtube.com/watch?v=B2a_BGe7r1U"
         badge: PC · CREATOR
   - title: AI 機能
     hub_url: /jp/dancexr/ai
-    hub_summary: DanceXR Operator runs a local AI backend on your hardware, powering voice chat, conversational roleplay, and asset discovery — no cloud required.
+    hub_summary: DanceXR Operator をローカルで実行して、音声チャット、ロールプレイ、素材の検索を利用できます。
     tiles:
       - title: DanceXR Operator
         link: /jp/dancexr/features/operator
         image: /images/slideshows/dancexr/logo-black.jpg
         badge: 2026.5
         badge_type: new
-      - title: AI駆動音声チャット
+      - title: AI 音声チャット
         link: /jp/dancexr/features/ai_chat
         image: /images/slideshows/load_play/e2f4a1b6f2ab26b476aba086260cdf3dd89fcc59.jpg
         badge: PRO
@@ -79,7 +79,7 @@ feature_sections:
   - title: モデルサポート
     light: true
     hub_url: /jp/dancexr/actors
-    hub_summary: Load PMX/MMD, XPS, FBX, or VRM character models, position and configure them, and stage multi-actor scenes with formations and playlists.
+    hub_summary: PMX（MMD）、XPS、FBX、VRM のキャラクターモデルを読み込めます。アクターの配置やフォーメーション、プレイリストを設定できます。
     subsections:
       - title: コンテンツ管理
         tiles:
@@ -91,7 +91,7 @@ feature_sections:
             link: /jp/dancexr/features/tagging
             image: /images/features/youtube/TWlidp0Htfk.webp
             video: "https://www.youtube.com/watch?v=TWlidp0Htfk"
-          - title: アクタのオプション
+          - title: アクターオプション
             link: /jp/dancexr/features/loader_options
             image: /images/slideshows/load_play/Stellar%20Blade%20Raven%20Sea%20Breeze%20Dance%20%5Bo6mocERvFNk%5D.webp
             badge: 2026.3
@@ -113,7 +113,7 @@ feature_sections:
             link: /jp/dancexr/features/bone_mapper
             image: /images/features/youtube/9YTX9seWLK4.webp
             video: "https://www.youtube.com/watch?v=9YTX9seWLK4"
-          - title: 物理
+          - title: PMX モデルの物理演算
             link: /jp/dancexr/features/pmx_physics
             image: /images/features/youtube/limT_kMRp8s.webp
             video: "https://www.youtube.com/watch?v=limT_kMRp8s"
@@ -129,7 +129,7 @@ feature_sections:
             link: /jp/dancexr/features/facial_control
             image: /images/features/youtube/1qxWF6qumoY.webp
             video: "https://www.youtube.com/watch?v=1qxWF6qumoY"
-      - title: キャラクターツール
+      - title: アクターツール
         tiles:
           - title: アクターメニューとツール
             link: /jp/dancexr/features/actor_tools
@@ -160,7 +160,7 @@ feature_sections:
             badge_type: new
   - title: 外観
     hub_url: /jp/dancexr/appearance
-    hub_summary: "A layered system: dressing toggles, swappable textures, per-slot materials (skin, hair, eyes, lips, opaque, transparent), and overlay effects."
+    hub_summary: 衣装やテクスチャを切り替え、スロットごとにマテリアルを調整し、ボディペイントなどのオーバーレイを適用できます。
     subsections:
       - title: 着せ替え
         tiles:
@@ -207,7 +207,7 @@ feature_sections:
             link: /jp/dancexr/features/material_hair
             image: /images/features/youtube/EODvj5SiafI.webp
             video: "https://www.youtube.com/watch?v=EODvj5SiafI"
-          - title: 目材
+          - title: 目のマテリアル
             link: /jp/dancexr/features/material_eyes
             image: /images/features/youtube/xazXOlls5mM.webp
             video: "https://www.youtube.com/watch?v=xazXOlls5mM"
@@ -219,7 +219,7 @@ feature_sections:
             link: /jp/dancexr/features/material_settings
             image: /images/features/youtube/uk7QGK3rOQk.webp
             video: "https://www.youtube.com/watch?v=uk7QGK3rOQk"
-          - title: 透明な素材
+          - title: 透明マテリアル
             link: /jp/dancexr/features/transparency
             image: /images/features/youtube/eBjhymW60Uw.webp
             video: "https://www.youtube.com/watch?v=eBjhymW60Uw"
@@ -232,7 +232,7 @@ feature_sections:
   - title: 物理シミュレーション
     light: true
     hub_url: /jp/dancexr/physics
-    hub_summary: Per-body-part rigs for hair, skirt, breast, dangling, cloth, soft body, and ragdoll. PMX models bring built-in physics; XPS models are configured from scratch.
+    hub_summary: PMX モデルに組み込まれた物理設定を使ったり、XPS モデルの物理演算を設定したりできます。髪、衣装、ソフトボディ、ラグドールをシミュレーションできます。
     subsections:
       - title: シミュレーション
         tiles:
@@ -240,7 +240,7 @@ feature_sections:
             link: /jp/dancexr/features/simulation
             image: /images/features/youtube/8wOB11Afz7k.webp
             video: "https://www.youtube.com/watch?v=8wOB11Afz7k"
-          - title: シミュレーション
+          - title: 布シミュレーション
             link: /jp/dancexr/features/cloth_simulation
             image: /images/features/youtube/Lz9UC59LLXo.webp
             video: "https://www.youtube.com/watch?v=Lz9UC59LLXo"
@@ -269,11 +269,11 @@ feature_sections:
           - title: ボディコライダー
             link: /jp/dancexr/features/body_colliders
             image: /images/slideshows/character/XPS%20model%20physics%20setup%20examples%20%5B2VOh5Mt_Jm0%5D.webp
-          - title: 髪の毛の物理演算
+          - title: 髪の物理演算
             link: /jp/dancexr/features/hair_physics
             image: /images/features/youtube/LkVbfxGz4tw.webp
             video: "https://www.youtube.com/watch?v=LkVbfxGz4tw"
-          - title: Dangling Physics
+          - title: 揺れものの物理演算
             link: /jp/dancexr/features/dangling_physics
             image: /images/slideshows/simulation/Beautiful%20Long%20Sleeves%20%5Bwh785n86VQ8%5D.webp
           - title: スカートの物理演算
@@ -297,7 +297,7 @@ feature_sections:
             image: /images/slideshows/character/XPS%20model%20physics%20setup%20examples%20%5B2VOh5Mt_Jm0%5D.webp
   - title: "モーション & メディア"
     hub_url: /jp/dancexr/motion
-    hub_summary: Motion sources (VMD/BVH files, dance sets, procedural, keyframe, remix), settings hierarchy, layering vs override, and music-synced playback.
+    hub_summary: VMD や BVH のモーション、ダンスセット、プロシージャルモーションを使えます。モーションを重ねたり、音楽に同期して再生したりできます。
     subsections:
       - title: プロシージャルモーション
         tiles:
@@ -324,7 +324,7 @@ feature_sections:
             video: "https://www.youtube.com/watch?v=HS8qy3ncPe8"
             badge: PRO
             badge_type: pro
-          - title: Auto Dance 3
+          - title: 自動ダンス 3
             link: /jp/dancexr/features/autodance3
             image: /images/slideshows/motion/DanceXR%201.4.6%20Motion%20Loop%20Control%20%5BnyeiDoQbYaE%5D.webp
             badge: PRO
@@ -335,7 +335,7 @@ feature_sections:
             link: /jp/dancexr/features/lifelike_motions
             image: /images/features/youtube/zP966sQ6h0g.webp
             video: "https://www.youtube.com/watch?v=zP966sQ6h0g"
-          - title: 動作設定
+          - title: モーション設定
             link: /jp/dancexr/features/motion_settings
             image: /images/features/youtube/98xdPeg2ON8.webp
             video: "https://www.youtube.com/watch?v=98xdPeg2ON8"
@@ -352,7 +352,7 @@ feature_sections:
             image: /images/slideshows/tools/Auto%20LipSync%20Demo%20-%20DanceXR%202024.9%20%5BEIEAJ45WphQ%5D.webp
             video: "https://www.youtube.com/watch?v=EIEAJ45WphQ"
             badge: 2024.9
-          - title: ビデオプレイヤー
+          - title: ビデオプレーヤー
             link: /jp/dancexr/features/video_player
             image: /images/features/youtube/AR_LEym7nvY.webp
             video: "https://www.youtube.com/watch?v=AR_LEym7nvY"
@@ -371,13 +371,13 @@ feature_sections:
             image: /images/slideshows/motion/2B%20Walk%20Motion%20With%20Outfit%20Transition%20%5BW1dQueEsTMM%5D.webp
             badge: 2026.3
             badge_type: new
-          - title: 動作設定
+          - title: モーション設定
             link: /jp/dancexr/features/motion_settings
             image: /images/features/youtube/98xdPeg2ON8.webp
             video: "https://www.youtube.com/watch?v=98xdPeg2ON8"
             badge: 2026.2
             badge_type: new
-          - title: "## 再生オプション"
+          - title: 再生オプション
             link: /jp/dancexr/features/playback_options
             image: /images/slideshows/motion/DanceXR%201.4.6%20Motion%20Loop%20Control%20%5BnyeiDoQbYaE%5D.webp
             video: "https://www.youtube.com/watch?v=nyeiDoQbYaE"
@@ -401,7 +401,7 @@ feature_sections:
             link: /jp/dancexr/features/remix
             image: /images/features/youtube/mpS3vvxSn3I.webp
             video: "https://www.youtube.com/watch?v=mpS3vvxSn3I"
-          - title: モーション・オーバーライド
+          - title: モーションオーバーライド
             link: /jp/dancexr/features/motion_override
             image: /images/features/youtube/z79Z08OJ0vc.webp
             video: "https://www.youtube.com/watch?v=z79Z08OJ0vc"
@@ -438,15 +438,15 @@ feature_sections:
             video: "https://www.youtube.com/watch?v=SLNw5XZflZ8"
             badge: PRO
             badge_type: pro
-          - title: 水システム
+          - title: ウォーターシステム
             link: /jp/dancexr/features/water_system
             image: /images/features/youtube/SRt1IRoRwNI.webp
             video: "https://www.youtube.com/watch?v=SRt1IRoRwNI"
             badge: PC
-          - title: AR設定
+          - title: AR 設定
             link: /jp/dancexr/features/ar_mode
             image: /images/slideshows/load_play/2B%20Will%20Make%20Your%20Blood%20Boil%20With%20This%20Song%21%20Weight%20Of%20The%20World%20%28Heavy%20Metal%20Version%29%20%5BRwiLkO4LCkQ%5D.webp
-            badge: "Mobile & Quest · PRO"
+            badge: モバイルと Quest · PRO
             badge_type: pro
           - title: 水との相互作用
             link: /jp/dancexr/features/water_interaction
@@ -461,7 +461,7 @@ feature_sections:
           - title: 部屋のステージ
             link: /jp/dancexr/features/room_stage
             image: /images/slideshows/environment/How%20is%20the%20shadow%20on%20the%20wall%20even%20possible%EF%BC%9F%20%5B85lKm5S3Oa8%5D.webp
-          - title: "# ステージ"
+          - title: ステージ
             link: /jp/dancexr/features/stages
             image: /images/features/youtube/pR_qq99iKxg.webp
             video: "https://www.youtube.com/watch?v=pR_qq99iKxg"
@@ -469,7 +469,7 @@ feature_sections:
             link: /jp/dancexr/features/props
             image: /images/slideshows/tools/%5BDanceXR%5D%201.4.0%20Built-in%20Props%20Demo%20%5BMCzx_vzNcQU%5D.webp
             video: "https://www.youtube.com/watch?v=MCzx_vzNcQU"
-          - title: "## 基本図形"
+          - title: 基本図形
             link: /jp/dancexr/features/primitive_shapes
             image: /images/features/youtube/MCzx_vzNcQU.webp
             video: "https://www.youtube.com/watch?v=MCzx_vzNcQU"
@@ -491,7 +491,7 @@ feature_sections:
             link: /jp/dancexr/features/beats_ring
             image: /images/features/youtube/q1hFsp8GiHQ.webp
             video: "https://www.youtube.com/watch?v=q1hFsp8GiHQ"
-      - title: "シーン & レンダリング"
+      - title: シーンとレンダリング
         tiles:
           - title: シーンを保存
             link: /jp/dancexr/features/save_scene
@@ -507,22 +507,22 @@ feature_sections:
             image: /images/features/youtube/q1hFsp8GiHQ.webp
             video: "https://www.youtube.com/watch?v=q1hFsp8GiHQ"
             badge: PC
-  - title: シネマカメラ
+  - title: シネマティックカメラ
     hub_url: /jp/dancexr/cameras
-    hub_summary: Six camera modes — Freefly, Auto, Orbit, One-shot, Concert, First Person — each tuned for a different shot style, plus shared parameters and recording considerations.
+    hub_summary: 6 種類のカメラモードから選び、構図や録画に関わる共通設定を調整できます。
     tiles:
       - title: カメラ設定
         link: /jp/dancexr/features/camera_settings
         image: /images/slideshows/camera/Controlling%20actor%20motion%20with%20VR%20head%20%26%20hand%20input%20%5BKkGzY28Oj7k%5D.webp
-      - title: "[Freefly Cam]"
+      - title: フリーフライカメラ
         link: /jp/dancexr/features/freefly_cam
         image: /images/features/youtube/N8azStv5j6s.webp
         video: "https://www.youtube.com/watch?v=N8azStv5j6s"
-      - title: "[自動カメラ]"
+      - title: 自動カメラ
         link: /jp/dancexr/features/auto_cam
         image: /images/features/youtube/csv6_H5_Q7k.webp
         video: "https://www.youtube.com/watch?v=csv6_H5_Q7k"
-      - title: オービットカメラ
+      - title: 周回カメラ
         link: /jp/dancexr/features/orbit_cam
         image: /images/slideshows/camera/Controlling%20actor%20motion%20with%20VR%20head%20%26%20hand%20input%20%5BKkGzY28Oj7k%5D.webp
       - title: ワンショットカメラ
@@ -537,13 +537,13 @@ feature_sections:
     subsections:
       - title: 参考
         tiles:
-          - title: 概念と用語集
+          - title: コンセプトと用語集
             link: /jp/dancexr/concepts
           - title: 操作とUI
             link: /jp/dancexr/controls
             image: /images/features/youtube/5qJ7SwcoZak.webp
             video: "https://www.youtube.com/watch?v=5qJ7SwcoZak"
-          - title: VR操作 (または VRオペレーション)
+          - title: VR 操作
             link: /jp/dancexr/vr_operations
             image: /images/slideshows/camera/Controlling%20actor%20motion%20with%20VR%20head%20%26%20hand%20input%20%5BKkGzY28Oj7k%5D.webp
             video: "https://www.youtube.com/watch?v=KkGzY28Oj7k"
@@ -602,7 +602,7 @@ feature_sections:
             badge_type: pro
       - title: "グラフィックス & ディスプレイ"
         tiles:
-          - title: VR設定
+          - title: VR 設定
             link: /jp/dancexr/features/vr_settings
           - title: ディスプレイ設定
             link: /jp/dancexr/features/display_settings
@@ -640,7 +640,7 @@ feature_sections:
         link: /jp/dancexr/features/sfb_motion
         badge: NSFW
         badge_type: nsfw
-      - title: ./motion/proc/sm3
+      - title: セックスモーション 3
         link: /jp/dancexr/features/sex_motion_3
         badge: NSFW
         badge_type: nsfw

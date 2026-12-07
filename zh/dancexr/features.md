@@ -19,40 +19,40 @@ feature_sections:
         link: /zh/dancexr/features/native
         image: "https://i.ytimg.com/vi/59hT3g8t1Jg/sddefault.jpg"
         video: "https://www.youtube.com/watch?v=59hT3g8t1Jg"
-        badge: "2026.10 | Native Path Tracing & Raster Rendering"
+        badge: "2026.10 | 路径追踪与光栅化渲染"
         badge_type: new
       - title: 摆姿工具
         link: /zh/dancexr/features/pose_tool
-        badge: "2026.11"
+        badge: 2026.11
         badge_type: new
       - title: 身体彩绘与喷洒
         link: /zh/dancexr/features/paint_and_spray
-        badge: "2026.11"
+        badge: 2026.11
         badge_type: new
       - title: 玩家化身
         link: /zh/dancexr/features/player_avatar
-        badge: "2026.11"
+        badge: 2026.11
         badge_type: new
       - title: 丝袜
         link: /zh/dancexr/features/stockings
-        badge: "2026.11"
+        badge: 2026.11
         badge_type: new
-      - title: Record Scene
+      - title: 录制场景
         link: /zh/dancexr/features/record_scene
-        badge: "2026.11"
+        badge: 2026.11
         badge_type: new
-      - title: 发现应用
+      - title: DanceXR Discovery
         link: /zh/dancexr/features/discovery
         image: /images/slideshows/tools/Introducing%20DanceXR%20Discovery%20%5BbMtgN0cNJm8%5D.webp
         video: "https://www.youtube.com/watch?v=bMtgN0cNJm8"
-        badge: "2025.6 | Asset Acquisition Made Effortless"
+        badge: "2025.6 | 素材搜索"
         badge_type: new
       - title: DanceXR Operator
         link: /zh/dancexr/features/operator
         image: /images/slideshows/dancexr/logo-black.jpg
-        badge: "2026.5 | Dedicated AI Backend"
+        badge: "2026.5 | 专用 AI 后端"
         badge_type: new
-      - title: AI驱动的语音聊天
+      - title: AI 语音聊天
         link: /zh/dancexr/features/ai_chat
         image: /images/slideshows/load_play/e2f4a1b6f2ab26b476aba086260cdf3dd89fcc59.jpg
         badge: PRO
@@ -64,14 +64,14 @@ feature_sections:
         badge: PC · CREATOR
   - title: AI 功能
     hub_url: /zh/dancexr/ai
-    hub_summary: DanceXR Operator runs a local AI backend on your hardware, powering voice chat, conversational roleplay, and asset discovery — no cloud required.
+    hub_summary: 在本地运行 DanceXR Operator，即可使用语音聊天、角色扮演和素材搜索。
     tiles:
       - title: DanceXR Operator
         link: /zh/dancexr/features/operator
         image: /images/slideshows/dancexr/logo-black.jpg
         badge: 2026.5
         badge_type: new
-      - title: AI驱动的语音聊天
+      - title: AI 语音聊天
         link: /zh/dancexr/features/ai_chat
         image: /images/slideshows/load_play/e2f4a1b6f2ab26b476aba086260cdf3dd89fcc59.jpg
         badge: PRO
@@ -79,7 +79,7 @@ feature_sections:
   - title: 模型支持
     light: true
     hub_url: /zh/dancexr/actors
-    hub_summary: Load PMX/MMD, XPS, FBX, or VRM character models, position and configure them, and stage multi-actor scenes with formations and playlists.
+    hub_summary: 加载 PMX（MMD）、XPS、FBX 或 VRM 角色模型，并设置角色位置、队形和播放列表。
     subsections:
       - title: 内容管理
         tiles:
@@ -91,12 +91,12 @@ feature_sections:
             link: /zh/dancexr/features/tagging
             image: /images/features/youtube/TWlidp0Htfk.webp
             video: "https://www.youtube.com/watch?v=TWlidp0Htfk"
-          - title: 演员选项
+          - title: 角色选项
             link: /zh/dancexr/features/loader_options
             image: /images/slideshows/load_play/Stellar%20Blade%20Raven%20Sea%20Breeze%20Dance%20%5Bo6mocERvFNk%5D.webp
             badge: 2026.3
             badge_type: new
-          - title: 演员播放列表
+          - title: 角色播放列表
             link: /zh/dancexr/features/actor_playlist
             image: /images/features/youtube/TWlidp0Htfk.webp
             video: "https://www.youtube.com/watch?v=TWlidp0Htfk"
@@ -109,11 +109,11 @@ feature_sections:
             image: /images/slideshows/load_play/4e0d4466664bf1e6fd615d3c69e03b74045bd0c7.jpg
       - title: 格式专项功能
         tiles:
-          - title: 骨骼映射器
+          - title: 骨骼映射工具
             link: /zh/dancexr/features/bone_mapper
             image: /images/features/youtube/9YTX9seWLK4.webp
             video: "https://www.youtube.com/watch?v=9YTX9seWLK4"
-          - title: 物理
+          - title: PMX 模型物理
             link: /zh/dancexr/features/pmx_physics
             image: /images/features/youtube/limT_kMRp8s.webp
             video: "https://www.youtube.com/watch?v=limT_kMRp8s"
@@ -134,7 +134,7 @@ feature_sections:
           - title: 角色菜单与工具
             link: /zh/dancexr/features/actor_tools
             image: /images/slideshows/character/Candace%20%26%20Nahida%20from%20Genshin%20Implact%20%5BO6_lwe6TURM%5D.webp
-          - title: 全局主体控制
+          - title: 全局角色控制
             link: /zh/dancexr/features/global_actor_control
           - title: 附加到角色
             link: /zh/dancexr/features/attach_to_actor
@@ -152,15 +152,15 @@ feature_sections:
           - title: 故障排除
             link: /zh/dancexr/features/troubleshooting
             image: /images/slideshows/load_play/2B%20Will%20Make%20Your%20Blood%20Boil%20With%20This%20Song%21%20Weight%20Of%20The%20World%20%28Heavy%20Metal%20Version%29%20%5BRwiLkO4LCkQ%5D.webp
-          - title: 运动通道/运动传递
+          - title: 动作传递
             link: /zh/dancexr/features/motion_passes
-          - title: 演员预设
+          - title: 角色预设
             image: /images/slideshows/character/Nikke%20Anis%20%5BkbWPhFTUucY%5D.webp
             badge: 2024.1
             badge_type: new
   - title: 外观
     hub_url: /zh/dancexr/appearance
-    hub_summary: "A layered system: dressing toggles, swappable textures, per-slot materials (skin, hair, eyes, lips, opaque, transparent), and overlay effects."
+    hub_summary: 切换服装和纹理，按材质槽调整设置，并添加身体彩绘等叠加效果。
     subsections:
       - title: 换装
         tiles:
@@ -219,7 +219,7 @@ feature_sections:
             link: /zh/dancexr/features/material_settings
             image: /images/features/youtube/uk7QGK3rOQk.webp
             video: "https://www.youtube.com/watch?v=uk7QGK3rOQk"
-          - title: 透明材料
+          - title: 透明材质
             link: /zh/dancexr/features/transparency
             image: /images/features/youtube/eBjhymW60Uw.webp
             video: "https://www.youtube.com/watch?v=eBjhymW60Uw"
@@ -232,7 +232,7 @@ feature_sections:
   - title: 物理模拟
     light: true
     hub_url: /zh/dancexr/physics
-    hub_summary: Per-body-part rigs for hair, skirt, breast, dangling, cloth, soft body, and ragdoll. PMX models bring built-in physics; XPS models are configured from scratch.
+    hub_summary: 使用 PMX 模型自带的物理设置，或为 XPS 模型配置物理模拟。可模拟头发、服装、软体和布娃娃效果。
     subsections:
       - title: 模拟
         tiles:
@@ -240,7 +240,7 @@ feature_sections:
             link: /zh/dancexr/features/simulation
             image: /images/features/youtube/8wOB11Afz7k.webp
             video: "https://www.youtube.com/watch?v=8wOB11Afz7k"
-          - title: 模拟
+          - title: 布料模拟
             link: /zh/dancexr/features/cloth_simulation
             image: /images/features/youtube/Lz9UC59LLXo.webp
             video: "https://www.youtube.com/watch?v=Lz9UC59LLXo"
@@ -266,14 +266,14 @@ feature_sections:
             badge_type: pro
       - title: 物理工具
         tiles:
-          - title: "## 身体碰撞体"
+          - title: 身体碰撞体
             link: /zh/dancexr/features/body_colliders
             image: /images/slideshows/character/XPS%20model%20physics%20setup%20examples%20%5B2VOh5Mt_Jm0%5D.webp
-          - title: 头发物理
+          - title: 头发物理模拟
             link: /zh/dancexr/features/hair_physics
             image: /images/features/youtube/LkVbfxGz4tw.webp
             video: "https://www.youtube.com/watch?v=LkVbfxGz4tw"
-          - title: "## 悬垂物理"
+          - title: 悬挂物理模拟
             link: /zh/dancexr/features/dangling_physics
             image: /images/slideshows/simulation/Beautiful%20Long%20Sleeves%20%5Bwh785n86VQ8%5D.webp
           - title: 裙子物理效果
@@ -286,7 +286,7 @@ feature_sections:
             video: "https://www.youtube.com/watch?v=JtOmvEBmQFQ"
             badge: PRO
             badge_type: pro
-          - title: 软体物理学
+          - title: 软体模拟
             link: /zh/dancexr/features/softbody_physics
             image: /images/features/youtube/JtOmvEBmQFQ.webp
             video: "https://www.youtube.com/watch?v=JtOmvEBmQFQ"
@@ -297,11 +297,11 @@ feature_sections:
             image: /images/slideshows/character/XPS%20model%20physics%20setup%20examples%20%5B2VOh5Mt_Jm0%5D.webp
   - title: 动作与媒体
     hub_url: /zh/dancexr/motion
-    hub_summary: Motion sources (VMD/BVH files, dance sets, procedural, keyframe, remix), settings hierarchy, layering vs override, and music-synced playback.
+    hub_summary: 播放 VMD 或 BVH 动作，使用舞蹈套组或生成程序化动作，还可叠加动作并与音乐同步播放。
     subsections:
       - title: 程序化动作
         tiles:
-          - title: 待机动画
+          - title: 待机动作
             link: /zh/dancexr/features/idle_motion
             image: /images/slideshows/alive/Pool%20Dance%20-%20River%20in%20The%20Desert%20-%20Momiji%20%5BAGDoXubearg%5D.webp
           - title: 自由姿势动作
@@ -335,7 +335,7 @@ feature_sections:
             link: /zh/dancexr/features/lifelike_motions
             image: /images/features/youtube/zP966sQ6h0g.webp
             video: "https://www.youtube.com/watch?v=zP966sQ6h0g"
-          - title: 运动设置
+          - title: 动作设置
             link: /zh/dancexr/features/motion_settings
             image: /images/features/youtube/98xdPeg2ON8.webp
             video: "https://www.youtube.com/watch?v=98xdPeg2ON8"
@@ -366,12 +366,12 @@ feature_sections:
             badge_type: new
       - title: 动作
         tiles:
-          - title: 舞动套装
+          - title: 舞蹈套组
             link: /zh/dancexr/features/dance_set
             image: /images/slideshows/motion/2B%20Walk%20Motion%20With%20Outfit%20Transition%20%5BW1dQueEsTMM%5D.webp
             badge: 2026.3
             badge_type: new
-          - title: 运动设置
+          - title: 动作设置
             link: /zh/dancexr/features/motion_settings
             image: /images/features/youtube/98xdPeg2ON8.webp
             video: "https://www.youtube.com/watch?v=98xdPeg2ON8"
@@ -384,7 +384,7 @@ feature_sections:
           - title: 分配动作
             link: /zh/dancexr/features/assign_motion
             image: /images/slideshows/motion/DanceXR%201.4.6%20Motion%20Loop%20Control%20%5BnyeiDoQbYaE%5D.webp
-          - title: 二次动作
+          - title: 次级动作
             link: /zh/dancexr/features/secondary_motion
             image: /images/features/youtube/EenDTJkNNQs.webp
             video: "https://www.youtube.com/watch?v=EenDTJkNNQs"
@@ -397,11 +397,11 @@ feature_sections:
             link: /zh/dancexr/features/vmd2png
             badge: 2026.3
             badge_type: new
-          - title: Remix Motion
+          - title: 混编动作
             link: /zh/dancexr/features/remix
             image: /images/features/youtube/mpS3vvxSn3I.webp
             video: "https://www.youtube.com/watch?v=mpS3vvxSn3I"
-          - title: 运动覆盖
+          - title: 动作覆盖
             link: /zh/dancexr/features/motion_override
             image: /images/features/youtube/z79Z08OJ0vc.webp
             video: "https://www.youtube.com/watch?v=z79Z08OJ0vc"
@@ -438,15 +438,15 @@ feature_sections:
             video: "https://www.youtube.com/watch?v=SLNw5XZflZ8"
             badge: PRO
             badge_type: pro
-          - title: 水系统
+          - title: 水体系统
             link: /zh/dancexr/features/water_system
             image: /images/features/youtube/SRt1IRoRwNI.webp
             video: "https://www.youtube.com/watch?v=SRt1IRoRwNI"
             badge: PC
-          - title: 增强现实设置
+          - title: AR 设置
             link: /zh/dancexr/features/ar_mode
             image: /images/slideshows/load_play/2B%20Will%20Make%20Your%20Blood%20Boil%20With%20This%20Song%21%20Weight%20Of%20The%20World%20%28Heavy%20Metal%20Version%29%20%5BRwiLkO4LCkQ%5D.webp
-            badge: "Mobile & Quest · PRO"
+            badge: 移动设备与 Quest · PRO
             badge_type: pro
           - title: 水体交互
             link: /zh/dancexr/features/water_interaction
@@ -477,7 +477,7 @@ feature_sections:
             link: /zh/dancexr/features/screen
             image: /images/features/youtube/AR_LEym7nvY.webp
             video: "https://www.youtube.com/watch?v=AR_LEym7nvY"
-          - title: 镜像
+          - title: 镜子
             link: /zh/dancexr/features/mirror
             image: /images/slideshows/load_play/%5BDanceXR%5D%20New%20mirror%20feature%20%5B0FwY2viXcM0%5D.webp
             video: "https://www.youtube.com/watch?v=0FwY2viXcM0"
@@ -507,22 +507,22 @@ feature_sections:
             image: /images/features/youtube/q1hFsp8GiHQ.webp
             video: "https://www.youtube.com/watch?v=q1hFsp8GiHQ"
             badge: PC
-  - title: 电影摄影机
+  - title: 电影级摄影机
     hub_url: /zh/dancexr/cameras
-    hub_summary: Six camera modes — Freefly, Auto, Orbit, One-shot, Concert, First Person — each tuned for a different shot style, plus shared parameters and recording considerations.
+    hub_summary: 从六种摄影机模式中选择，并调整取景和录制的通用设置。
     tiles:
       - title: 摄影机设置
         link: /zh/dancexr/features/camera_settings
         image: /images/slideshows/camera/Controlling%20actor%20motion%20with%20VR%20head%20%26%20hand%20input%20%5BKkGzY28Oj7k%5D.webp
-      - title: "[自由飞相机]"
+      - title: 自由飞行摄影机
         link: /zh/dancexr/features/freefly_cam
         image: /images/features/youtube/N8azStv5j6s.webp
         video: "https://www.youtube.com/watch?v=N8azStv5j6s"
-      - title: "[自动摄影机]"
+      - title: 自动摄影机
         link: /zh/dancexr/features/auto_cam
         image: /images/features/youtube/csv6_H5_Q7k.webp
         video: "https://www.youtube.com/watch?v=csv6_H5_Q7k"
-      - title: 环轨摄影机
+      - title: 环绕摄影机
         link: /zh/dancexr/features/orbit_cam
         image: /images/slideshows/camera/Controlling%20actor%20motion%20with%20VR%20head%20%26%20hand%20input%20%5BKkGzY28Oj7k%5D.webp
       - title: 单镜头摄影机
@@ -537,13 +537,13 @@ feature_sections:
     subsections:
       - title: 参考
         tiles:
-          - title: 概念和术语表
+          - title: 概念与术语表
             link: /zh/dancexr/concepts
           - title: 控制与用户界面
             link: /zh/dancexr/controls
             image: /images/features/youtube/5qJ7SwcoZak.webp
             video: "https://www.youtube.com/watch?v=5qJ7SwcoZak"
-          - title: VR操作
+          - title: VR 操作
             link: /zh/dancexr/vr_operations
             image: /images/slideshows/camera/Controlling%20actor%20motion%20with%20VR%20head%20%26%20hand%20input%20%5BKkGzY28Oj7k%5D.webp
             video: "https://www.youtube.com/watch?v=KkGzY28Oj7k"
@@ -602,7 +602,7 @@ feature_sections:
             badge_type: pro
       - title: 图形与显示
         tiles:
-          - title: VR设置
+          - title: VR 设置
             link: /zh/dancexr/features/vr_settings
           - title: 显示设置
             link: /zh/dancexr/features/display_settings
@@ -640,7 +640,7 @@ feature_sections:
         link: /zh/dancexr/features/sfb_motion
         badge: NSFW
         badge_type: nsfw
-      - title: ./motion/proc/sm3
+      - title: 性爱动作 3
         link: /zh/dancexr/features/sex_motion_3
         badge: NSFW
         badge_type: nsfw

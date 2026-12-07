@@ -5,9 +5,9 @@ toc: false
 locale: ja-JP
 lang_path: /dancexr/index
 hero_compact: true
-hero_title: MMDキャラクターをデスクトップとVRで生き生きと
-hero_sub: PMX・XPSモデルとVMDダンスを読み込み、動きに反応する髪や衣服、カメラ操作を楽しめます。
-description: PMX・XPSモデルとVMDダンスを読み込み、動きに反応する髪や衣服、カメラ操作を楽しめます。
+hero_title: デスクトップと VR で MMD キャラクターを動かそう
+hero_sub: PMX や XPS のキャラクターを読み込んで VMD のダンスモーションを再生。髪や衣装が動きに反応し、カメラで自由に構図を決められます。
+description: PMX や XPS のキャラクターを読み込んで VMD のダンスモーションを再生。髪や衣装が動きに反応し、カメラで自由に構図を決められます。
 hero_image: /images/hero.png
 hero_ctas:
   - label: 今すぐダウンロード
@@ -133,13 +133,13 @@ slideshows:
 {:.section-label}
 モデルサポート
 
-## ただロードして再生
+## モデルを読み込んでモーションを再生
 
-ほとんどのツールでは、すべてのモデルとモーションの組み合わせに対して、手動でのボーン修正、ポーズ調整、設定の微調整が必要です。DanceXRはそれを自動的に処理します。
+DanceXR はモデルに合わせてモーションを調整し、再生時によくあるボーン構造の問題を自動で修正します。
 
-- **ユニバーサルモーションの互換性** — Tポーズ用でもAポーズ用でも、VMDおよびBVHモーションはどのモデルでも正しく再生されます
-- **オンザフライのボーン修正** — 一般的なボーン構造の問題は自動的に修正されます
-- **PMXとXPSの完全サポート** — 両方のフォーマットの物理演算、マテリアル、ポーズをサポート
+- T ポーズ用または A ポーズ用の VMD・BVH モーションを再生できます。
+- XPS モデルでモーションを再生するには、ボーンマッパーでボーンを割り当てます。
+- PMX と XPS の両方で、物理演算、マテリアル、ポーズ設定を利用できます。
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.load_play %}</div>
@@ -154,14 +154,14 @@ slideshows:
 {:.section-label}
 リアルなキャラクター
 
-## デフォルトで生き生きと
+## 視線や動きで反応するキャラクター
 
-DanceXRのキャラクターはただ立っているだけではありません。設定なしで、呼吸し、瞬きし、アイコンタクトを取ります。モデルをロードした瞬間からすでにそこにいるように感じられます。
+キャラクターは読み込むだけで、呼吸やまばたきをし、視線を合わせます。
 
-- アクターはあなたが視界に入るとあなたを見つめ、複数のキャラクターがステージを共有しているときはお互いを見つめます
-- どんなモーションの上にもレイヤー化されるプロシージャルな呼吸 — 何をしていても常にアクティブ
-- **オートダンス** — 音楽のビートと音量からリアルタイムで振り付けを生成します
-- キャットウォーク、アイドルモーション、モーションシーケンスが、手動の設定なしでシーンをダイナミックに保ちます
+- 視界に入るとアクターがこちらに視線を向けます。同じステージ上のアクター同士も視線を交わします。
+- ほかのモーションを再生している間も、呼吸の動きは自動で続きます。
+- **自動ダンス**は、音楽のビートと音量に合わせてリアルタイムで振り付けを生成します。
+- ランウェイウォーク、アイドルモーション、モーションシーケンスで、設定の手間をかけずにシーンに動きを加えられます。
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.alive %}</div>
@@ -173,15 +173,15 @@ DanceXRのキャラクターはただ立っているだけではありません�
 <div class="section-inner">
 <div class="section-copy" markdown="1">
 
-## 動く物理演算
+## リアルタイム物理演算
 
-DanceXRには、髪、服、ソフトボディ、スカートがすべてモーションに反応するリアルタイムのフル物理シミュレーションスタックが含まれています。
+髪や布、スカート、ソフトボディが、モーションに合わせてリアルタイムで動きます。
 
 {:.section-label}
 物理演算
 
-- **PMXモデルの物理演算を完全サポート** — PMXモデルの物理コンポーネントは自動的に適用され、強力な物理エディターを使用してモデルごとにカスタマイズできます
-- **髪、スカート、胸の物理演算** — XPSモデル用の簡単な設定で、数回のクリックで自然な物理シミュレーションを実現します
+- **PMX モデルの物理演算**には、モデルに組み込まれた設定が使われます。設定は物理エディターで調整できます。
+- XPS モデルでは、**髪、スカート、バストの物理演算**を設定できます。
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.physics %}</div>
@@ -195,9 +195,9 @@ DanceXRには、髪、服、ソフトボディ、スカートがすべてモー�
 {:.section-label}
 シミュレーション
 
-- **布シミュレーション** — 破れ、ドラッグ、メッシュから布への変換を備えたリアルタイム並列スレッド布シミュレーション
-- **XPBDパーティクルダイナミクス** — 最高の効率を達成するために並列で実行されるカスタムビルドの高度なパーティクルベースシミュレーション
-- **ソフトボディシミュレーション** — XPBDを使用してXPS物理ツールをさらに強化
+- **布シミュレーション**では、布をリアルタイムで裂いたり引っ張ったりできます。メッシュを布に変換することもできます。
+- **XPBD パーティクルダイナミクス**では、並列処理でパーティクルを効率よくシミュレーションします。
+- **ソフトボディシミュレーション**では、XPBD で XPS モデルの変形する部分を再現します。
 </div>
 <div>{% include slideshow.html slides=page.slideshows.simulation %}</div>
 </div>
@@ -213,9 +213,9 @@ DanceXRには、髪、服、ソフトボディ、スカートがすべてモー�
 
 ## キャラクターの着せ替え
 
-Control every aspect of character appearance — from outfit changes to fully custom outfits.
+衣装やアクセサリーでキャラクターの外観をカスタマイズできます。
 
-Switch outfits, toggle accessories, and animate clothing transitions synchronized to music.
+衣装の切り替えやアクセサリーの表示・非表示を設定し、音楽に合わせて衣装を切り替えられます。
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.dressing %}</div>
@@ -246,7 +246,7 @@ Switch outfits, toggle accessories, and animate clothing transitions synchronize
 環境
 - **HDR環境マップ** — リアルな照明と背景に高ダイナミックレンジ球状環境マップを使用
 - **リアルタイムウォーターシステム** — 反射、屈折、波紋、水中物理
-- **ステージモデル、プロップ、鏡、レーザー、および完全なウォーターシステム**
+- シーンにステージモデル、プロップ、ミラー、レーザーを追加できます。
 </div>
 <div>{% include slideshow.html slides=page.slideshows.environment %}</div>
 </div>
@@ -260,13 +260,13 @@ Switch outfits, toggle accessories, and animate clothing transitions synchronize
 {:.section-label}
 撮影
 
-## シネマティックカメラツール
+## シネマティックカメラ
 
-あなたが望むショットを正確にキャプチャするための複数のカメラモード。
+撮りたいショットに合わせてカメラモードを選べます。
 
-- **オートカメラ** — すべてのアクターを自動的にフレーム内に保持するスマートビューフレーミング
-- **フリーフライ、オービット、一人称、固定（コンサートモード）、ワンショット**
-- VMDファイルからのカメラモーション（補間カーブの完全サポート付き）
+- **自動カメラ**は、すべてのアクターを画面に収めます。
+- **フリーフライ、周回、一人称、固定（コンサートモード）、ワンショット**から、シーンに合った撮り方を選べます。
+- VMD ファイルのカメラモーションを、補間曲線を含めて再生できます。
 
 </div>
 <div>{% include slideshow.html slides=page.slideshows.camera %}</div>
@@ -281,9 +281,9 @@ Switch outfits, toggle accessories, and animate clothing transitions synchronize
 {:.section-label}
 グラフィックス
 
-## あらゆるプラットフォームで素晴らしいビジュアル
+## グラフィックスビルド
 
-ハードウェアに合ったビルドを選択してください：
+お使いのハードウェアに合うビルドを選べます。
 
 | ビルド | フォーカス |
 |-------|-------|
@@ -306,28 +306,28 @@ AI機能
 
 ## キャラクターと話す
 
-AIパワードのボイスチャットにより、キャラクターがリアルタイムで応答します。
+AI 音声チャットでは、キャラクターがリアルタイムで応答します。
 
 - **OpenAI**、ローカルLLM（LM Studio、Ollama、Ooba）、またはリモートGPUサービスに接続
 - 900以上の音声を備えた**内蔵TTS** — 各キャラクターが独自の音声を持てます
-- **自動リップシンク** — 話すときに顔がアニメーション化します
-- **音声認識** — 入力するだけでなく、話しかけます
+- **自動リップシンク**で、音声に合わせて口が動きます。
+- **音声認識**を使って、マイクでキャラクターに話しかけられます。
 
 </div>
 <div class="section-copy" markdown="1">
 
 {:.section-label}
-クリエイターエディション
+Creator エディション
 
-## 任意の解像度で録画
+## 指定した解像度で録画
 
-**Creator Edition**は、録画を画面やフレームレートから分離します。
+**Creator** エディションでは、画面の解像度や再生時のフレームレートに関係なく動画を書き出せます。
 
-- そのレートをライブで維持できない1080pモニターでも、4K動画を60fpsでレンダリングします
-- **2D、ステレオ３D SBS、VR 180、VR 360** 動画を出力
-- オフラインによるフレーム単位のレンダリング — すべてのフレームが完璧です
+- 1080p のモニターを使用している場合や、PC がリアルタイムで 60 fps を維持できない場合でも、4K・60 fps の動画をレンダリングできます。
+- **2D、サイドバイサイド（SBS）方式の立体 3D、VR 180、VR 360** に対応しています。
+- オフラインレンダリングでは、フレームを 1 枚ずつ処理します。
 
-[Patreonで利用可能 →](download){: .btn-ghost}
+[Creator の入手方法を見る →](download){: .btn-ghost}
 
 </div>
 </div>
@@ -368,7 +368,7 @@ AIパワードのボイスチャットにより、キャラクターがリアル
     <ul class="edition-features">
       <li>Freeのすべての機能</li>
       <li>マルチアクターシーン</li>
-      <li>XPS物理 &amp; プロシージャルダンス</li>
+      <li>XPS の物理演算とプロシージャルダンス</li>
       <li>すべての高度な機能</li>
       <li>Proはアダルトコンテンツをサポート</li>
     </ul>
@@ -384,7 +384,7 @@ AIパワードのボイスチャットにより、キャラクターがリアル
       <li>Proのすべての機能</li>
       <li>オフラインフレーム単位レンダリング</li>
       <li>4K、VR 180 &amp; VR 360動画</li>
-      <li>新機能を1ヶ月早くアクセス</li>
+      <li>新機能を 1 か月早く利用</li>
     </ul>
     <a href="https://www.patreon.com/dvvr" class="edition-cta" onclick="gtag('event', 'store_link_click', { 'event_category': 'engagement', 'event_label': 'Join on Patreon' });">Patreonに参加</a>
     <a href="https://stormlab.itch.io/dancexr-creator" class="edition-cta edition-cta--ghost" onclick="gtag('event', 'store_link_click', { 'event_category': 'itchio', 'event_label': 'Creator Itch.io' });">Itch.ioで購入</a>
@@ -392,7 +392,7 @@ AIパワードのボイスチャットにより、キャラクターがリアル
 
 </div>
 <div class="editions-header" markdown="1">
-  DanceXRはAndroid、iOS、Quest VRでもご利用いただけます — 同じコア機能がお使いのデバイスに最適化されています。詳しくは[ダウンロードページ](download)をご確認ください。
+  DanceXR は Android、iOS、Meta Quest にも対応しています。各プラットフォームの詳細は[ダウンロードページ](download)をご覧ください。
 </div>
 </section>
 
@@ -420,7 +420,7 @@ PC版は毎月1日にPatreonで先行公開され、15日頃にSteamベータと
     <div class="release-item">FBX と VRM、ストッキング対応</div>
     <div class="release-item">Creator の動画収録</div>
   </div>
-  <a href="releases/2026.11" class="btn-ghost">完全なリリースノート</a>
+  <a href="releases/2026.11" class="btn-ghost">リリースノートを読む</a>
 </div>
 </div>
 </section>

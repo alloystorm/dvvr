@@ -235,8 +235,9 @@ def build_tile_dict(tile, locale=None, locale_prefix=""):
     if "video" in tile:
         result["video"] = tile["video"]
 
-    if "badge" in tile:
-        result["badge"] = tile["badge"]
+    badge = tile.get("badge_locales", {}).get(locale, tile.get("badge"))
+    if badge is not None:
+        result["badge"] = badge
 
     if "badge_type" in tile:
         result["badge_type"] = tile["badge_type"]
