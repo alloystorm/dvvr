@@ -7,11 +7,11 @@
       "kind": "zip",
       "renderingEngine": true,
       "edition": "Free",
-      "version": "2026.11.4064",
+      "version": "2026.12.4563",
       "folder": "dxr_native_win32_x64",
-      "url": "https://github.com/alloystorm/dvvr/releases/download/dxr-native/dancexr-native-2026.11.4064-free.7z",
-      "size": 182571693,
-      "sha256": "36d284bd6452a0f63015734692c88dae37b01cf4d99f6578d26ca82831d3a011",
+      "url": "https://github.com/alloystorm/dvvr/releases/download/dxr-native/dancexr-native-2026.12.4563-free.7z",
+      "size": 574658068,
+      "sha256": "a5ad08653d3fe608b09c4f99d0be5e848f728d7e0057634e4d3b709cd31da0ef",
       "versionExecutable": "dxr_native.exe",
       "sentinelFile": "component.json"
     },
@@ -23,9 +23,9 @@
       "edition": "Free",
       "version": "2026.10.4022",
       "folder": "DanceXR HD Free_WIN64",
-      "url": "https://github.com/alloystorm/dvvr/releases/download/pc-free/DanceXR.HD.Free_WIN64_2026.11.7z",
+      "url": "https://github.com/alloystorm/dvvr/releases/download/pc-free/DanceXR.HD.Free_WIN64_2026.12.7z",
       "size": 339364448,
-      "sha256": "aa547302bab68be5eafca847f8168938986ef558b7274713a8322abd5f7b51fb"
+      "sha256": "3b50b5534f4f89d080225b3f3fd3267af310dde5e8c5dd41478b49e1a9efd6a2"
     },
     {
       "id": "dancexr_discovery_win32_x64",

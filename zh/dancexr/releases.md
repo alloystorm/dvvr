@@ -11,6 +11,8 @@ feature_sections:
   - title: "2026"
     light: true
     tiles:
+      - title: "发布 2026.12"
+        link: "/zh/dancexr/releases/2026.12"
       - title: "发布 2026.11"
         link: "/zh/dancexr/releases/2026.11"
       - title: "发布 2026.10"

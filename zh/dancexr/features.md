@@ -21,6 +21,18 @@ feature_sections:
         video: "https://www.youtube.com/watch?v=59hT3g8t1Jg"
         badge: "2026.10 | 路径追踪与光栅化渲染"
         badge_type: new
+      - title: 行走
+        link: /zh/dancexr/features/walking
+        badge: "2026.12"
+        badge_type: new
+      - title: 家具与可供性
+        link: /zh/dancexr/features/affordances
+        badge: "2026.12"
+        badge_type: new
+      - title: 互动
+        link: /zh/dancexr/features/interactions
+        badge: "2026.12 | Pro"
+        badge_type: new
       - title: 摆姿工具
         link: /zh/dancexr/features/pose_tool
         badge: 2026.11

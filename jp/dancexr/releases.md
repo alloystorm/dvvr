@@ -11,6 +11,8 @@ feature_sections:
   - title: "2026"
     light: true
     tiles:
+      - title: "リリース 2026.12"
+        link: "/jp/dancexr/releases/2026.12"
       - title: "リリース 2026.11"
         link: "/jp/dancexr/releases/2026.11"
       - title: "リリース 2026.10"
