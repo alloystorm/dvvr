@@ -1,6 +1,6 @@
 ---
 layout: feature
-title: [固定カメラ]
+title: "固定カメラ"
 locale: ja-JP
 ---
 

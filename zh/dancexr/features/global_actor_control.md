@@ -1,6 +1,6 @@
 ---
 layout: feature
-title: 全局主体控制
+title: "全局角色控制"
 locale: zh-CN
 ---
 

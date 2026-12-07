@@ -29,6 +29,36 @@ except FileNotFoundError:
     glossary_data = {}
 
 translation = {
+    'actor': {
+        'zh': '角色',
+        'tw': '角色',
+        'jp': 'アクター',
+        'kr': '액터'
+    },
+    'motion': {
+        'zh': '动作',
+        'tw': '動作',
+        'jp': 'モーション',
+        'kr': '모션'
+    },
+    'content library': {
+        'zh': '内容库',
+        'tw': '內容庫',
+        'jp': 'コンテンツライブラリ',
+        'kr': '콘텐츠 라이브러리'
+    },
+    'dance set': {
+        'zh': '舞蹈套组',
+        'tw': '舞蹈套組',
+        'jp': 'ダンスセット',
+        'kr': '댄스 세트'
+    },
+    'lip sync': {
+        'zh': '口型同步',
+        'tw': '口型同步',
+        'jp': 'リップシンク',
+        'kr': '립싱크'
+    },
     'alpha': {
         'zh': '透明度',
         'tw': '透明度',
@@ -63,7 +93,7 @@ translation = {
         'zh': '程序化',
         'tw': '程序化',
         'jp': 'プロシージャル',
-        'kr': '프로시저'
+        'kr': '절차적'
     },
     'release': {
         'zh': '发布',
@@ -78,10 +108,10 @@ translation = {
         'kr': '버전'
     },
     'pro': {
-        'zh': '专业版',
-        'tw': '專業版',
-        'jp': 'プロ版',
-        'kr': '프로버전'
+        'zh': 'Pro 版',
+        'tw': 'Pro 版',
+        'jp': 'Pro エディション',
+        'kr': 'Pro 에디션'
     },
     'camera': {
         'zh': '摄影机',
@@ -90,10 +120,10 @@ translation = {
         'kr': '카메라'
     },
     'creator': {
-        'zh': '创作版',
-        'tw': '創作版',
-        'jp': 'クリエイター版',
-        'kr': '크리에이터버전'
+        'zh': 'Creator 版',
+        'tw': 'Creator 版',
+        'jp': 'Creator エディション',
+        'kr': 'Creator 에디션'
     },
     'DanceXR Immersion': {
         'zh': 'DanceXR舞动幻境',

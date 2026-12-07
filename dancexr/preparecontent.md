@@ -63,7 +63,7 @@ DanceXR searches for various types of content in distinct subfolders located wit
 
 For easier management of data files, especially for that content that requires multiple files to work together, we support using a zip package to organize your files. You can also keep all the required files in a subfolder, and they should work the same.
 
-### Dependent files
+### Dependent files<a id="3d-models"></a>
 
 3D models usually come with multiple files. One file describes the mesh, and multiple external files for textures and materials. Make sure you keep the textures in the original location relative to the mesh file so that it can be found correctly when loading the model.
 

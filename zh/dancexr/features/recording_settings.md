@@ -1,12 +1,12 @@
 ---
 layout: feature
-title: Recording Settings
+title: "录制设置"
 locale: zh-CN
 ---
 
 # 录制设置
 
-录制设置允许您配置离线渲染和视频捕获的输出参数，此功能在创作版中可用。
+录制设置允许您配置离线渲染和视频捕获的输出参数，此功能在Creator 版中可用。
 
 
 ## 输出格式与质量

@@ -1,6 +1,6 @@
 ---
 layout: forward
-title: Auto Dance 2
+title: "自動ダンス 2"
 locale: ja-JP
 target: "/jp/dancexr/features/autodance#auto-dance-2"
 redirect_fragments:

@@ -1,6 +1,6 @@
 ---
 layout: release
-title: ## 基本図形
+title: "基本図形"
 locale: ja-JP
 toc: true
 ---

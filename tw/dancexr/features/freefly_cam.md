@@ -1,10 +1,10 @@
 ---
 layout: feature
-title: [Freefly Cam]
+title: "自由飛行攝影機"
 locale: zh-TW
 ---
 
-# [Freefly Cam]
+# 自由飛行攝影機
 
 這是一種完全手動的攝影機模式，您可以直接控制位置和旋轉。您可以在場景中自由移動，圍繞某個點環繞，或鎖定演員進行追蹤。
 

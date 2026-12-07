@@ -41,4 +41,4 @@ DanceXR 可以輸出到支援 **HDR（高動態範圍）顯示器**，同時呈�
 - [圖形設定](graphics)
 - [顯示設定](display_settings)
 - [照明](lighting)
-- [創作版](../creator) — 關於錄影/影片輸出考量
+- [Creator 版](../creator) — 關於錄影/影片輸出考量

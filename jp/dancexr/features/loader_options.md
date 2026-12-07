@@ -1,6 +1,6 @@
 ---
 layout: feature
-title: アクタのオプション
+title: "アクターオプション"
 locale: ja-JP
 ---
 

@@ -71,7 +71,7 @@ Gizmo立方體是虛擬立方體，您可以使用它來移動和擺姿勢演員
     * [面部控制](facial_control)
     * [眨眼、呼吸和眼神接觸](lifelike_motions#eye-contact)
     * [疑難排解選項](troubleshooting)
-* 專業版
+* Pro 版
     * [服裝和身體彩繪](outfit)
     * 配件
     * 布娃娃

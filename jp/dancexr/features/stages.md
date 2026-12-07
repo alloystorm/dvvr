@@ -1,6 +1,6 @@
 ---
 layout: release
-title: # ステージ
+title: "ステージ"
 locale: ja-JP
 toc: true
 ---

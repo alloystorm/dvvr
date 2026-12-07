@@ -1,11 +1,11 @@
 ---
 layout: feature
-title: Record Scene
+title: "錄製場景"
 locale: zh-TW
 toc: true
 ---
 
-# Record Scene
+# 錄製場景
 
 **Record Scene** 會把 DanceXR Native 螢幕上的內容（角色、它們的片段、音樂和相機）算繪成片段，並儲存為 **MP4**。它使用自己的時鐘算繪，因此無論你的 PC 實際影格率是多少，結果都很流暢，也不依賴視窗或螢幕的大小。它是 **Creator** 版本的一部分。
 
@@ -33,7 +33,7 @@ toc: true
 - **Current view, as set up** 會還原你的相機，包括對舞者的自由飛行追蹤，因此跟隨角色的視角會繼續跟隨。
 - **Current view, fixed pose** 保持相機目前的姿態，忽略追蹤。
 - **Orbit the first actor** 從目前視角開始，圍繞第一個角色環繞。
-- **Leave to the scene** 不寫入自己的相機。舞蹈本身帶有相機動作時使用。
+- **Leave to the scene** 不寫入自己的相機。舞蹈本身帶有攝影機動作時使用。
 
 ## 影片包含的內容
 

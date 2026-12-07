@@ -1,6 +1,6 @@
 ---
 layout: forward
-title: ## カスタムマテリアル
+title: "カスタムマテリアル"
 locale: ja-JP
 target: "/jp/dancexr/features/material_settings#custom-materials"
 redirect_fragments:

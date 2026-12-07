@@ -1,11 +1,11 @@
 ---
 layout: feature
-title: Record Scene
+title: "씬 녹화"
 locale: ko-KR
 toc: true
 ---
 
-# Record Scene
+# 씬 녹화
 
 **Record Scene**은 DanceXR Native 화면에 보이는 것(액터, 그들의 클립, 음악, 카메라)을 클립으로 렌더링해 **MP4**로 저장합니다. 자체 클럭으로 렌더링하므로 PC의 실제 프레임 속도와 관계없이 결과가 부드럽고, 창이나 모니터 크기에도 의존하지 않습니다. **Creator** 에디션에 포함된 기능입니다.
 

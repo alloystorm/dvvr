@@ -58,6 +58,7 @@ toc: true
 
 ---
 
+<a id="system-presets"></a>
 ## システムプリセット
 
 <!-- TODO: confirm whether System Presets is a distinct feature. Tile exists on features.md (badge "2024.1") with no link. -->

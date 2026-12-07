@@ -1,6 +1,6 @@
 ---
 layout: feature
-title: モーション・オーバーライド
+title: "モーションオーバーライド"
 locale: ja-JP
 ---
 

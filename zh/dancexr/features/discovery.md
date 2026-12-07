@@ -1,28 +1,38 @@
 ---
 layout: release
-title: 发现应用
+title: DanceXR Discovery
 locale: zh-CN
 ---
 
+# DanceXR Discovery
 
-## DanceXR 探索应用
-轻松扩展您的 DanceXR 库，享受无缝的资源管理
+DanceXR Discovery 可以从 DeviantArt 查找内容，并安装到 DanceXR 内容库。Discovery 负责下载和解压，安装后的模型及其他支持的内容可以在 DanceXR 中加载。
 
-介绍一款强大的 DanceXR 陪伴工具，简化您发现和使用新内容的方式。该工具与 DeviantArt 完全整合，自动处理模型和其他资源的下载、提取和安装，直接放入您的 DanceXR 内容库。不再需要手动设置——只需浏览、点击，尽情享受。
+## 在 Windows 上设置 {#windows-setup}
 
-该工具在 Windows 桌面和 Android 上均可免费使用，是提升您 DanceXR 体验、获取新鲜高质量内容的最简单方式。
-
-要安装 DanceXR 探索工具，只需将该工具解压或放置在您的 DanceXR 根文件夹内。您的文件夹结构应如下所示：
+Windows 版随附的 [DanceXR Launcher](../download) 可以安装、更新或修复 Discovery。手动安装时，请将 Discovery 解压到与 DanceXR 运行环境和共享 `content` 文件夹同一级的目录。
 
 ```
-DanceXR 根文件夹
+DanceXR Root Folder
 ├─ content
 ├─ DanceXR HD Pro_WIN64
 ├─ DanceXR RT Pro_WIN64
-├─ [其他 DanceXR 版本]
 └─ dancexr-discovery-win32-x64
 ```
 
-您需要拥有一个 deviantart 账户，并授权我们代表您浏览和管理收藏，以便使探索应用正常工作。
+请确认要使用的 DanceXR 版本可以访问内容文件夹。安装在其他内容库中的模型不会出现在当前列表中。支持的文件夹和资源包结构请参阅[内容库](../preparecontent)。
 
-演示视频： https://youtu.be/bMtgN0cNJm8
+## 首次下载 {#first-download}
+
+1. 打开 Discovery，按提示授权访问 DeviantArt 账号，以便浏览内容和管理收藏。
+2. 选择支持的模型或素材并开始下载，等待下载和解压完成。
+3. 打开 DanceXR 的内容浏览器，在对应列表中找到已安装的条目。如果 DanceXR 已经打开，请先重新扫描或重新打开列表。
+4. 批量安装前先加载一个条目，检查模型、纹理和兼容性。
+
+将文件移到 Android 或 Quest 前，请查看[移动设备内容库设置](../content_android_quest)。移动设备的存储位置和权限与 Windows 共享文件夹不同。也可以用 [Google Drive 集成](googledrive)同步共享文件夹。
+
+## 内容未显示时 {#if-content-does-not-appear}
+
+确认下载和解压已经完成、Discovery 和 DanceXR 使用同一个内容库，并且资源包里包含支持的模型或动作。如果模型缺少纹理，请检查下载的资源包，将纹理按原有目录结构与模型放在一起。如果授权失败，请先检查 DeviantArt 账号权限，再重试。
+
+{% include video id="bMtgN0cNJm8" provider="youtube" %}

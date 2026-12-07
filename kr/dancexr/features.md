@@ -470,7 +470,7 @@ feature_sections:
             link: /kr/dancexr/features/ground
             image: /images/features/youtube/n7zeKsWVLQE.webp
             video: "https://www.youtube.com/watch?v=n7zeKsWVLQE"
-          - title: 룸 무대
+          - title: 룸 무대 설정
             link: /kr/dancexr/features/room_stage
             image: /images/slideshows/environment/How%20is%20the%20shadow%20on%20the%20wall%20even%20possible%EF%BC%9F%20%5B85lKm5S3Oa8%5D.webp
           - title: 무대
@@ -537,7 +537,7 @@ feature_sections:
       - title: 궤도 카메라
         link: /kr/dancexr/features/orbit_cam
         image: /images/slideshows/camera/Controlling%20actor%20motion%20with%20VR%20head%20%26%20hand%20input%20%5BKkGzY28Oj7k%5D.webp
-      - title: 원샷 카메라
+      - title: 롱 테이크 카메라
         link: /kr/dancexr/features/one_shot_cam
         image: /images/slideshows/camera/Ready%20Steady%20-%20Concert%20Mode%20%5BcB4I7J_h--c%5D.webp
       - title: 고정 카메라（콘서트 모드）

@@ -1,10 +1,10 @@
 ---
 layout: feature
-title: Actor Options
+title: "액터 옵션"
 locale: ko-KR
 ---
 
-# 배우 옵션
+# 액터 옵션
 
 배우 모델이 로드되고 교체되는 방식을 제어하는 설정입니다.
 

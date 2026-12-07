@@ -1,6 +1,6 @@
 ---
 layout: feature
-title: ## 물 상호작용
+title: "물 상호작용"
 locale: ko-KR
 ---
 

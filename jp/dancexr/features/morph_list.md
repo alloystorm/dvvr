@@ -1,6 +1,6 @@
 ---
 layout: release
-title: PMX ブレンドシェイプ モーフ
+title: "PMX ブレンドシェイプモーフ"
 locale: ja-JP
 toc: true
 ---

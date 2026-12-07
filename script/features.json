@@ -1360,12 +1360,12 @@
         },
         {
           "path": "features/one_shot_cam",
-          "title": "One-shot Camera",
+          "title": "Long Take Camera",
           "title_locales": {
-            "jp": "ワンショットカメラ",
-            "zh": "单镜头摄影机",
-            "tw": "單鏡頭攝影機",
-            "kr": "원샷 카메라"
+            "jp": "長回しカメラ",
+            "zh": "长镜头摄影机",
+            "tw": "長鏡頭攝影機",
+            "kr": "롱 테이크 카메라"
           },
           "image": "/images/slideshows/camera/Ready%20Steady%20-%20Concert%20Mode%20%5BcB4I7J_h--c%5D.webp"
         },

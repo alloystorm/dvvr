@@ -1,11 +1,11 @@
 ---
 layout: release
-title: ## PMX 混合形狀變形 (Blendshape Morphs)
+title: "PMX 混合變形"
 locale: zh-TW
 toc: true
 ---
 
-# PMX 形變參數
+# PMX 混合變形
 
 PMX 模型會附帶一系列由模型作者定義的命名 **形變參數** (morphs) — 包括面部表情、嘴部形狀、服裝切換和身體調整。在 DanceXR 中，您可以在「形變參數列表」(Morph List) 瀏覽和應用它們。
 

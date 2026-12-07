@@ -1,6 +1,6 @@
 ---
 layout: feature
-title: Scale & Offset
+title: "크기 및 오프셋"
 locale: ko-KR
 ---
 

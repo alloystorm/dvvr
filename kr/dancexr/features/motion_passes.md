@@ -1,6 +1,6 @@
 ---
 layout: feature
-title: Motion Passes
+title: "모션 패스"
 locale: ko-KR
 ---
 

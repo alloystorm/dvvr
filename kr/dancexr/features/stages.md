@@ -1,6 +1,6 @@
 ---
 layout: release
-title: ## 무대
+title: "무대"
 locale: ko-KR
 toc: true
 ---

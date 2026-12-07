@@ -1,28 +1,38 @@
 ---
 layout: release
-title: ディスカバリーアプリ
+title: DanceXR Discovery
 locale: ja-JP
 ---
 
+# DanceXR Discovery
 
-## DanceXRディスカバリーアプリ
-シームレスなアセット管理であなたのDanceXRライブラリを簡単に拡張
+DanceXR Discovery は、DeviantArt のコンテンツを探し、DanceXR のコンテンツライブラリに取り込むためのアプリです。ダウンロードと展開は Discovery で行い、取り込んだモデルなどは DanceXR で読み込みます。
 
-新しいコンテンツを探索し利用する方法を簡素化する、DanceXRのための強力なツールを紹介します。DeviantArtと完全に統合されており、このツールはモデルやその他のアセットを自動的にダウンロード、展開、インストールし、あなたのDanceXRコンテンツライブラリに直接追加します。手動での設定は不要—ただブラウズしてクリックするだけで楽しめます。
+## Windows でのセットアップ {#windows-setup}
 
-WindowsデスクトップとAndroidの両方で無料で利用でき、最新の高品質なコンテンツでDanceXR体験を向上させる最も簡単な方法です。
-
-DanceXRディスカバリーをインストールするには、ツールをDanceXRのルートフォルダ内に抽出または配置するだけです。フォルダ構造は次のようになります：
+Windows 版に付属する [DanceXR Launcher](../download) で Discovery のインストール、更新、修復ができます。手動でインストールする場合は、DanceXR の各ビルドと共有の `content` フォルダーと同じ場所に展開します。
 
 ```
-DanceXRルートフォルダ
+DanceXR Root Folder
 ├─ content
 ├─ DanceXR HD Pro_WIN64
 ├─ DanceXR RT Pro_WIN64
-├─ [他のDanceXRバージョン]
 └─ dancexr-discovery-win32-x64
 ```
 
-ディスカバリーアプリが機能するためには、DeviantArtアカウントを持ち、私たちにあなたの代わりにお気に入りをブラウズし管理するための許可を与える必要があります。
+使うビルドがコンテンツフォルダーにアクセスできることを確認してください。別のライブラリに入れたモデルは現在の一覧には表示されません。対応するフォルダー構成と形式は[コンテンツライブラリ](../preparecontent)をご覧ください。
 
-デモ動画: https://youtu.be/bMtgN0cNJm8
+## 最初のダウンロード {#first-download}
+
+1. Discovery を開き、指示に従って DeviantArt アカウントへのアクセスを許可します。コンテンツの閲覧やお気に入りの管理に使われます。
+2. 対応するモデルや素材を選び、ダウンロードします。展開が終わるまで待ちます。
+3. DanceXR のコンテンツブラウザーを開き、該当する一覧で項目を探します。起動中だった場合は再スキャンするか、一覧を開き直します。
+4. 一度に多数のモデルを追加する前に、1 つを読み込んでモデルとテクスチャを確認してください。
+
+Android や Quest にファイルを移す前に、[モバイル版のコンテンツライブラリ](../content_android_quest)をご確認ください。保存場所とアクセス権限が Windows と異なります。[Google Drive 連携](googledrive)でも共有フォルダーを同期できます。
+
+## コンテンツが表示されない場合 {#if-content-does-not-appear}
+
+ダウンロードと展開が終わっていること、Discovery と DanceXR が同じコンテンツライブラリにアクセスできること、対応形式のモデルやモーションが含まれていることを確認します。テクスチャが見つからない場合は、展開した素材の中身を確認し、モデルとテクスチャを元の構成のまま配置します。認証に失敗した場合は、DeviantArt のアクセス権限を確認してからやり直します。
+
+{% include video id="bMtgN0cNJm8" provider="youtube" %}

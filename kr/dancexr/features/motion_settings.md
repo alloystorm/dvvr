@@ -1,6 +1,6 @@
 ---
 layout: feature
-title: ## 모션 설정
+title: "모션 설정"
 locale: ko-KR
 ---
 

@@ -1,6 +1,6 @@
 ---
 layout: feature
-title: ## 재생 옵션
+title: "재생 옵션"
 locale: ko-KR
 ---
 

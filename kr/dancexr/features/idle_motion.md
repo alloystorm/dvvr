@@ -1,48 +1,28 @@
 ---
 layout: release
-title: 대기 동작
+title: 대기 모션
 locale: ko-KR
 toc: true
 ---
 
 # 대기 모션
 
-<!-- TODO: confirm UI labels. Drafted from release notes (2025.12) and the procedural-motion family. -->
+대기 모션은 체중 이동과 작은 몸동작을 포함한 휴식 자세입니다. 액터가 춤을 추지 않을 때 사용할 절차적 모션으로 지정할 수 있습니다. 다른 모션에 눈 깜빡임, 호흡, 시선을 더하려면 [사실적인 움직임](lifelike_motions)을 사용하세요.
 
-대기 모션은 캐릭터에게 다른 모션이 할당되지 않았을 때 재생되는 프로시저 모션입니다. 캐릭터가 정지된 것처럼 보이는 대신, 마치 숨쉬기, 체중 이동, 작은 머리 및 사지 움직임을 시뮬레이션하여 살아있는 것처럼 보이게 합니다.
+## 대기 포즈 만들기 {#make-a-resting-pose}
 
----
+1. **Idle Motion**을 선택하고 액터의 모션 설정을 엽니다.
+2. **Stand**, **Sit**, **On Floor** 중 하나를 선택합니다. 손 포즈와 자세도 바뀌므로 모델에서 결과를 확인하세요.
+3. 손 포즈와 **Lift**, **Hip Bend**를 조정해 몸의 높이와 골반 굽힘을 맞춥니다.
+4. 체중을 옮기도록 하려면 **Shifting**을 켭니다. **Shift Interval**은 간격, **Random**은 체중 이동의 변화를 조정합니다.
+5. **Micro Twist**와 **Head Turn**을 켜고 끄면서 필요한 움직임의 정도를 정합니다.
 
-## 대기 모션이 재생될 때
+정지 자세를 만들려면 움직임 스위치를 끕니다. 춤을 추게 하려면 다른 모션을 지정합니다. 팔다리를 직접 끌거나 발을 고정하려면 [자유 포즈 모션](free_pose)을 사용합니다.
 
-- 캐릭터에게 모션이 할당되기 전.
-- 모션이 끝날 때 (그리고 캐릭터가 시퀀스에 포함되지 않은 경우).
-- 시퀀스 중 일시 정지 시간 동안.
+## 관객 액터 {#spectators}
 
-명시적인 모션이 재생 중이라면, 대기 모션은 실행되지 않습니다. 활성화된 모션 위에 미세한 움직임을 겹치려면 대신 [Lifelike Motions](lifelike_motions)를 참조하세요.
+관객 액터에는 **Follow Actor**, **Min Distance**, **Follow Speed**, **Walking**, **Turn To Speaker**가 추가됩니다. 관객이 제자리에 있어야 한다면 걷기와 따라가기부터 끕니다. 필요한 동작을 켠 뒤에는 다른 액터와의 간격을 확인하세요. 런웨이 보폭은 [런웨이 모션](catwalk)에서 조정합니다.
 
----
+## 모델 확인하기 {#check-the-model}
 
-## 설정
-
-<!-- TODO: confirm exact slider names and ranges. -->
-
-- **강도** — 대기 움직임의 전반적인 진폭.
-- **속도** — 호흡/체중 이동 사이클이 실행되는 속도.
-- **몸 흔들림, 머리 움직임** — 영역별 승수.
-
----
-
-## 새로운 대기 모션 (v2025.12)
-
-DanceXR 2025.12는 새로운 프로시저 모션 제어 시스템으로 구동되는 더욱 자연스러운 대기 모션을 도입했습니다. 새로운 버전은 이전 빌드보다 더욱 부드럽고 반복성이 낮은 대기 애니메이션을 생성합니다. 프로시저 모션 제어에 대한 추가 개선 사항은 향후 출시 버전에 계획되어 있습니다.
-
----
-
-## 관련 페이지
-
-- [Lifelike Motions](lifelike_motions) — 어떤 모션 위에든 미세한 움직임 추가
-- [Catwalk Motion](catwalk)
-- [Auto Dance 3](autodance3)
-- [Blink, Breathing & Eye Contact](lifelike_motions#eye-contact)
-- [Motion Settings](motion_settings)
+대기 자세에서 몸이 이상하게 굽으면 [본 매퍼](bone_mapper)와 [액터 문제 해결](troubleshooting)을 확인합니다. 발이 뜨거나 지면 안으로 들어가면 움직임을 추가하기 전에 액터의 높이와 [발 조정](feet_adjustment)을 확인하세요.

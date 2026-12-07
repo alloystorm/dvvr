@@ -1,6 +1,6 @@
 ---
 layout: forward
-title: 自动舞动 2
+title: "自动舞蹈 2"
 locale: zh-CN
 target: "/zh/dancexr/features/autodance#auto-dance-2"
 redirect_fragments:

@@ -470,7 +470,7 @@ feature_sections:
             link: /jp/dancexr/features/ground
             image: /images/features/youtube/n7zeKsWVLQE.webp
             video: "https://www.youtube.com/watch?v=n7zeKsWVLQE"
-          - title: 部屋のステージ
+          - title: ルームステージ設定
             link: /jp/dancexr/features/room_stage
             image: /images/slideshows/environment/How%20is%20the%20shadow%20on%20the%20wall%20even%20possible%EF%BC%9F%20%5B85lKm5S3Oa8%5D.webp
           - title: ステージ
@@ -537,7 +537,7 @@ feature_sections:
       - title: 周回カメラ
         link: /jp/dancexr/features/orbit_cam
         image: /images/slideshows/camera/Controlling%20actor%20motion%20with%20VR%20head%20%26%20hand%20input%20%5BKkGzY28Oj7k%5D.webp
-      - title: ワンショットカメラ
+      - title: 長回しカメラ
         link: /jp/dancexr/features/one_shot_cam
         image: /images/slideshows/camera/Ready%20Steady%20-%20Concert%20Mode%20%5BcB4I7J_h--c%5D.webp
       - title: 固定カメラ（コンサートモード）

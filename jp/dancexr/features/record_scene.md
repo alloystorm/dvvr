@@ -1,11 +1,11 @@
 ---
 layout: feature
-title: Record Scene
+title: "シーン録画"
 locale: ja-JP
 toc: true
 ---
 
-# Record Scene
+# シーン録画
 
 **Record Scene** は、DanceXR Native で画面に映っているもの（アクター、そのクリップ、音楽、カメラ）をクリップとしてレンダリングし、**MP4** として保存します。専用のクロックでレンダリングするため、PC の実際のフレームレートに関係なく滑らかな結果になり、ウィンドウやモニターのサイズにも依存しません。**Creator** エディションの機能です。
 

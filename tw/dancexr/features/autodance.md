@@ -5,95 +5,30 @@ locale: zh-TW
 toc: true
 ---
 
-# 自動跳舞
+# 自動舞蹈
 
-<!-- TODO: confirm settings. Drafted from procedural-motion family. -->
+自動舞蹈利用曲線和姿勢產生動作，可以配合音樂節奏，也可以依音量變化。無需載入 VMD 舞蹈檔案。三代產生器各有獨立的設定。
 
-自動跳舞是**第一代**程序化舞蹈生成器。它能從內建的動作庫隨時生成舞蹈動作，並根據音樂的節奏和音量來選擇和混合動作。
+| 產生器 | 適用情境 | 主要控制項 |
+|---|---|---|
+| 自動舞蹈 | 使用初代的動作風格 | Extent、Curve、Motion Per Beat、手部姿勢和上半身動作 |
+| 自動舞蹈 2 | 使用不同動作，並直接調整音訊反應 | Extent、動作速度、Audio Sensitivity、Audio Threshold、Body Twist |
+| [自動舞蹈 3](autodance3) | 按選取的模式播放動作，並設定角色姿勢 | Motion、Anchoring、Actor Pose |
 
-自動跳舞已經大部分被 [Auto Dance 2](autodance#auto-dance-2) 和 [Auto Dance 3](autodance3) 取代——較新的版本具備更多變化、更精細的控制，以及更好的音樂同步性。只有當您特別想要原始生成器的行為時，才使用自動跳舞。
+從程序化動作清單選取產生器、播放音訊並確認[音樂節奏](music_timing)。在該動作的設定中調整生成的動作，在角色的動作設定中調整姿勢。
 
----
+## 初代自動舞蹈 {#auto-dance-1}
 
-## 工作原理
+**Extent** 控制動作幅度，**Legs Open** 與 **Lower** 控制站姿。**Curve** 調整動作曲線，**Motion Per Beat** 設定動作與節拍的關係。**Upper Body Motion** 調整上半身動作幅度，**Use Loudness For** 啟用依音量變化的動作。
 
-- DanceXR 會分析播放的音訊，以檢測**節拍**（時機）和**音量**（能量）。
-- 在每個節拍，生成器都會從一套短小的、經過作者設計的舞蹈片段庫中選擇下一個動作，並從前一個動作進行混合。
-- 音量較高的部分會觸發更大/更有活力的動作。
+可以分別設定左右手姿勢，也可以使用對稱設定。從較小的動作幅度與中立站姿開始，逐步放大動作並確認腳部位置和服裝的物理效果。如果動作跟不上節拍，請先校正音樂節奏。
 
-您不需要為自動跳舞載入 VMD 檔案——動作是自動生成的。
+## 自動舞蹈 2 {#auto-dance-2}
 
----
+第二代提供 **Extent**、動作速度、**Audio Sensitivity**、**Audio Threshold** 和 **Body Twist**。可以關閉 **Audio Sensitivity** 的音訊反應，對照原始動作與隨音樂變化的效果。
 
-## 設定
+對音樂的反應太弱時可提高靈敏度，安靜段落出現多餘動作時可調整閾值。**Lower** 和左右手姿勢可調整角色的站姿。每次只調整一個值，較容易看出姿勢與音訊反應各自的變化。
 
-<!-- TODO: confirm exact settings. Likely candidates:
-- Variety / pool size
-- Energy multiplier
-- Random seed (for reproducible sequences) -->
+## 比較產生器 {#keeping-a-setup-usable}
 
----
-
-## 何時選擇自動跳舞 vs 新版本
-
-- **自動跳舞（本頁）** — 原始生成器。動作庫較小，音樂反應較簡單。
-- **[Auto Dance 2](autodance#auto-dance-2)** — 第二代，池子更大，動作變化更多。
-- **[Auto Dance 3](autodance3)** — 當前預設。高度可自定義；整合了 [Sex Motion 3](sex_motion_3) 的共享動作控制系統；使用具備節拍檢測功能的即時音訊分析器。
-
----
-
-## 相關頁面
-
-- [Auto Dance 2](autodance#auto-dance-2)
-- [Auto Dance 3](autodance3)
-- [Music Timing](music_timing)
-- [Audio Options](audio_options)
-- [AI in DanceXR](../ai)
-
-## Auto Dance 2 {#auto-dance-2}
-
-# 自動舞蹈2
-
-<!-- TODO: confirm settings. Drafted from procedural-motion family. -->
-
-自動舞蹈2是**第二代**程序化舞蹈生成器。它相較於原始的 [自動舞蹈](autodance)，具備更大的動作庫，相鄰動作之間的變化更自然，並且與音樂的節拍和音量同步更流暢。
-
-自動舞蹈2本身已經被 [自動舞蹈3](autodance3) 取代，後者使用的是與 [性動作3](sex_motion_3) 共享的現代動作控制系統，並且能整合即時音訊分析器。
-
----
-
-## 與自動舞蹈1相比的變更
-
-- 內建舞蹈片段庫更大。
-- 相鄰動作之間的過渡更平滑，結果不會像幻燈片一樣生硬。
-- 對音樂音量的反應更佳——高能量段落的動作會更大氣。
-
----
-
-## 設定
-
-<!-- TODO: confirm exact settings. Likely candidates:
-- Variety / pool size
-- Energy multiplier
-- Random seed (for reproducible sequences) -->
-
----
-
-## 選擇自動舞蹈2的場合
-
-當您需要一個程序化舞蹈，且該舞蹈具有以下特性時，請使用自動舞蹈2：
-
-- 比原始的自動舞蹈變化性更多。
-- 比高度可配置的自動舞蹈3更簡單——旋鈕更少，設置更快。
-
-對於新項目，除非您明確需要自動舞蹈2的特定行為，否則請優先使用 [自動舞蹈3](autodance3)。
-
----
-
-## 相關頁面
-
-- [自動舞蹈](autodance)
-- [自動舞蹈3](autodance3)
-- [音樂節拍](music_timing)
-- [音訊選項](audio_options)
-- [AI in DanceXR](../ai)
+使用相同的角色和音樂來比較。各代使用不同的預設姿勢與動作幅度。若要依模式和姿勢設定編排動作，請參閱[自動舞蹈 3](autodance3)。

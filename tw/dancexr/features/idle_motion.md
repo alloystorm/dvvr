@@ -1,48 +1,28 @@
 ---
 layout: release
-title: 待機動畫
+title: 待機動作
 locale: zh-TW
 toc: true
 ---
 
-# 靜止動作
+# 待機動作
 
-<!-- TODO: confirm UI labels. Drafted from release notes (2025.12) and the procedural-motion family. -->
+待機動作是在休息姿勢中加入重心轉移與細微肢體動作。角色暫時不跳舞時，可指派這個程序化動作。要在其他動作上加入眨眼、呼吸和視線變化，請使用[逼真動作](lifelike_motions)。
 
-靜止動作是一種程序化動作，當角色未分配其他動作時會播放。它模擬呼吸、重心轉移以及細微的頭部和肢體移動，使角色在站立姿勢時看起來栩栩如生，而不是僵硬。
+## 設定待機姿勢 {#make-a-resting-pose}
 
----
+1. 選擇 **Idle Motion** 並開啟角色的動作設定。
+2. 選擇 **Stand**、**Sit** 或 **On Floor**。這些預設也會改變雙手和站姿，請在目前的模型上確認效果。
+3. 調整手部姿勢，以及 **Lift** 和 **Hip Bend**，設定身體的高度與彎曲幅度。
+4. 開啟 **Shifting** 讓角色轉移重心。**Shift Interval** 設定間隔，**Random** 讓移動方式有些變化。
+5. 比較 **Micro Twist** 和 **Head Turn** 開啟或關閉的效果，選擇適合畫面的動作量。
 
-## 靜止動作播放時機
+若要保持靜止，請關閉各動作開關。要跳舞時，為角色指派其他動作。若要直接拖曳四肢或固定雙腳，請使用[自由姿勢動作](free_pose)。
 
-- 當分配給角色任何動作之前。
-- 當動作結束時（且角色不屬於某個序列）。
-- 在序列中的暫停期間。
+## 觀眾角色 {#spectators}
 
-如果正在播放明確指定的動作，靜止動作將不會運行。若要在活動動作上疊加細微的微小動作，請參閱 [Lifelike Motions](lifelike_motions) 頁面。
+觀眾角色還有 **Follow Actor**、**Min Distance**、**Follow Speed**、**Walking** 和 **Turn To Speaker**。若要讓觀眾留在原位，請先關閉行走與跟隨。開啟需要的行為後，再確認與其他角色的間距。走秀的步幅則在[走秀動作](catwalk)中設定。
 
----
+## 檢查模型 {#check-the-model}
 
-## 設定
-
-<!-- TODO: confirm exact slider names and ranges. -->
-
-- **強度 (Intensity)** — 靜止動作的整體振幅。
-- **速度 (Speed)** — 呼吸/重心轉移週期運行的速度。
-- **身體擺動、頭部動作 (Body sway, head movement)** — 各區域的乘數。
-
----
-
-## 新的靜止動作 (v2025.12)
-
-DanceXR 2025.12 引入了由新的程序化動作控制系統驅動的更自然靜止動作。新版本比早期版本產生更流暢、更不重複的靜止動畫。我們計劃在未來發布中對程序化動作控制進行更多改進。
-
----
-
-## 相關頁面
-
-- [Lifelike Motions](lifelike_motions) — 任何動作上的細微微小動作
-- [Catwalk Motion](catwalk)
-- [Auto Dance 3](autodance3)
-- [Blink, Breathing & Eye Contact](lifelike_motions#eye-contact)
-- [Motion Settings](motion_settings)
+若休息姿勢出現不自然的彎曲，請檢查[骨骼對應工具](bone_mapper)和[角色疑難排解](troubleshooting)。若雙腳浮空或陷入地面，請先檢查角色的高度與[足部調整](feet_adjustment)，再加入更多動作。

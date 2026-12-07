@@ -1,11 +1,11 @@
 ---
 layout: release
-title: Auto Dance 3
+title: "自動ダンス 3"
 locale: ja-JP
 toc: true
 ---
 
-# オートダンス3
+# 自動ダンス 3
 
 <!-- TODO: confirm exact UI labels for the actor pose / motion sections. Drafted from release notes (2024.3, 2025.5, 2025.7) and the SM3 documentation. -->
 

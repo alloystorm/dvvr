@@ -1,6 +1,6 @@
 ---
 layout: feature
-title: 動作設定
+title: "モーション設定"
 locale: ja-JP
 ---
 

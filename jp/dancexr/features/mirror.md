@@ -7,50 +7,26 @@ toc: true
 
 # ミラー
 
-<!-- TODO: confirm exact settings. Drafted from prop docs and release notes (2024.10). -->
+内蔵のミラープロップは、視点を鏡面で反転させてシーンを映します。ダンススタジオの壁に置いたり、ポーズを別の角度から確認したりできます。動画やカメラ映像を表示するには[スクリーン](screen)を使います。
 
-ミラーのプロップは、平面的な表面からシーンを反射します。これは、振付のレビュー（俳優が第二の角度から見える）や、ステージのシーン（反射する壁、ダンススタジオ）に役立ちます。
+## ミラーを配置する {#place-a-mirror}
 
-以前のリリースでは、スクリーン（Screen）のプロップから分割されました。一般のプロップ配置については、[Props](props)を参照してください。
+1. プロップブラウザーから内蔵のミラーを追加し、配置コントロールで位置を決めます。
+2. **Size**、**Elevation**、**Tilt** を調整し、アクターが映るようにします。
+3. **Frame** で枠の太さを、**Shadow** で影を落とすかどうかを設定します。
+4. **Resolution** を選び、普段の距離から見た映り方を確認します。800×480、1280×720、1920×1080、800×2000、1200×3000 などを選べます。
+5. **Gloss Coat** と **Smoothness** で表面を調整します。HDRP では **Brightness** でミラーの発光も変えられます。
 
----
+## 映り方と負荷を確認する {#check-visibility-and-performance}
 
-## 配置とサイズ調整
+ミラーを正面から見て、アクターの位置と反射を確認します。アクターが映らないときは、解像度を変更する前にミラーの位置と傾きを調整してください。反射の解像度を高くすると描画負荷が増えるので、撮影時の表示サイズに合う解像度を選びます。
 
-他のどの[prop](props)と同じようにミラーを配置します。ステージに配置し、サイズと回転を調整してください。標準の配置ギズモが適用されます。
+VR では左右の目に別々の反射映像を描画します。奥行きが自然に見えるか、配置後にヘッドセットで確認してください。
 
----
+**Resolution** が設定するのはミラー自身の描画解像度です。通常のマテリアルに適用するスクリーンスペース反射や平面反射は、グラフィックス設定で調整します。
 
-## 反射設定
+## 関連機能 {#related-tools}
 
-<!-- TODO: confirm. Likely settings: reflection resolution, reflection clarity / blur, double-sided toggle, near-clip plane for the reflection camera. -->
-
-ミラーは、その平面を跨いで反射されたカメラ位置からシーンをレンダリングするため、以下のようになります。
-
-- 反射解像度が高いほど、フレームレートを消費します。
-- 反射は既存のライティングと影を尊重します。
-- 反射における透明またはアルファクリップされたオブジェクトは、メインビューと同じルールに従います。
-
----
-
-## VRサポート
-
-**2024.10**より、ミラーはVRで正しく機能します。両方の目に適切なパララックスが適用されるため、ミラーの奥行きが平坦ではなく物理的に感じられます。これこそが、ミラーを2Dスクリーンではなく、ヘッドセット内で本物の表面のように感じさせる要素です。
-
----
-
-## 制限事項
-
-<!-- TODO: confirm. Likely:
-- Only one mirror at a time may be active, or N mirrors with each eating frame rate.
-- Recursive reflection (mirror facing mirror) is bounded.
-- Available render features inside the reflection (e.g. raytracing, pathtracing). -->
-
----
-
-## 関連ページ
-
-- [Props](props)
-- [Screen](screen)
-- [Primitive Shapes](primitive_shapes)
-- [Room Stage](room_stage)
+- [プロップ](props)の読み込みと配置
+- [スクリーン](screen)での動画やカメラ映像の表示
+- [ルームステージ](room_stage)の生成

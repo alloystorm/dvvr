@@ -4,12 +4,24 @@ title: Google Drive 集成
 locale: zh-CN
 ---
 
+# Google Drive 集成
 
+DanceXR 可以从共享的 Google Drive 文件夹同步文件到设备的内容库。如果你在另一台设备上管理源文件，可以用这种方式将内容导入 Quest 或 Android。
 
-## Google Drive 集成
+## 链接并下载文件夹 {#link-and-download-a-folder}
+
+1. 将要导入的内容放进 Google Drive 文件夹，整理好角色、动作和其他资源包，便于辨认下载项。
+2. 允许通过共享链接访问该文件夹。DanceXR 的下载功能不会登录 Google 账号，因此无法读取访问受限的文件夹。
+3. 在 DanceXR 的内容或下载菜单中选择 **Link Google Drive**。
+4. 输入共享网址或文件夹 ID。跳转到文件夹链接的短网址也可使用。
+5. 选择已链接的文件夹开始同步。下载完成后，打开对应的内容浏览器并加载条目。
+
+重新同步时，请确保仍能访问已链接的文件夹。下载的文件也必须符合[内容库支持的格式](../preparecontent)。
+
+## 同步失败时 {#if-synchronization-fails}
+
+先检查文件夹的共享权限和链接，再检查设备的网络连接与可用空间。排除问题后，如果有 **Retry** 选项，即可重试。如果 Google 暂时限制下载，请稍后再试。
+
+如果资源包已下载却无法加载，请按[内容准备指南](../preparecontent)检查文件格式、压缩包结构和所需纹理。
+
 {% include video id="N7o0CdbFvD4" provider="youtube" %}
-* 程序现在可以从 Google Drive 的共享文件夹中下载内容。
-* 这使得在没有电脑的情况下管理 Google Drive 上的内容成为可能，然后将内容自动下载到您的设备上（对于 Quest 和 Android 特别有用）。
-* 视频中没有显示的是，您还可以使用 URL 缩短器缩短 URL，并将其输入而不是完整的 Google Drive URL。
-* 您还可以使用此功能与朋友共享内容。
-请注意，这仍然被视为实验性功能。我们以一种不需要身份验证的方式使用 Google Drive API，以简化用户体验，但这样做的缺点是 Google Drive 文件夹需要在视频中所示的无限制共享。Google 还对在给定时间段内从同一 IP 地址下载的数量有限制。如果您突然无法下载，那通常意味着您已超过下载限制。您需要等待几个小时才能再次下载。

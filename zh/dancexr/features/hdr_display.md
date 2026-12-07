@@ -41,4 +41,4 @@ DanceXR 可输出到 **高动态范围 (HDR) 显示器**，从而同时呈现更
 - [图形设置](graphics)
 - [显示设置](display_settings)
 - [照明](lighting)
-- [创作版](../creator) — 录制/视频输出注意事项
+- [Creator 版](../creator) — 录制/视频输出注意事项

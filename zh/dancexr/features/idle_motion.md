@@ -1,48 +1,28 @@
 ---
 layout: release
-title: 待机动画
+title: 待机动作
 locale: zh-CN
 toc: true
 ---
 
-# 闲置动作
+# 待机动作
 
-<!-- TODO: confirm UI labels. Drafted from release notes (2025.12) and the procedural-motion family. -->
+待机动作会让角色在休息姿势中转移重心，并做出细微的肢体动作。角色暂时不跳舞时，可以分配这个程序化动作。要给其他动作叠加眨眼、呼吸和视线变化，请使用[逼真的动作](lifelike_motions)。
 
-闲置动作是一种程序化运动，当模型没有被分配其他运动时会播放。它模拟呼吸、体重转移以及头部和四肢的小幅移动，使模型在站立姿势中看起来栩栩如生，而非僵硬。
+## 设置待机姿势 {#make-a-resting-pose}
 
----
+1. 选择 **Idle Motion** 并打开角色的动作设置。
+2. 选择 **Stand**、**Sit** 或 **On Floor**。这些预设也会更改手部姿势和站姿，请在当前模型上确认效果。
+3. 调整手部姿势，以及 **Lift** 和 **Hip Bend**，设置身体高度和髋部弯曲幅度。
+4. 启用 **Shifting** 让角色转移重心。**Shift Interval** 设置间隔，**Random** 让重心转移方式有所变化。
+5. 对比 **Micro Twist** 和 **Head Turn** 开启与关闭时的效果，选择适合画面的动作量。
 
-## 闲置动作播放时机
+要保持静止，请关闭相应的动作开关。要让角色跳舞，请分配其他动作。要直接拖动四肢或固定脚的位置，请使用[自由姿势动作](free_pose)。
 
-- 当给模型分配任何运动之前。
-- 当一个运动结束时（且模型不处于序列的一部分）。
-- 在序列中的暂停期间。
+## 观众角色 {#spectators}
 
-如果正在播放明确的运动，则不会运行闲置动作。要将微妙的微小动作叠加到活动的运动之上，请参阅 [Lifelike Motions](lifelike_motions) 而非使用闲置动作。
+观众角色还可使用 **Follow Actor**、**Min Distance**、**Follow Speed**、**Walking** 和 **Turn To Speaker**。要让观众留在原位，请先关闭行走和跟随。开启所需行为后，再检查与其他角色之间的间距。走秀的步幅在[走秀动作](catwalk)中设置。
 
----
+## 检查模型 {#check-the-model}
 
-## 设置
-
-<!-- TODO: confirm exact slider names and ranges. -->
-
-- **强度** — 闲置动作的整体振幅。
-- **速度** — 呼吸/体重转移循环的速度。
-- **身体摆动、头部动作** — 按区域的倍数。
-
----
-
-## 新闲置动作 (v2025.12)
-
-DanceXR 2025.12 引入了由新的程序化运动控制系统驱动的更自然的闲置动作。新版本产生的闲置动画比早期版本更平滑，重复性更低。未来版本计划对程序化运动控制进行更多改进。
-
----
-
-## 相关页面
-
-- [Lifelike Motions](lifelike_motions) — 任何运动上的微妙微小动作
-- [Catwalk Motion](catwalk)
-- [Auto Dance 3](autodance3)
-- [Blink, Breathing & Eye Contact](lifelike_motions#eye-contact)
-- [Motion Settings](motion_settings)
+如果待机姿势弯曲得不自然，请检查[骨骼映射工具](bone_mapper)和[角色故障排查](troubleshooting)。如果脚浮在空中或陷入地面，请先检查角色高度和[脚部调整](feet_adjustment)，再添加更多待机动作。

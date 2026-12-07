@@ -1,10 +1,10 @@
 ---
 layout: feature
-title: Controller Input
+title: "입력 설정"
 locale: ko-KR
 ---
 
-# 컨트롤러 입력
+# 입력 설정
 
 입력 설정에서는 키보드/마우스와 게임 컨트롤러(VR 핸드 컨트롤러 포함) 모두에 대한 컨트롤러 입력을 매핑하고 보정할 수 있습니다.
 

@@ -1,11 +1,11 @@
 ---
 layout: release
-title: 目材
+title: "目のマテリアル"
 locale: ja-JP
 toc: true
 ---
 
-# アイマテリアル
+# 目のマテリアル
 
 <!-- TODO: confirm exact settings exposed in the eyes submenu. Drafted from sister material pages. -->
 

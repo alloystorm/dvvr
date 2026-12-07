@@ -7,50 +7,26 @@ toc: true
 
 # 거울
 
-<!-- TODO: confirm exact settings. Drafted from prop docs and release notes (2024.10). -->
+기본 거울 소품은 보는 위치를 거울면에 반사해 씬을 보여 줍니다. 댄스 스튜디오 벽에 배치하거나 다른 각도에서 포즈를 확인할 때 사용할 수 있습니다. 동영상이나 카메라 영상은 [화면](screen) 소품으로 표시합니다.
 
-거울 프로프는 평면 표면에서 씬을 반사합니다. 이는 안무 검토(배우가 두 번째 각도에서 보일 수 있음) 및 무대 장면(반사 벽, 댄스 스튜디오)에 유용합니다.
+## 거울 배치하기 {#place-a-mirror}
 
-이전 버전에서는 스크린 프로프에서 분리되었습니다. 일반적인 프로프 배치는 [Props](props)를 참조하세요.
+1. 소품 브라우저에서 기본 거울을 추가하고 배치 컨트롤로 위치를 정합니다.
+2. 설정을 열고 **Size**, **Elevation**, **Tilt**를 조정해 액터가 반사에 들어오도록 합니다.
+3. **Frame**으로 테두리 두께를 설정하고 **Shadow**로 그림자 생성 여부를 선택합니다.
+4. **Resolution**을 선택하고 평소 보는 거리에서 확인합니다. 800×480, 1280×720, 1920×1080, 800×2000, 1200×3000 등을 선택할 수 있습니다.
+5. **Gloss Coat**와 **Smoothness**로 표면을 조정합니다. HDRP에서는 **Brightness**로 발광 밝기도 조절합니다.
 
----
+## 반사와 성능 확인하기 {#check-visibility-and-performance}
 
-## 배치 및 크기 조정
+거울을 마주 보고 액터의 위치와 반사를 비교하세요. 액터가 비치지 않는다면 해상도를 바꾸기 전에 거울의 위치와 기울기를 조정합니다. 반사 해상도가 높을수록 렌더링 부하가 커지므로 실제 구도에 필요한 해상도를 선택하세요.
 
-다른 [prop](props)과 마찬가지로 거울을 배치합니다. 무대에 위치를 잡은 다음 크기를 조정하고 회전시키세요. 표준 배치 기즈모가 적용됩니다.
+VR에서는 양쪽 눈의 반사를 각각 렌더링합니다. 거울을 배치한 뒤 헤드셋에서 입체감이 자연스러운지 확인하세요.
 
----
+**Resolution**은 거울이 자체적으로 렌더링하는 해상도입니다. 일반 재질에 적용하는 화면 공간 반사나 평면 반사는 그래픽 설정에서 조정합니다.
 
-## 반사 설정
+## 관련 기능 {#related-tools}
 
-<!-- TODO: confirm. Likely settings: reflection resolution, reflection clarity / blur, double-sided toggle, near-clip plane for the reflection camera. -->
-
-이 거울은 카메라 위치를 평면에 반사하여 씬을 렌더링하므로 다음 사항을 염두에 두어야 합니다.
-
-- 반사 해상도가 높을수록 프레임 속도에 부하가 걸립니다.
-- 반사는 기존 조명 및 그림자를 반영합니다.
-- 반사 속의 투명하거나 알파 클리핑된 오브젝트는 메인 뷰와 동일한 규칙을 따릅니다.
-
----
-
-## VR 지원
-
-**2024.10**부터 거울은 VR에서 올바르게 작동합니다. 양쪽 눈 모두 적절한 시차를 얻기 때문에 거울 속 깊이가 평면적이기보다는 물리적으로 느껴집니다. 이것이 거울을 2D 스크린이 아닌 헤드셋 속 실제 표면처럼 느끼게 만드는 요소입니다.
-
----
-
-## 제한 사항
-
-<!-- TODO: confirm. Likely:
-- Only one mirror at a time may be active, or N mirrors with each eating frame rate.
-- Recursive reflection (mirror facing mirror) is bounded.
-- Available render features inside the reflection (e.g. raytracing, pathtracing). -->
-
----
-
-## 관련 페이지
-
-- [Props](props)
-- [Screen](screen)
-- [Primitive Shapes](primitive_shapes)
-- [Room Stage](room_stage)
+- [소품](props) 불러오기 및 배치
+- [화면](screen)에 동영상 또는 카메라 영상 표시
+- [룸 무대](room_stage) 생성

@@ -470,7 +470,7 @@ feature_sections:
             link: /tw/dancexr/features/ground
             image: /images/features/youtube/n7zeKsWVLQE.webp
             video: "https://www.youtube.com/watch?v=n7zeKsWVLQE"
-          - title: 房間舞台
+          - title: 房間舞台設定
             link: /tw/dancexr/features/room_stage
             image: /images/slideshows/environment/How%20is%20the%20shadow%20on%20the%20wall%20even%20possible%EF%BC%9F%20%5B85lKm5S3Oa8%5D.webp
           - title: 舞台
@@ -537,7 +537,7 @@ feature_sections:
       - title: 環繞攝影機
         link: /tw/dancexr/features/orbit_cam
         image: /images/slideshows/camera/Controlling%20actor%20motion%20with%20VR%20head%20%26%20hand%20input%20%5BKkGzY28Oj7k%5D.webp
-      - title: 單鏡頭攝影機
+      - title: 長鏡頭攝影機
         link: /tw/dancexr/features/one_shot_cam
         image: /images/slideshows/camera/Ready%20Steady%20-%20Concert%20Mode%20%5BcB4I7J_h--c%5D.webp
       - title: 固定攝影機（演唱會模式）

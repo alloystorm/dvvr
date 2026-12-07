@@ -1,11 +1,11 @@
 ---
 layout: release
-title: PMX 混合形状变形
+title: "PMX 变形目标"
 locale: zh-CN
 toc: true
 ---
 
-# PMX 混合形状形态
+# PMX 变形目标
 
 PMX 模型自带一份由模型作者定义的命名 **形态**（blendshapes）列表——包括面部表情、口型、服装开关、身体调整等。在 DanceXR 中的“形态列表”就是您浏览和应用这些形态的地方。
 

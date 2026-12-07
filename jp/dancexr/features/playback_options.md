@@ -1,6 +1,6 @@
 ---
 layout: feature
-title: ## 再生オプション
+title: "再生オプション"
 locale: ja-JP
 ---
 

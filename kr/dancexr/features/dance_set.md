@@ -1,6 +1,6 @@
 ---
 layout: release
-title: 댄스 셋
+title: "댄스 세트"
 locale: ko-KR
 ---
 

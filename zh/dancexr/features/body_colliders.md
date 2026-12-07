@@ -1,6 +1,6 @@
 ---
 layout: feature
-title: ## 身体碰撞体
+title: "身体碰撞体"
 locale: zh-CN
 ---
 

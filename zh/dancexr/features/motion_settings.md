@@ -1,10 +1,10 @@
 ---
 layout: feature
-title: 运动设置
+title: "动作设置"
 locale: zh-CN
 ---
 
-# 运动设置
+# 动作设置
 
 控制如何将动作数据（VMD、BVH 等）应用于角色模型，包括缩放、时间偏移、IK 处理和姿势校正。
 

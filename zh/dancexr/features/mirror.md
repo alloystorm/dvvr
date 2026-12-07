@@ -1,47 +1,32 @@
 ---
 layout: release
-title: 镜像
+title: "镜子"
 locale: zh-CN
 toc: true
 ---
 
 # 镜子
 
-A mirror prop reflects the scene from a planar surface — useful for choreography review (the actor can be seen from a second angle) and for stage scenes (reflective walls, dance studios).
+内置镜子道具从观察视点在镜面另一侧的对称位置呈现场景。你可以用它布置舞蹈室的镜面墙，也可以从另一个角度检查姿势。要显示视频或摄影机画面，请使用[屏幕](screen)道具。
 
-Originally split out from the Screen prop in an earlier release. See [Props](props) for general prop placement.
+## 放置镜子 {#place-a-mirror}
 
----
+1. 在道具浏览器中添加内置镜子，再用道具的摆放控件调整位置。
+2. 打开设置，调整 **Size**、**Elevation** 和 **Tilt**，让角色出现在镜中。
+3. 用 **Frame** 设置边框厚度，用 **Shadow** 决定镜子是否投射阴影。
+4. 选择 **Resolution**，从平时的观看距离检查反射效果。可选分辨率包括 800×480、1280×720、1920×1080、800×2000 和 1200×3000。
+5. 用 **Gloss Coat** 和 **Smoothness** 调整镜面。在 HDRP 中，也可以用 **Brightness** 调整发光亮度。
 
-## Placement and sizing
+## 检查反射效果和性能 {#check-visibility-and-performance}
 
-Place a mirror like any other [prop](props): position it on the stage, then resize and rotate. Standard placement gizmos apply.
+面向镜面，对照角色的位置与镜中的影像。如果看不到角色，请先调整镜子的位置和倾角。反射分辨率越高，渲染开销越大，请按镜子在画面中的实际大小选择分辨率。
 
----
+VR 会分别为双眼渲染反射画面。放置镜子后，请戴上头显确认镜中的立体深度。
 
-## Reflection settings
+**Resolution** 控制镜子自身的渲染分辨率。普通材质的屏幕空间反射或平面反射可以在图形设置中调整。
 
-The mirror renders the scene from the camera position reflected across its plane, so:
+## 相关功能 {#related-tools}
 
-- Higher reflection resolution costs frame rate.
-- The reflection respects existing lighting and shadows.
-- Transparent or alpha-clipped objects in the reflection follow the same rules as the main view.
-
----
-
-## VR support
-
-From **2024.10**, the mirror works correctly in VR — both eyes get the right parallax so depth in the mirror feels physical instead of flat. This is what makes the mirror feel like a real surface in headset rather than a 2D screen.
-
----
-
-## Limitations
-
----
-
-## Related pages
-
-- [Props](props)
-- [Screen](screen)
-- [Primitive Shapes](primitive_shapes)
-- [Room Stage](room_stage)
+- 加载和摆放[道具](props)
+- 使用[屏幕](screen)显示视频或摄影机画面
+- 创建[房间舞台](room_stage)

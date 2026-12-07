@@ -1,6 +1,6 @@
 ---
 layout: feature
-title: ## AR 설정
+title: "AR 설정"
 locale: ko-KR
 ---
 

@@ -1,11 +1,11 @@
 ---
 layout: release
-title: 배우 프리셋
+title: "액터 프리셋"
 locale: ko-KR
 toc: true
 ---
 
-# 배우 프리셋
+# 액터 프리셋
 
 배우 프리셋은 배우의 설정(물리 효과, 재질, 의상, 모션 선호도 등) 스냅샷을 저장하여, 나중에 동일한 설정을 동일 모델 또는 유사한 구조를 가진 다른 모델에 다시 적용할 수 있도록 합니다.
 
@@ -58,6 +58,7 @@ toc: true
 
 ---
 
+<a id="system-presets"></a>
 ## 시스템 프리셋
 
 <!-- TODO: confirm whether System Presets is a distinct feature. Tile exists on features.md (badge "2024.1") with no link. -->

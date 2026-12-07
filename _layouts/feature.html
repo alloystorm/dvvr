@@ -33,28 +33,13 @@
 </nav>
 
 <!-- ── Language bar + mode toggle ─────────────────────────── -->
+{% assign feature_ui = site.data.ui-text[page.locale].feature | default: site.data.ui-text.en.feature %}
 {% if page.locale %}{% assign lp = page.path | default: "" %}
 {% assign lp = lp | replace: '.md', '' %}
 {% assign lp = lp | replace: 'tw/', '' %}
 {% assign lp = lp | replace: 'jp/', '' %}
 {% assign lp = lp | replace: 'kr/', '' %}
 {% assign lp = lp | replace: 'zh/', '' %}
-{% if page.locale == 'ja-JP' %}
-  {% assign label_manual = 'マニュアル' %}
-  {% assign label_config = '設定リファレンス' %}
-{% elsif page.locale == 'zh-TW' %}
-  {% assign label_manual = '使用手冊' %}
-  {% assign label_config = '配置參考' %}
-{% elsif page.locale == 'zh-CN' %}
-  {% assign label_manual = '使用手册' %}
-  {% assign label_config = '配置参考' %}
-{% elsif page.locale == 'ko-KR' %}
-  {% assign label_manual = '매뉴얼' %}
-  {% assign label_config = '설정 참조' %}
-{% else %}
-  {% assign label_manual = 'Manual' %}
-  {% assign label_config = 'Config Reference' %}
-{% endif %}
 <div class="feature-topbar">
   <div class="feature-topbar__langs">
     <a href="/{{ lp }}"      {% if page.locale == 'en-US' %}class="active"{% endif %}>Eng</a>
@@ -63,14 +48,14 @@
     <a href="/kr/{{ lp }}"   {% if page.locale == 'ko-KR' %}class="active"{% endif %}>한국어</a>
     <a href="/zh/{{ lp }}"   {% if page.locale == 'zh-CN' %}class="active"{% endif %}>简中</a>
   </div>
-  <div class="feature-view-toggle" role="tablist" aria-label="View mode">
+  <div class="feature-view-toggle" role="tablist" aria-label="{{ feature_ui.view | escape }}">
     <button class="feature-tab active" id="tab-manual" role="tab" aria-selected="true" aria-controls="panel-manual">
       <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h12M2 8h8M2 12h10"/></svg>
-      {{ label_manual }}
+      {{ feature_ui.manual | escape }}
     </button>
     <button class="feature-tab" id="tab-config" role="tab" aria-selected="false" aria-controls="panel-config">
       <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="8" r="2"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.22 3.22l1.41 1.41M11.37 11.37l1.41 1.41M3.22 12.78l1.41-1.41M11.37 4.63l1.41-1.41"/></svg>
-      {{ label_config }}
+      {{ feature_ui.reference | escape }}
     </button>
   </div>
 </div>{% endif %}
@@ -82,14 +67,14 @@
 
     <!-- ── Left sidebar: TOC (manual) or config tree ───── -->
     <div class="feature-sidebar">
-      <aside class="release-toc" id="sidebar-toc" aria-label="Table of contents">
-        <p class="release-toc__title">On this page</p>
+      <aside class="release-toc" id="sidebar-toc" aria-label="{{ feature_ui.toc_label | escape }}">
+        <p class="release-toc__title">{{ feature_ui.toc | escape }}</p>
         <nav id="toc-nav"></nav>
       </aside>
-      <aside class="feature-tree" id="sidebar-tree" aria-label="Config tree" hidden>
-        <p class="feature-tree__title">Config values</p>
+      <aside class="feature-tree" id="sidebar-tree" aria-label="{{ feature_ui.tree | escape }}" hidden>
+        <p class="feature-tree__title">{{ feature_ui.values | escape }}</p>
         <div class="feature-tree__body" id="feature-tree-body">
-          <p class="feature-tree__loading">Loading…</p>
+          <p class="feature-tree__loading">{{ feature_ui.loading | escape }}</p>
         </div>
       </aside>
     </div>
@@ -107,7 +92,7 @@
       <div class="feature-detail" id="panel-config" role="tabpanel" aria-labelledby="tab-config" hidden>
         <div class="feature-detail__empty" id="feature-detail-empty">
           <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
-          <p>Select an item from the tree to view its details.</p>
+          <p>{{ feature_ui.select | escape }}</p>
         </div>
         <div class="feature-detail__content" id="feature-detail-content" hidden></div>
       </div>
@@ -234,7 +219,8 @@
       return node.label || node.name;
     }
     function localDesc(node) {
-      if (localeKey && node.descriptions && node.descriptions[localeKey]) return node.descriptions[localeKey];
+      const localized = localeKey && node.descriptions?.[localeKey];
+      if (localized && localized !== `(${node.description})`) return localized;
       return node.description || null;
     }
 
@@ -279,15 +265,12 @@
     }
     {% endraw %}
 
-    const TYPE_LABEL = {
-      group: 'Group', float: 'Float', int: 'Integer', bool: 'Toggle',
-      options: 'Options', string: 'Text', color: 'Color', vector3: 'Vector3',
-    };
+    const featureUi = {{ feature_ui | jsonify }};
     const TYPE_BADGE_CLASS = {
       group: 'badge--group', float: 'badge--number', int: 'badge--number',
       bool: 'badge--bool', options: 'badge--options', color: 'badge--color',
     };
-    function typeLabel(t)      { return TYPE_LABEL[t] ?? t; }
+    function typeLabel(t)      { return featureUi[t] ?? t; }
     function typeBadgeClass(t) { return TYPE_BADGE_CLASS[t] ?? 'badge--default'; }
 
     function showDetail(node) {
@@ -303,23 +286,23 @@
         : '';
 
       const typeBadge = node.type
-        ? `<span class="detail-badge ${typeBadgeClass(node.type)}">${typeLabel(node.type)}</span>`
+        ? `<span class="detail-badge ${typeBadgeClass(node.type)}">${esc(typeLabel(node.type))}</span>`
         : '';
 
       let propsHtml = '';
       if (node.type && node.type !== 'group') {
         const rows = [];
         if (node.default !== null && node.default !== undefined)
-          rows.push(['Default', `<code>${esc(String(node.default))}</code>`]);
+          rows.push([featureUi.default, `<code>${esc(String(node.default))}</code>`]);
         if (node.type === 'float' || node.type === 'int') {
-          if (node.min !== null && node.min !== undefined) rows.push(['Min', `<code>${esc(String(node.min))}</code>`]);
-          if (node.max !== null && node.max !== undefined) rows.push(['Max', `<code>${esc(String(node.max))}</code>`]);
+          if (node.min !== null && node.min !== undefined) rows.push([featureUi.min, `<code>${esc(String(node.min))}</code>`]);
+          if (node.max !== null && node.max !== undefined) rows.push([featureUi.max, `<code>${esc(String(node.max))}</code>`]);
         }
         if (node.options && node.options.length)
-          rows.push(['Options', node.options.map(o => `<code>${esc(String(o))}</code>`).join(', ')]);
+          rows.push([featureUi.options, node.options.map(o => `<code>${esc(String(o))}</code>`).join(', ')]);
         if (rows.length) {
           propsHtml = `<table class="detail-props-table"><tbody>
-            ${rows.map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join('')}
+            ${rows.map(([k, v]) => `<tr><th>${esc(k)}</th><td>${v}</td></tr>`).join('')}
           </tbody></table>`;
         }
       }
@@ -331,15 +314,15 @@
           const firstLine = desc ? renderMd(desc.split(/\r?\n/)[0]) : '';
           return `<tr>
             <td class="detail-child-name">${esc(localLabel(c))}</td>
-            <td><span class="detail-badge ${typeBadgeClass(c.type)}">${typeLabel(c.type)}</span></td>
+            <td><span class="detail-badge ${typeBadgeClass(c.type)}">${esc(typeLabel(c.type))}</span></td>
             <td class="detail-child-desc">${firstLine}</td>
           </tr>`;
         }).join('');
         childrenHtml = `
           <div class="detail-children">
-            <p class="detail-children__title">Sub-items</p>
+            <p class="detail-children__title">${esc(featureUi.children)}</p>
             <table class="detail-children-table">
-              <thead><tr><th>Name</th><th>Type</th><th>Description</th></tr></thead>
+              <thead><tr><th>${esc(featureUi.name)}</th><th>${esc(featureUi.type)}</th><th>${esc(featureUi.description)}</th></tr></thead>
               <tbody>${childRows}</tbody>
             </table>
           </div>`;
@@ -368,7 +351,7 @@
       if (node.type === 'group' && node.values && node.values.length) {
         const toggle = document.createElement('button');
         toggle.className = 'tree-toggle';
-        toggle.setAttribute('aria-label', 'Toggle');
+        toggle.setAttribute('aria-label', featureUi.toggle_group);
         toggle.innerHTML = '<svg width="7" height="7" viewBox="0 0 8 8" aria-hidden="true"><path d="M2 1l4 3-4 3" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
         toggle.addEventListener('click', e => { e.stopPropagation(); li.classList.toggle('expanded'); });
         row.appendChild(toggle);
@@ -417,10 +400,10 @@
         (data.values || []).forEach(node => ul.appendChild(buildTreeItem(node, 0)));
         treeBody.appendChild(ul);
         showDetail({ name: data.name, label: data.label, labels: data.labels,
-                     description: data.description, values: data.values, type: 'group' });
+                     description: data.description, descriptions: data.descriptions, values: data.values, type: 'group' });
       })
       .catch(err => {
-        treeBody.innerHTML = '<p class="feature-tree__error">Config data unavailable.</p>';
+        treeBody.innerHTML = `<p class="feature-tree__error">${esc(featureUi.unavailable)}</p>`;
         console.error('Feature JSON:', err);
       });
 

@@ -1,11 +1,11 @@
 ---
 layout: release
-title: 角色預設值
+title: "角色預設"
 locale: zh-TW
 toc: true
 ---
 
-# 角色預設集
+# 角色預設
 
 角色預設集儲存角色設定的快照—包括物理、材質、服裝、動態偏好等—以便您稍後將相同的配置應用到相同的模型，或應用到具有相似骨架的不同的模型上。
 
@@ -58,6 +58,7 @@ toc: true
 
 ---
 
+<a id="system-presets"></a>
 ## 系統預設集
 
 <!-- TODO: confirm whether System Presets is a distinct feature. Tile exists on features.md (badge "2024.1") with no link. -->
